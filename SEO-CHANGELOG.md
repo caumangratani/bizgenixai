@@ -226,3 +226,7 @@ Umang, 30 Nov: the footer's single "Services" column (26 links) ran far down the
 
 - Umang, 30 Nov: "Whenever you use the Bizgenix word, use Bizgenix AI." 82 uses of the bare word replaced in visible text, titles, labels and `llms.txt` across 37 files (other owners' files included; wording only, no logic). "Bizgenix Voice AI" is now "Bizgenix AI Voice Agent"; "Bizgenix Chat AI" is "BizChat".
 - `app/seo.ts`: Organization and founder `sameAs` now start with their Wikidata entries (Q142340076, Q142340104), created by Grok Bot from Umang's account on 30 Nov. `alternateName` no longer lists the bare word.
+
+## 30 Nov 2026 (release 7) — Bing verification file
+
+`public/BingSiteAuth.xml` added so the site is verified in the company Bing Webmaster Tools account. Do not remove it.
