@@ -76,6 +76,7 @@ const content: ServiceContent = {
     { q: 'Where is he based?', a: 'Ahmedabad, Gujarat, at the Bizgenix AI office: G-13, Silver Radiance-2, Science City Road, Sola, Ahmedabad 380060.' },
   ],
   related: [
+    { label: 'AI trainer in India', href: '/ai-trainer-india' },
     { label: 'About Bizgenix AI', href: '/about' },
     { label: 'Watch Umang teach: video library', href: '/videos' },
     { label: 'The 5-leak score: his free owner scorecard', href: '/tools/five-leak-score' },

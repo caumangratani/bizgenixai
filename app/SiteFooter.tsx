@@ -16,6 +16,7 @@ const services = [
   ['BizChat WhatsApp Automation', '/products/bizchat'],
   ['ScaleOS', '/products/scaleos'],
   ['AI Consultant in Ahmedabad', '/ai-consultant-ahmedabad'],
+  ['AI Trainer in India', '/ai-trainer-india'],
   ['AI Trainer in Ahmedabad', '/ai-trainer-ahmedabad'],
   ['Business Guides', '/guides'],
   ['Tally & Finance Guides', '/tally'],

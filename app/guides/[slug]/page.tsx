@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const guide = guides.find(item => item.slug === slug);
   if (!guide) return {};
-  return pageMeta({ title: `${guide.title} | Bizgenix AI`, description: guide.description, path: `/guides/${guide.slug}`, type: 'article', publishedTime: `${guide.date}T09:00:00+05:30` });
+  return pageMeta({ title: `${guide.title.replace(/\s*\|\s*Bizgenix AI\s*$/, '')} | Bizgenix AI`, description: guide.description, path: `/guides/${guide.slug}`, type: 'article', publishedTime: `${guide.date}T09:00:00+05:30` });
 }
 
 export default async function GuidePage({ params }: { params: Promise<{ slug: string }> }) {

@@ -22,10 +22,11 @@ export default async function ResourcePage({ params }: { params: Promise<{ slug:
   const r = resourceBySlug((await params).slug);
   if (!r) notFound();
   const url = `${SITE_URL}/resources/${r.slug}`;
+  const excel = r.format === 'Excel';
   const jsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
-      { '@type': 'DigitalDocument', name: r.h1, description: r.description, url, encodingFormat: 'application/pdf', numberOfPages: r.pages, inLanguage: 'en-IN',
+      { '@type': 'DigitalDocument', name: r.h1, description: r.description, url, ...(excel ? { encodingFormat: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet' } : { encodingFormat: 'application/pdf', numberOfPages: r.pages }), inLanguage: 'en-IN',
         isAccessibleForFree: true, author: { '@id': `${SITE_URL}/#organization` }, publisher: { '@id': `${SITE_URL}/#organization` } },
       ...(r.faqs ? [{ '@type': 'FAQPage', mainEntity: r.faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }] : []),
       { '@type': 'BreadcrumbList', itemListElement: [
@@ -41,7 +42,7 @@ export default async function ResourcePage({ params }: { params: Promise<{ slug:
     <main id="main-content">
       <header className={styles.hero}><div className={styles.container}>
         <nav className={styles.breadcrumbs} aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span><Link href="/resources">Resources</Link><span aria-hidden="true">/</span><span aria-current="page">{r.kind}</span></nav>
-        <p className={styles.eyebrow}>{r.kind} · {r.pages} pages · PDF, {r.sizeMb < 1 ? 'under 1' : `about ${Math.round(r.sizeMb)}`} MB</p>
+        <p className={styles.eyebrow}>{r.kind} · {r.pages} {excel ? 'sheets' : 'pages'} · {excel ? 'Excel' : 'PDF'}, {r.sizeMb < 1 ? 'under 1' : `about ${Math.round(r.sizeMb)}`} MB</p>
         <h1>{r.h1}</h1>
         <p className={styles.lead}>{r.summary}</p>
       </div></header>
@@ -49,7 +50,7 @@ export default async function ResourcePage({ params }: { params: Promise<{ slug:
         <div>
           <h2>What is inside</h2>
           <ul>{r.inside.map(item => <li key={item}>{item}</li>)}</ul>
-          {r.toc && <><h2>Contents</h2><ol>{r.toc.map(item => <li key={item}>{item}</li>)}</ol></>}
+          {r.toc && <><h2>{excel ? 'The sheets' : 'Contents'}</h2><ol>{r.toc.map(item => <li key={item}>{item}</li>)}</ol></>}
           {r.sample && <><h2>A few entries from inside</h2><ul>{r.sample.map(s => <li key={s.title}><strong>{s.title}.</strong> {s.text}</li>)}</ul></>}
           <h2>Who it is for</h2>
           <p>{r.forWho}</p>
@@ -57,7 +58,7 @@ export default async function ResourcePage({ params }: { params: Promise<{ slug:
           <h2>Related</h2>
           <div className={styles.related}>{r.related.map(l => <Link key={l.href} href={l.href}>{l.label} ↗</Link>)}<Link href="/resources">All free resources ↗</Link></div>
         </div>
-        <DownloadForm title={r.h1} file={r.file} />
+        <DownloadForm title={r.h1} file={r.file} labels={excel ? { heading: 'Get the free Excel template', button: 'Download free template', done: 'Download the Excel file' } : undefined} />
       </div></section>
       <ContactSection homeHref="/" />
     </main>

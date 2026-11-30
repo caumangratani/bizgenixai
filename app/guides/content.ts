@@ -7,6 +7,7 @@
 import { tallyFinanceGuides } from './tally-finance';
 import { globalGuides } from './global';
 import { trainingGuides } from './training';
+import { misGuides } from './mis';
 
 export type Guide = {
   slug: string;
@@ -466,7 +467,7 @@ export const guides: Guide[] = [
     description: 'What an MIS report is, which TallyPrime reports go into it, a simple monthly format and illustrative sample report for business owners, and the settings needed first.',
     answer: 'An MIS report turns 8 core TallyPrime reports (Profit & Loss, Balance Sheet, Cash Flow, Funds Flow, Ratio Analysis, Bills Receivable, Bills Payable and Stock Summary) into one monthly decision summary for the owner. Tally has no single built-in report called “MIS”, so you assemble these views side by side against last month and last year before acting.',
     date: '2026-11-15',
-    updated: '2026-11-28',
+    updated: '2026-11-30',
     tags: ['Tally', 'MIS Reporting', 'Business Intelligence'],
     minutes: 6,
     html: `
@@ -488,7 +489,16 @@ export const guides: Guide[] = [
 <tr><td>Are the basics healthy?</td><td>Ratio Analysis</td><td>Gateway of Tally → Ratio Analysis</td></tr>
 <tr><td>Which branch or department earns?</td><td>Cost Centre reports</td><td>Display More Reports → Statements of Accounts → Cost Centres</td></tr>
 </tbody></table></div>
-<p>Three keys do most of the work inside these reports. <strong>Alt+C</strong> adds a column so you can place another period next to the current one. <strong>Alt+N</strong> adds columns automatically, for example month by month. <strong>F6</strong> inside the outstanding reports switches to the age-wise view. <strong>Alt+E</strong> exports the report to Excel or PDF.</p>
+<p>Four keys do most of the work inside these reports. <strong>Alt+C</strong> adds a column so you can place another period next to the current one. <strong>Alt+N</strong> adds columns automatically, for example month by month. <strong>F6</strong> inside the outstanding reports switches to the age-wise view. <strong>Alt+E</strong> exports the report to Excel or PDF.</p>
+
+<h2>MIS report in TallyPrime: the same reports under new menu names</h2>
+<p>TallyPrime has no menu called MIS, and Tally.ERP 9 did not have one either. The reports are the same in both versions. Only the route to them changed.</p>
+<ul>
+<li><strong>Display More Reports.</strong> What sat under “Display” in Tally.ERP 9 is under “Display More Reports” on the Gateway of Tally in TallyPrime.</li>
+<li><strong>Go To.</strong> Press <code>Alt+G</code> on any screen and type the name of a report, such as Ratio Analysis or Ageing Analysis. It is the quickest way to move between the reports of an MIS pack.</li>
+<li><strong>Period.</strong> Press <code>Alt+F2</code> to set the month. <code>F2</code> changes a single date.</li>
+<li><strong>Exception Reports.</strong> Display More Reports → Exception Reports lists negative cash and negative stock. Run it before you trust any other page.</li>
+</ul>
 
 <h2>A simple monthly MIS format for an owner</h2>
 <p>Keep the pack to what will be read. One page per item is enough.</p>
@@ -503,6 +513,7 @@ export const guides: Guide[] = [
 <li><strong>Dues to the government.</strong> GST and TDS payable, and the due dates.</li>
 <li><strong>Five ratios.</strong> Gross profit %, net profit %, current ratio, receivable days and stock turnover, all of which Ratio Analysis shows.</li>
 </ol>
+<p>The full pack, page by page, with a filled sample and a free Excel template, is in our <a href="/guides/monthly-mis-report-format">monthly MIS report format</a>.</p>
 
 <h2>Settings that must be on first</h2>
 <p>An MIS report is only as good as the entries behind it. Check these before trusting the numbers.</p>
@@ -545,8 +556,18 @@ export const guides: Guide[] = [
 <tr><td>Receivables &gt; 60 days</td><td>22.4</td><td>15.6</td><td>14.0</td><td>Which 5 dealers account for the ₹6.8L jump in overdue bills?</td></tr>
 <tr><td>Slow stock &gt; 90 days</td><td>18.0</td><td>16.5</td><td>12.5</td><td>Which items should be paused from the next purchase order?</td></tr>
 </tbody></table></div>
+
+<h2>More on MIS reports</h2>
+<ul>
+<li><a href="/guides/monthly-mis-report-format">Monthly MIS report format</a>: the nine-page pack, a filled sample and a free Excel template.</li>
+<li><a href="/guides/monthly-reports-in-tally">Which reports to prepare every month in Tally</a>: three checks and nine reports, in order.</li>
+<li><a href="/guides/types-of-mis-reports">Types of MIS reports</a>: eight kinds, with examples and who reads each.</li>
+<li><a href="/guides/mis-report-for-manufacturing-company">MIS report for a manufacturing company</a>: the factory pages and twelve KPIs.</li>
+<li><a href="/guides/dead-stock-inventory-ageing-in-tally">Dead stock in Tally</a> and the <a href="/guides/cash-conversion-cycle-from-tally">cash conversion cycle</a>: the numbers behind the stock and cash pages.</li>
+</ul>
 `,
     faqs: [
+      ['What is the full form of MIS in Tally?', 'MIS stands for Management Information System. In Tally it means the set of reports an owner or manager reads to run the business: profit, cash, receivables, payables, stock and ratios. It is not a single menu or report in TallyPrime.'],
       ['Does Tally have a built-in MIS report?', 'No single report in TallyPrime is called MIS. Profit & Loss, Balance Sheet, Cash Flow, Funds Flow, Ratio Analysis, Outstandings, Stock Summary and Cost Centre reports together make up an MIS report. You compare periods with Alt+C or Alt+N and export with Alt+E.'],
       ['How do I get a receivables ageing report in Tally?', 'Open Display More Reports → Statements of Accounts → Outstandings → Receivables, then press F6 for the age-wise view and set the ageing periods, for example 0–30, 31–60, 61–90 and over 90 days. Bill-wise details must be enabled on the customer ledgers.'],
       ['How often should an MIS report be prepared?', 'Monthly is the usual minimum. Cash, receivables and overdue payables are worth checking weekly, because those are the items where a delay of a few weeks costs money.'],
@@ -696,3 +717,5 @@ guides.push(...tallyFinanceGuides);
 // Guides for clients outside India (Claude).
 guides.push(...globalGuides);
 guides.push(...trainingGuides);
+// MIS reporting cluster (Claude). Generated from markdown: see the note at the top of ./mis.ts.
+guides.push(...misGuides);

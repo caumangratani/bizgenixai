@@ -61,7 +61,7 @@ export default function PrivacyPolicyPage() {
             <h2>12. Changes to This Privacy Policy</h2>
             <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date.</p>
             <h2>13. Contact Information</h2>
-            <p>Bizgenix AI Solutions Pvt Ltd<br/>G 13, SILVER RADIENCE-2, Science City Rd,<br/>Sola, Ahmedabad, Gujarat 380060<br/> Email: info@bizgenix.ai<br/>Phone: +91 87806 71906<br/>Website: https://bizgenix.ai/</p>
+            <p>Bizgenix AI Solutions Pvt Ltd<br/>G-13, Silver Radiance-2, Science City Road,<br/>Sola, Ahmedabad, Gujarat 380060<br/> Email: info@bizgenix.ai<br/>Phone: +91 87806 71906<br/>Website: https://bizgenix.ai/</p>
           </article>
         </div>
       </main>

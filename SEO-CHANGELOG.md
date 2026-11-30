@@ -204,3 +204,16 @@ Umang, 30 Nov: "Do not keep or put anything about ICAI right now because they ha
 - Home page institutions strip: the ICAI logo and name removed. Logo files deleted from `public/`.
 - `/courses` gallery (Codex's file): the "AICA Level 1, Surat", "ICAI AICA, Gandhinagar" and "AI for Chartered Accountants, Jamnagar" cards removed; the three photos deleted from `public/corporate-training/`.
 - After this release `grep -rni "icai\|aica" app public` returns nothing visible. Standing rule for every agent: no ICAI or AICA name, logo, photo label or credential on any Bizgenix or Umang property until he says otherwise.
+
+## 30 Nov 2026 (release 4) — MIS cluster, national trainer page, title and address fixes
+
+Why: Umang, 30 Nov: "MIS is getting good response and visibility, create more such content." `/guides/mis-report-in-tally` is the top page in Search Console's Generative AI report (117 of 405 impressions, 28 days) and has 318 search impressions at position 6.7.
+
+- New `app/guides/mis.ts` (generated from markdown in the workspace, `scripts/build-mis-guides.py`): `monthly-mis-report-format`, `monthly-reports-in-tally`, `mis-report-for-manufacturing-company`, `types-of-mis-reports`, `dead-stock-inventory-ageing-in-tally`, `cash-conversion-cycle-from-tally`. TallyPrime paths checked against help.tallysolutions.com. Sample figures fictional and labelled.
+- New free resource `/resources/monthly-mis-report-format-excel` with `public/downloads/monthly-mis-report-format-bizgenix.xlsx` (10 sheets, formulas, cached values). Resources now support `format: 'Excel'` and the kind "Free template".
+- `/guides/mis-report-in-tally`: TallyPrime section, MIS full form FAQ, links to the cluster.
+- `/tally`: new "MIS reports" group; two guides added to "Cash and working capital".
+- New `/ai-trainer-india` (PLAN.md P01), linked from the footer, `/corporate-ai-training`, `/ai-trainer-ahmedabad` and the founder page. No client quotes yet.
+- Guide page template: one "| Bizgenix AI" suffix only (eight guide titles had it twice).
+- `/privacy-policy`, `/data-deletion`: "G-13, Silver Radiance-2, Science City Road".
+- `llms.txt`: the eight new pages.

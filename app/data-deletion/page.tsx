@@ -29,7 +29,7 @@ export default function DataDeletionPage() {
             <p>Please send your request with the following details:</p>
             <ul><li>Full Name</li><li>Registered Mobile Number</li><li>Email Address (if applicable)</li><li>Reason for Data Deletion Request</li></ul>
             <h2>Contact Information</h2>
-            <p>Bizgenix AI Solutions Pvt Ltd<br/>G 13, SILVER RADIENCE-2, Science City Rd,<br/>Sola, Ahmedabad, Gujarat 380060</p>
+            <p>Bizgenix AI Solutions Pvt Ltd<br/>G-13, Silver Radiance-2, Science City Road,<br/>Sola, Ahmedabad, Gujarat 380060</p>
             <p>Email: <a href="mailto:info@bizgenix.ai?subject=Data%20Deletion%20Request">info@bizgenix.ai</a><br/>Phone: <a href="tel:+918780671906">+91 87806 71906</a></p>
             <h2>Processing Time</h2>
             <p>After verifying your identity, we will process your request within 7 business days.</p>

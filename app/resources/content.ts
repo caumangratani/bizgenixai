@@ -10,7 +10,9 @@
 
 export type Resource = {
   slug: string;
-  kind: 'Free AI guide' | 'Brochure' | 'Profile';
+  kind: 'Free AI guide' | 'Free template' | 'Brochure' | 'Profile';
+  /** File type. Default PDF. For Excel, `pages` is the number of sheets. */
+  format?: 'PDF' | 'Excel';
   title: string;
   h1: string;
   description: string;
@@ -209,6 +211,39 @@ export const resources: Resource[] = [
     toc: ["The most expensive work in a business is the work between its systems", "One partner to advise, build and train", "Eight things we build, again and again", "Growth Intelligence and four more platforms built and owned by us", "Proof first: systems in production, with numbers", "Business, finance and technology at one table", "Start small, scale on results"],
     faqs: [["What is in the company profile?", "Bizgenix AI’s four practices, five products, method, production systems with numbers, and leadership."], ["Who should download it?", "Procurement teams, partners and anyone evaluating Bizgenix AI as a vendor."]],
     related: [{ label: 'About Bizgenix AI', href: '/about' }, { label: 'Case studies', href: '/case-studies' }],
+  },
+  {
+    slug: 'monthly-mis-report-format-excel',
+    kind: 'Free template',
+    format: 'Excel',
+    title: 'Monthly MIS Report Format in Excel (Free Template)',
+    h1: 'Monthly MIS report format in Excel: a free nine-page template',
+    description: 'Free Excel template for a monthly MIS report: summary, profit, cash, receivables, payables, stock, sales, expenses and statutory dues, with formulas and a filled sample.',
+    summary: 'A ready monthly MIS format for an owner-run business. Nine sheets, one for each page of the pack, with the change and percentage columns already worked out. Type your Tally figures into the yellow cells, and the summary page fills itself.',
+    inside: [
+      'Nine sheets in a fixed order: summary, profit, cash, receivables, payables, stock, sales, expenses and statutory dues',
+      'Formulas for change against last month, gross and net profit %, ageing shares and budget variance',
+      'A summary sheet that reads the other eight, with space for three actions, an owner and a date',
+      'A filled sample in ₹ lakh, so you can see how each page reads before you replace the figures',
+      'A “Read me” sheet with the TallyPrime menu path for every number',
+    ],
+    forWho: 'Business owners, accounts heads and CAs who prepare a monthly pack from Tally and want one fixed format. It suits trading, distribution and service businesses as it is. Manufacturers can add their production pages to it.',
+    file: '/downloads/monthly-mis-report-format-bizgenix.xlsx',
+    pages: 10,
+    sizeMb: 0.1,
+    toc: ['Read me: how to use the workbook, and where each number is in TallyPrime', '1. Summary: twelve headline numbers and three actions', '2. Profit: sales, gross profit, expenses and net profit', '3. Cash: opening balance, money in, money out, closing balance by bank', '4. Receivables: age-wise outstanding and the ten largest overdue customers', '5. Payables: what is due in 30 days and what is overdue', '6. Stock: by category and by age', '7. Sales: by customer and by product group', '8. Expenses: each head against last month and budget', '9. Statutory dues: GST, TDS, PF, ESI and loan instalments with due dates'],
+    sample: [
+      { title: 'The summary sheet', text: 'Twelve numbers next to last month and the same month last year. In the sample, sales rise by ₹13 lakh while the bank balance falls by ₹4.6 lakh, because the growth went into receivables and stock.' },
+      { title: 'The receivables sheet', text: 'Four age bands with the share of each, then the ten largest overdue customers with a column for who will call and the date the customer promised.' },
+      { title: 'The expenses sheet', text: 'Seven expense heads against last month and against budget, and expenses as a share of sales.' },
+    ],
+    faqs: [
+      ['Is the MIS template free?', 'Yes. Fill the short form and the Excel file downloads straight away. The sample figures in it are fictional and are there only to show how each page reads.'],
+      ['Does the template work with Tally?', 'Yes. Every sheet says which TallyPrime report the numbers come from. You export or read the figures from Tally and type them into the yellow cells. The template does not connect to Tally by itself.'],
+      ['Can I use it in Google Sheets?', 'Yes. Upload the file to Google Drive and open it with Google Sheets. The formulas are simple sums, differences and percentages, so they work the same way.'],
+      ['Can I change the pages?', 'Yes. Add or rename expense heads, customers and stock categories. Keep the nine pages in the same order every month so that the reader knows where to look.'],
+    ],
+    related: [{ label: 'Monthly MIS report format, explained page by page', href: '/guides/monthly-mis-report-format' }, { label: 'MIS report in Tally', href: '/guides/mis-report-in-tally' }, { label: 'Which reports to prepare every month in Tally', href: '/guides/monthly-reports-in-tally' }, { label: 'Growth Intelligence for Tally', href: '/products/growth-intelligence' }],
   },
 ];
 

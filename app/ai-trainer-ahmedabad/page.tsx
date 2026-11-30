@@ -67,6 +67,7 @@ const content: ServiceContent = {
     { q: 'Can I watch a session before booking?', a: 'Yes. The video library on this site has recorded lessons from live sessions, each with a written summary and chapters.' },
   ],
   related: [
+    { label: 'AI trainer in India: training for teams in any city', href: '/ai-trainer-india' },
     { label: 'Corporate AI training', href: '/corporate-ai-training' },
     { label: 'Scale With AI workshops and course', href: '/scale-with-ai' },
     { label: 'AI training in Gujarati for small businesses', href: '/guides/ai-training-in-gujarati-for-small-businesses' },

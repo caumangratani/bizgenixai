@@ -12,7 +12,8 @@ export const metadata: Metadata = pageMeta({ title, description, path: '/tally' 
 
 const groups: { heading: string; intro: string; slugs: string[] }[] = [
   { heading: 'Start here', intro: 'The weekly habit and the monthly pack every owner on Tally should have.', slugs: ['tally-weekly-owner-review', 'finance-dashboard-owner-review', 'mis-report-in-tally'] },
-  { heading: 'Cash and working capital', intro: 'See shortfalls weeks ahead and get paid sooner.', slugs: ['cash-flow-forecast-from-tally', 'recover-pending-payments-from-dealers', 'tally-receivables-dashboard-checklist'] },
+  { heading: 'MIS reports', intro: 'The monthly pack: the format, the reports behind it, the types, and the factory version.', slugs: ['monthly-mis-report-format', 'monthly-reports-in-tally', 'types-of-mis-reports', 'mis-report-for-manufacturing-company'] },
+  { heading: 'Cash and working capital', intro: 'See shortfalls weeks ahead, find money stuck in stock and get paid sooner.', slugs: ['cash-flow-forecast-from-tally', 'cash-conversion-cycle-from-tally', 'dead-stock-inventory-ageing-in-tally', 'recover-pending-payments-from-dealers', 'tally-receivables-dashboard-checklist'] },
   { heading: 'Connecting Tally', intro: 'Connectors, dashboards and how Tally data reaches other software.', slugs: ['tally-dashboard-software-compared', 'tally-connector-business-dashboard', 'connect-tally-to-ai-mcp'] },
   { heading: 'AI, connectors and MCP', intro: 'How Tally data reaches AI safely, and what AI should and should not do in accounting.', slugs: ['tally-mcp-ai-assistant', 'ai-in-accounting-for-tally-businesses'] },
   { heading: 'Finance leadership', intro: 'From virtual CFO to Chief Value Officer: who reads the books and decides.', slugs: ['chief-value-officer', 'chief-value-officer-ai-finance', 'virtual-cfo'] },

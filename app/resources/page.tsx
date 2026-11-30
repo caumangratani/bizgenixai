@@ -12,6 +12,7 @@ export const metadata: Metadata = pageMeta({ title, description, path: '/resourc
 
 const groups: { kind: Resource['kind']; heading: string }[] = [
   { kind: 'Free AI guide', heading: 'Free AI guides from Scale With AI' },
+  { kind: 'Free template', heading: 'Free templates for owners and accounts teams' },
   { kind: 'Brochure', heading: 'Solution and product brochures' },
   { kind: 'Profile', heading: 'Company and founder profiles' },
 ];
@@ -21,7 +22,7 @@ export default function ResourcesPage() {
     '@context': 'https://schema.org',
     '@graph': [
       { '@type': 'CollectionPage', name: 'Bizgenix AI free resources', url: `${SITE_URL}/resources`, description, publisher: { '@id': `${SITE_URL}/#organization` },
-        hasPart: resources.map(r => ({ '@type': 'DigitalDocument', name: r.h1, url: `${SITE_URL}/resources/${r.slug}`, encodingFormat: 'application/pdf', author: { '@id': `${SITE_URL}/#organization` } })) },
+        hasPart: resources.map(r => ({ '@type': 'DigitalDocument', name: r.h1, url: `${SITE_URL}/resources/${r.slug}`, encodingFormat: r.format === 'Excel' ? 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet' : 'application/pdf', author: { '@id': `${SITE_URL}/#organization` } })) },
       { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` }, { '@type': 'ListItem', position: 2, name: 'Resources', item: `${SITE_URL}/resources` }] },
     ],
   };
@@ -33,15 +34,15 @@ export default function ResourcesPage() {
         <nav className={styles.breadcrumbs} aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span><span aria-current="page">Resources</span></nav>
         <p className={styles.eyebrow}>Free resources</p>
         <h1>Free AI guides, prompt libraries and brochures.</h1>
-        <p className={styles.lead}>The material we use in Scale With AI classrooms and client work, as free PDFs. Pick one, tell us where to reach you, and the download starts straight away.</p>
+        <p className={styles.lead}>The material we use in Scale With AI classrooms and client work, as free PDFs and templates. Pick one, tell us where to reach you, and the download starts straight away.</p>
       </div></header>
       {groups.map(group => <section className={styles.section} key={group.kind} aria-label={group.heading}><div className={styles.container}>
         <h2 className={styles.groupTitle}>{group.heading}</h2>
         <div className={styles.grid}>{resources.filter(r => r.kind === group.kind).map(r => <article className={styles.card} key={r.slug}>
-          <span className={styles.meta}>{r.kind} · {r.pages} pages · PDF</span>
+          <span className={styles.meta}>{r.kind} · {r.pages} {r.format === 'Excel' ? 'sheets · Excel' : 'pages · PDF'}</span>
           <h3><Link href={`/resources/${r.slug}`}>{r.h1}</Link></h3>
           <p>{r.summary}</p>
-          <Link className={styles.cardLink} href={`/resources/${r.slug}`}>Get the PDF ↓</Link>
+          <Link className={styles.cardLink} href={`/resources/${r.slug}`}>{r.format === 'Excel' ? 'Get the template' : 'Get the PDF'} ↓</Link>
         </article>)}</div>
       </div></section>)}
       <ContactSection homeHref="/" />
