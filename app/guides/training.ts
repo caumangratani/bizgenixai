@@ -74,7 +74,7 @@ export const trainingGuides: Guide[] = [
 </ul>
 
 <h2>Choosing a trainer</h2>
-<p>Ask whether the trainer implements AI in real businesses, whether sessions will use your own workflows, whether policy and privacy are covered, and what participants leave with. Our <a href="/guides/evaluate-corporate-ai-training">corporate AI training buyer checklist</a> goes through these questions in detail, and CA and accounting firms can start with <a href="/guides/ai-training-for-ca-accounting-firms">AI training for CA firms</a>.</p>
+<p>Ask whether the trainer implements AI in real businesses, whether sessions will use your own workflows, whether policy and privacy are covered, and what participants leave with. Our <a href="/guides/evaluate-corporate-ai-training">corporate AI training buyer checklist</a> goes through these questions in detail.</p>
 
 <h2>What drives the cost</h2>
 <p>Corporate AI training is priced on the number of participants and sessions, the amount of customisation to your workflows, and whether it is online or on site (on-site training outside the trainer’s city usually adds travel and stay at actuals). Ask for a written agenda and quote after a scoping call rather than a per-head rate on a generic syllabus.</p>
@@ -104,7 +104,7 @@ export const trainingGuides: Guide[] = [
     photo: { src: '/training/scale-with-ai-ahmedabad-laptops.jpg', alt: 'Participants building on laptops during the Scale With AI workshop in Ahmedabad', caption: 'Participants building on their own laptops at Scale With AI, Ahmedabad, October 2026.' },
     html: `
 <h2>Who a one-day AI workshop is for</h2>
-<p>Business owners, founders, chartered accountants, consultants and managers who already know AI matters but still start every task with a blank chat window. One day will not make you an engineer. It should move you from collecting prompts to running a few AI systems in your own work.</p>
+<p>Business owners, founders, consultants and managers who already know AI matters but still start every task with a blank chat window. One day will not make you an engineer. It should move you from collecting prompts to running a few AI systems in your own work.</p>
 
 <h2>What a good day covers</h2>
 <p>Here is the shape of the agenda we use at <a href="/scale-with-ai">Scale With AI</a>, our one-day workshop for business owners. Whoever you learn from, look for something similar.</p>

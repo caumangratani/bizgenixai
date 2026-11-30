@@ -20,6 +20,9 @@ const nextConfig: NextConfig = {
       // One hostname: www goes to the apex domain.
       { source: '/:path*', has: [{ type: 'host', value: 'www.bizgenix.ai' }], destination: 'https://bizgenix.ai/:path*', permanent: true },
       // Old URLs that Google still shows under the brand result.
+      // CA-firm guides removed 30 Nov 2026 (Umang, 29 Nov: no CA-firm framing).
+      { source: '/guides/ai-training-for-ca-accounting-firms', destination: '/corporate-ai-training', permanent: true },
+      { source: '/guides/ai-audit-automation-for-ca-firms', destination: '/guides/ai-in-accounting-for-tally-businesses', permanent: true },
       { source: '/solutions', destination: '/custom-solutions', permanent: true },
       { source: '/services', destination: '/custom-solutions', permanent: true },
       { source: '/careers', destination: '/about', permanent: true },

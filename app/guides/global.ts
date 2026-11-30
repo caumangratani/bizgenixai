@@ -1,5 +1,5 @@
 // Guides for clients outside India (owned by Claude; see seo-audit-nov-2026/COORDINATION.md).
-// Facts: team of 24 in Ahmedabad; international projects start from USD/EUR 500 (owner-confirmed 15 Nov 2026);
+// Facts: team of about 20 in Ahmedabad (Umang, 29 Nov 2026); international projects start from USD/EUR 500 (owner-confirmed 15 Nov 2026);
 // 50% advance and milestones; hosting/APIs on the client's accounts; prototype-first delivery. No client names abroad.
 import type { Guide } from './content';
 
@@ -17,7 +17,7 @@ export const globalGuides: Guide[] = [
     title: 'Hiring an AI Development Company in India: Buyer Guide',
     h1: 'How to hire an AI development company in India: a buyer’s guide for US, UK, UAE and Singapore businesses',
     description: 'What to check before you hire an Indian AI development or automation partner: scope, pricing models, time zones, data protection, ownership, and the questions that separate a working system from a demo.',
-    answer: 'Hire an Indian AI development company around 1 clear workflow and a written definition of done: insist on a working prototype on your own data in 7–10 working days before committing to a full build, and put code ownership and data access in writing. Small single-workflow builds with an Indian team of 24 like Bizgenix AI start from USD 500 or EUR 500; for what drives quotes, see our AI automation cost guide.',
+    answer: 'Hire an Indian AI development company around 1 clear workflow and a written definition of done: insist on a working prototype on your own data in 7–10 working days before committing to a full build, and put code ownership and data access in writing. Small single-workflow builds with an Indian team of about 20 like Bizgenix AI start from USD 500 or EUR 500; for what drives quotes, see our AI automation cost guide.',
     date: '2026-11-22',
     updated: '2026-11-28',
     tags: ['AI Development', 'Outsourcing', 'Custom AI Solutions'],
@@ -91,7 +91,7 @@ export const globalGuides: Guide[] = [
 </ul>
 
 <h2>How Bizgenix AI works with clients outside India</h2>
-<p>We are an AI consulting and AI development company in Ahmedabad with a team of 24. We start with one workflow, put a working first version in front of your team, and refine it from real use. International projects start from USD 500 or EUR 500 for a small, clearly scoped workflow; larger systems are quoted after a written scope. Systems run on your accounts, and data access and handover are agreed before work starts. See <a href="/guides/cost-to-build-ai-automation-or-agent">what drives the cost to build an AI automation or agent</a>.</p>
+<p>We are an AI consulting and AI development company in Ahmedabad with a team of about 20. We start with one workflow, put a working first version in front of your team, and refine it from real use. International projects start from USD 500 or EUR 500 for a small, clearly scoped workflow; larger systems are quoted after a written scope. Systems run on your accounts, and data access and handover are agreed before work starts. See <a href="/guides/cost-to-build-ai-automation-or-agent">what drives the cost to build an AI automation or agent</a>.</p>
 `,
     faqs: [
       ['How much does it cost to hire an AI development company in India?', 'It depends on scope. A single, clearly defined workflow can start in the hundreds of US dollars; larger systems are priced after a written scope. Running costs such as hosting, AI usage and messaging are billed separately by those providers.'],
@@ -214,7 +214,7 @@ export const globalGuides: Guide[] = [
 </ul>
 
 <h2>How Bizgenix AI scopes and prices international builds</h2>
-<p>Bizgenix AI works remotely from Ahmedabad with a team of 24, and builds for businesses in the US, UK, UAE, Singapore, Australia and Canada. Small, single-workflow automations start from <strong>USD 500 or EUR 500</strong>, with a working first version on your data typically ready in <strong>7–10 working days</strong>. Larger multi-step systems are scoped in writing first, billed in milestones, and deployed onto your own cloud and AI provider accounts. See our <a href="/global">clients outside India</a> page and our <a href="/guides/hire-ai-development-company-india">buyer guide to hiring an Indian AI development team</a>.</p>
+<p>Bizgenix AI works remotely from Ahmedabad with a team of about 20, and builds for businesses in the US, UK, UAE, Singapore, Australia and Canada. Small, single-workflow automations start from <strong>USD 500 or EUR 500</strong>, with a working first version on your data typically ready in <strong>7–10 working days</strong>. Larger multi-step systems are scoped in writing first, billed in milestones, and deployed onto your own cloud and AI provider accounts. See our <a href="/global">clients outside India</a> page and our <a href="/guides/hire-ai-development-company-india">buyer guide to hiring an Indian AI development team</a>.</p>
 `,
     faqs: [
       ['What is the minimum budget to build a custom AI workflow?', 'At Bizgenix AI, small single-workflow builds for international clients start from USD 500 or EUR 500, scoped in writing before work begins. Larger multi-system agents depend on integrations, approval rules and UI requirements.'],

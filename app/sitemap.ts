@@ -9,7 +9,7 @@ import { editions } from './scale-with-ai/editions';
 
 const BASE = 'https://bizgenix.ai';
 // Last substantive update of the page group. Change it when those pages change.
-const SITE_UPDATED = new Date('2026-11-28');
+const SITE_UPDATED = new Date('2026-11-30');
 const CASE_STUDIES_UPDATED = new Date('2026-11-14');
 
 const routes: { path: string; priority: number }[] = [

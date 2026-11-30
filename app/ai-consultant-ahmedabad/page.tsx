@@ -63,7 +63,6 @@ const content: ServiceContent = {
   related: [
     { label: 'AI trainer in Ahmedabad', href: '/ai-trainer-ahmedabad' },
     { label: 'Compare products and custom development', href: '/blog/custom-ai-vs-ready-made-software' },
-    { label: 'Training for CA and accounting firms', href: '/guides/ai-training-for-ca-accounting-firms' },
     { label: 'AI consulting', href: '/ai-consulting' },
     { label: 'AI automation', href: '/ai-automation' },
     { label: 'AI training and workshops', href: '/courses' },

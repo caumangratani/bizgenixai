@@ -180,3 +180,13 @@ Review of `eda3aa1` (Gemini's block). Numbers were sound; these were corrected:
 - AI-audit guide answer named two routines the body does not name; now given as examples.
 - Em dashes in the new answers replaced with plain punctuation (house style).
 - `public/llms.txt`: Company facts and People moved to the top; the Tally and Growth Intelligence section now follows Products.
+
+## 30 Nov 2026 — Facts release from Grok Bot's copy-fix pack (Claude deploys)
+
+Source: workspace branch `next-level-2026-11-29` (`FACTS.md` v1.1, `copy-fixes/`), built on Umang's answers of 29 Nov. Each item was checked against the source before applying.
+
+- BZ01–BZ19: team "about 20" (was 24) in five places; Biz Bridge Consulting Group described as his former firm, now closed; the ICAI AICA faculty line removed; "Virtual CFO guidance" on the home page is now "Chief Value Officer guidance"; "owners and CAs" wording replaced; `llms.txt` updated.
+- BZ20–BZ21: the two CA-firm guides removed, with permanent redirects (`/guides/ai-training-for-ca-accounting-firms` → `/corporate-ai-training`; `/guides/ai-audit-automation-for-ca-firms` → `/guides/ai-in-accounting-for-tally-businesses`). Every link to them removed, including one in `app/courses/page.tsx` (Codex's file; the link would have pointed at a redirect).
+- BZ23: `/terms` said the company "provides architecture, planning, design, interior, consultation" (template text). Now states what we do. Company name corrected to "Bizgenix AI Solutions Pvt Ltd" on `/terms`, `/privacy-policy` and `/data-deletion`.
+- Also: the Growth Intelligence page badge read "Tally & Virtual CFO"; now "Chief Value Officer for Tally". Footer links to `/ai-trainer-ahmedabad` (it had no link from the home page).
+- Not changed, waiting on Umang (FACTS.md open question 6): the ICAI logo in the home page institutions strip and the "ICAI AICA" and "AI for Chartered Accountants" session labels on `/courses`; "Chartered accountants" in the `/courses` audience list (Codex's file).

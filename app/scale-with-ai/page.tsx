@@ -79,7 +79,7 @@ const content: ServiceContent = {
     { q: 'Who is Dr. CA Umang Ratani?', a: 'He is the Founder and CEO of Bizgenix AI, a chartered accountant and TEDx speaker who has advised more than 1,000 businesses over 13+ years. He has trained more than 2,000 business owners on AI, and more than 20,000 professionals across his career.' },
     { q: 'Where have Scale With AI events been held?', a: 'Ahmedabad, Surat, Mumbai and Vadodara, with a fifth edition at Hyatt Ahmedabad on 31 October 2026. The next city and date are published on event.bizgenix.ai.' },
     { q: 'Is there an online or recorded version?', a: 'Yes. The full Cohort 1 classroom is available as a 12-module recorded programme at course.bizgenix.ai for ₹15,000 + 18% GST (₹17,700 in total), with 12 months of access, notes, prompts, quizzes, transcripts and workbooks.' },
-    { q: 'Do I need to know coding?', a: 'No. Scale With AI was taught to business owners, chartered accountants, managers and students with no coding assumed. You need a laptop and the willingness to build alongside the session.' },
+    { q: 'Do I need to know coding?', a: 'No. Scale With AI was taught to business owners, managers, professionals and students with no coding assumed. You need a laptop and the willingness to build alongside the session.' },
     { q: 'Can a company book Scale With AI for its team?', a: 'Yes. Corporate AI training uses the same build-along method with examples from your own departments. See the corporate AI training page or send an enquiry.' },
   ],
   related: [

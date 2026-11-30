@@ -13,7 +13,7 @@ const content: ServiceContent = {
   serviceType: 'Custom AI development, AI automation and AI consulting',
   areaServedCountries: ['United States', 'United Kingdom', 'United Arab Emirates', 'Singapore', 'Australia', 'Canada', 'India'],
   h1: 'Custom AI solutions and AI automation for businesses in the US, UK, UAE and Singapore, built by an India-based team.',
-  lead: 'Bizgenix AI is an AI consulting and AI development company based in Ahmedabad, India, with a team of 24. We build AI automations, AI agents, CRM and WhatsApp workflows, voice agents and business dashboards around how your business already works, and we train your team to use them. Engagements are remote, start with one workflow, and begin from USD 500 depending on scope.',
+  lead: 'Bizgenix AI is an AI consulting and AI development company based in Ahmedabad, India, with a team of about 20. We build AI automations, AI agents, CRM and WhatsApp workflows, voice agents and business dashboards around how your business already works, and we train your team to use them. Engagements are remote, start with one workflow, and begin from USD 500 depending on scope.',
   primaryCta: 'Tell us about one workflow',
   whatTitle: 'What clients outside India ask us to build.',
   whatIntro: 'The same work we deliver for Indian businesses, scoped and run remotely.',

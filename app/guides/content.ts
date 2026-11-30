@@ -301,7 +301,7 @@ export const guides: Guide[] = [
     "Buyer guide"
   ],
   "minutes": 4,
-  "html": "<h2>Start with the task, not the tool list</h2><p>A sales team preparing meeting notes, a finance team explaining a variance and an operations team drafting a standard procedure need different exercises. Write down the task, its current inputs, who reviews the result and what a useful output looks like. A long list of tools does not establish that participants will be able to complete that work.</p><h2>Prepare a short training brief</h2><ul><li>Roles attending and their current level of familiarity with AI.</li><li>One representative workflow and an anonymised example.</li><li>Approved tools, account access and any restrictions on business data.</li><li>Expected output and the person who will check it.</li><li>Delivery format, time available and accessibility needs.</li></ul><p>Provide sample material without confidential client details. Agree a secure process before any sensitive information is used.</p><h2>Ask the provider to demonstrate the exercise</h2><p>Request a sample agenda showing time for instruction, practice and review. Ask how an instructor handles an incorrect answer, missing source or unsuitable recommendation. Participants should learn how to verify outputs and decide when not to use AI, as well as how to write a prompt.</p><h2>Use an assessment that reflects the work</h2><p>Give participants a comparable task before and after the programme. Review accuracy, completeness, appropriate source use and required corrections. Record time only when the start and end conditions are comparable. Faster completion is not a useful improvement if it introduces errors or creates more review work.</p><h2>Separate training from implementation</h2><p>A workshop can teach a process, but a production integration may also need software development, access controls, data preparation and testing. Ask which deliverables belong to the training engagement and which require a separate implementation scope. Avoid treating a classroom demonstration as a deployed system.</p><h2>Plan adoption before the session</h2><p>Choose an internal owner, maintain approved examples and schedule a review of actual work samples. Record questions and failure cases so the team can improve its instructions. Agree any follow-up support with the provider explicitly rather than assuming it is included.</p><h2>Seven questions to ask before booking</h2><ol><li>Which roles and tasks does this programme address?</li><li>What will each participant produce during practice?</li><li>Which accounts or licences must we arrange?</li><li>How will confidential data be handled?</li><li>How will output quality be checked?</li><li>What is included in follow-up support?</li><li>What would require a separate implementation project?</li></ol><h2>Discuss your requirements with Bizgenix AI</h2><p>Bizgenix AI offers corporate AI training and practical workshops alongside AI consulting and custom solutions. Umang Ratani is the founder of Bizgenix AI. Use the <a href=\"/courses#corporate-training\">training page</a> to explore formats and real session photographs, or read the <a href=\"/guides/ai-training-for-ca-accounting-firms\">guide for CA and accounting firms</a>. Scope, timing and commercial terms are agreed after reviewing your requirements.</p>",
+  "html": "<h2>Start with the task, not the tool list</h2><p>A sales team preparing meeting notes, a finance team explaining a variance and an operations team drafting a standard procedure need different exercises. Write down the task, its current inputs, who reviews the result and what a useful output looks like. A long list of tools does not establish that participants will be able to complete that work.</p><h2>Prepare a short training brief</h2><ul><li>Roles attending and their current level of familiarity with AI.</li><li>One representative workflow and an anonymised example.</li><li>Approved tools, account access and any restrictions on business data.</li><li>Expected output and the person who will check it.</li><li>Delivery format, time available and accessibility needs.</li></ul><p>Provide sample material without confidential client details. Agree a secure process before any sensitive information is used.</p><h2>Ask the provider to demonstrate the exercise</h2><p>Request a sample agenda showing time for instruction, practice and review. Ask how an instructor handles an incorrect answer, missing source or unsuitable recommendation. Participants should learn how to verify outputs and decide when not to use AI, as well as how to write a prompt.</p><h2>Use an assessment that reflects the work</h2><p>Give participants a comparable task before and after the programme. Review accuracy, completeness, appropriate source use and required corrections. Record time only when the start and end conditions are comparable. Faster completion is not a useful improvement if it introduces errors or creates more review work.</p><h2>Separate training from implementation</h2><p>A workshop can teach a process, but a production integration may also need software development, access controls, data preparation and testing. Ask which deliverables belong to the training engagement and which require a separate implementation scope. Avoid treating a classroom demonstration as a deployed system.</p><h2>Plan adoption before the session</h2><p>Choose an internal owner, maintain approved examples and schedule a review of actual work samples. Record questions and failure cases so the team can improve its instructions. Agree any follow-up support with the provider explicitly rather than assuming it is included.</p><h2>Seven questions to ask before booking</h2><ol><li>Which roles and tasks does this programme address?</li><li>What will each participant produce during practice?</li><li>Which accounts or licences must we arrange?</li><li>How will confidential data be handled?</li><li>How will output quality be checked?</li><li>What is included in follow-up support?</li><li>What would require a separate implementation project?</li></ol><h2>Discuss your requirements with Bizgenix AI</h2><p>Bizgenix AI offers corporate AI training and practical workshops alongside AI consulting and custom solutions. Umang Ratani is the founder of Bizgenix AI. Use the <a href=\"/courses#corporate-training\">training page</a> to explore formats and real session photographs. Scope, timing and commercial terms are agreed after reviewing your requirements.</p>",
   "faqs": [
     [
       "How do we measure whether AI training worked?",
@@ -452,46 +452,6 @@ export const guides: Guide[] = [
     "primary": {
       "label": "Discuss a Growth Intelligence demo",
       "href": "/contact?intent=product&product=growth-intelligence"
-    },
-    "secondary": {
-      "label": "Explore all guides",
-      "href": "/guides"
-    }
-  }
-},
-{
-  "slug": "ai-training-for-ca-accounting-firms",
-  "photo": { "src": "/corporate-training/ai-for-cas-jamnagar.png", "alt": "Group photo of participants seated in a training room", "caption": "AI for Chartered Accountants session, Jamnagar — from the Bizgenix training gallery." },
-  "title": "AI Training for CA and Accounting Firms: Planning Guide",
-  "h1": "How should CA and accounting firms plan practical AI training?",
-  "description": "Plan role-based AI training for CA and accounting teams with approved data, review exercises, human responsibility and adoption measures.",
-  "answer": "Start AI training with a few recurring tasks that staff can practise safely, such as summarising approved material, drafting client questions and explaining a checked management report. Define who reviews each output and how confidential information may be used before selecting tools.",
-  "tags": [
-    "Corporate AI Training",
-    "Accounting Firms",
-    "AI Adoption"
-  ],
-  "html": "<h2>Choose tasks by role</h2><p>A partner, reviewer and junior team member need different exercises. A partner might practise turning a verified management report into questions for a business owner. A reviewer might compare a draft summary with its sources. A junior might organise an approved checklist and flag missing information.</p><p>These are suggested learning exercises, not claims of measured client outcomes. Training does not transfer professional responsibility to an AI tool.</p><h2>Agree the data rules first</h2><p>Use fictional or appropriately anonymised examples initially. Confirm the firm's approved tools and permitted uses of client material. Remove unnecessary personal identifiers. Do not assume that a paid account alone makes every upload appropriate.</p><h2>Ask for a practical programme</h2><ol><li>Define the participants, their current experience and one task for each role.</li><li>Demonstrate the task using a controlled source pack.</li><li>Have participants attempt it themselves.</li><li>Introduce missing data or a plausible incorrect answer and practise review.</li><li>Agree an internal owner, a permitted workflow and a follow-up review date.</li></ol><h2>Evaluate the output, not the confidence</h2><p>Check whether a participant can identify the source, distinguish fact from inference and explain what still needs verification. A fluent answer can contain a mistaken amount, date or assumption. For consequential client work, use the firm's normal review and approval controls.</p><h2>Measure adoption after the workshop</h2><p>Choose a small baseline task and record time, corrections and accepted outputs before and after training. Include checking time. A certificate, attendance photograph or completed prompt is not proof of sustained adoption.</p><p>Bizgenix AI offers corporate AI training and workshops with founder Umang Ratani. Discuss departments, participant count, experience, delivery format and intended workflows so the programme can be scoped. No accreditation, CPE credit or guaranteed productivity improvement is implied.</p><p>Related: <a href=\"/courses\">AI training and workshops</a> and <a href=\"/ai-consulting\">AI consulting</a>.</p>",
-  "faqs": [
-    [
-      "Can training use our real client files?",
-      "Begin with fictional or anonymised examples. Use real files only under your firm’s approved access, confidentiality and tool-use process."
-    ],
-    [
-      "How do we choose the right programme?",
-      "Share participant roles, current AI experience, intended tasks, delivery preferences and dates. Agree learning outcomes and review exercises before booking."
-    ]
-  ],
-  "date": "2026-11-15",
-  "updated": "2026-11-15",
-  "minutes": 4,
-  "next": {
-    "eyebrow": "NEXT STEP",
-    "title": "Discuss training for your firm",
-    "text": "Share the workflow, current tools and team involved so we can discuss fit and scope.",
-    "primary": {
-      "label": "Discuss training for your firm",
-      "href": "/contact?intent=training"
     },
     "secondary": {
       "label": "Explore all guides",

@@ -64,13 +64,11 @@ const content: ServiceContent = {
     { q: 'Is the training available in Gujarati?', a: 'Yes. Sessions are run in Gujarati, Hindi and English, and usually move between them as the audience needs.' },
     { q: 'What does corporate AI training cost?', a: 'A full-day in-house session is ₹1,40,000 plus 18% GST. Travel and stay outside Ahmedabad are charged at actuals. Half the fee confirms the date and the balance is due on the day.' },
     { q: 'Do participants need a technical background?', a: 'No. The training is for owners, managers and staff who use a phone and a laptop. Nobody needs to know coding.' },
-    { q: 'Do you train chartered accountants and CA firms?', a: 'Yes. Umang is a Chartered Accountant, and there is a separate guide on AI training for CA and accounting firms on this site.' },
     { q: 'Can I watch a session before booking?', a: 'Yes. The video library on this site has recorded lessons from live sessions, each with a written summary and chapters.' },
   ],
   related: [
     { label: 'Corporate AI training', href: '/corporate-ai-training' },
     { label: 'Scale With AI workshops and course', href: '/scale-with-ai' },
-    { label: 'AI training for CA and accounting firms', href: '/guides/ai-training-for-ca-accounting-firms' },
     { label: 'AI training in Gujarati for small businesses', href: '/guides/ai-training-in-gujarati-for-small-businesses' },
     { label: 'AI consultant in Ahmedabad', href: '/ai-consultant-ahmedabad' },
   ],

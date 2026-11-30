@@ -4,7 +4,7 @@ import ServicePage, { type ServiceContent } from '../../services/ServicePage';
 
 // Founder page (owned by Claude; see seo-audit-nov-2026/COORDINATION.md). Ties the person to the company for search
 // engines and AI answers. Facts only from Team-Brochure-Kit 02-Founder and 03-Facts-Numbers-and-Rules (20 Nov 2026).
-// Rules: no family details; no Thermochem figure (open point); "ICAI AICA Level 1 Faculty" wording only; honorary PhD.
+// Rules: no family details; no Thermochem figure (open point); no ICAI AICA faculty line (removed on Umang's instruction, 29 Nov 2026); Biz Bridge is his former firm, now closed; honorary PhD.
 
 const title = 'Dr. CA Umang Ratani | Founder & CEO, Bizgenix AI | AI Business Architect';
 const description = 'Dr. CA Umang Ratani is the founder and CEO of Bizgenix AI, an AI consulting and AI solutions company in Ahmedabad. Chartered accountant, Virtual CEO to 350+ companies, TEDx speaker and lead trainer of Scale With AI.';
@@ -36,8 +36,8 @@ const content: ServiceContent = {
     { title: 'Creator of Scale With AI', text: 'Full-day AI workshops and a 12-module programme where owners and professionals build with AI on their own business. Held in Ahmedabad, Surat, Mumbai and Vadodara; 2,000+ business owners trained on AI.' },
     { title: 'Growth Intelligence', text: 'The company’s flagship product: a Chief Value Officer for businesses on Tally that reads the books and tells the owner what needs attention this week.' },
     { title: 'Virtual CEO', text: 'The model he introduced: a CEO’s thinking for a company that cannot yet hire one. Used in 350+ companies since 2019, with 1,000+ businesses guided.' },
-    { title: 'Corporate trainer and speaker', text: 'TEDx speaker, ICAI AICA Level 1 Faculty, and trainer to 20,000+ professionals across his career, including 800+ at CMAI in Mumbai (June 2026) and the AI Summit in Gurugram (September 2026).' },
-    { title: 'Author and mentor', text: 'Author of “Choose Success Today”, founder of Biz Bridge Consulting Group, startup mentor, and creator of BCAP, a programme that trains other consultants in his method.' },
+    { title: 'Corporate trainer and speaker', text: 'TEDx speaker and trainer to 20,000+ people across his career, including 800+ at CMAI in Mumbai (June 2026) and the AI Summit in Gurugram (September 2026).' },
+    { title: 'Author and mentor', text: 'Author of “Choose Success Today”, startup mentor, and creator of BCAP, a programme that trains other consultants in his method. Bizgenix AI is now his only company; his former firm, Biz Bridge Consulting Group, is closed.' },
   ],
   extra: {
     title: 'The journey.',
@@ -46,7 +46,7 @@ const content: ServiceContent = {
       { title: 'Origins', text: 'Born in Harij, a small town in Gujarat, and schooled in Gujarati medium.' },
       { title: '2008–2013: qualifications', text: 'Moved to Ahmedabad and qualified as a Chartered Accountant (now FCA), Company Secretary, MBA, M.Com, LLB and NET, paying for it by teaching across the city.' },
       { title: '2013–2018: inside consulting', text: 'Audit showed where businesses bled but gave no way to fix it, so he joined consulting firms to learn sales, systems, management and team building from the inside.' },
-      { title: '2019–2024: the Virtual CEO years', text: 'Founded Biz Bridge Consulting Group and sat inside client companies as their fractional CEO: 350+ companies, a client portfolio of ₹1,000+ Cr. Awarded an honorary PhD in 2022.' },
+      { title: '2019–2024: the Virtual CEO years', text: 'Ran his former consulting firm, Biz Bridge Consulting Group (now closed), and sat inside client companies as their fractional CEO: 350+ companies, a client portfolio of ₹1,000+ Cr. Awarded an honorary PhD in 2022.' },
       { title: '2023–2025: clients ask for automation', text: 'Clients asked him to automate what he had fixed by hand. He built WhatsApp agents, voice agents and dashboards, and in 2025 founded Bizgenix AI Solutions Pvt. Ltd.' },
       { title: '2026: four cities and a product', text: 'Scale With AI filled rooms in Ahmedabad, Surat, Mumbai and Vadodara; CMAI felicitated him in Mumbai; Growth Intelligence went live.' },
     ],

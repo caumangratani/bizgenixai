@@ -22,12 +22,12 @@ export default function TermsPage() {
         </header>
         <div className={styles.content}>
           <article className={styles.policy} aria-labelledby="terms-title">
-            <p><strong>Effective Date:</strong> 1 April 2026<br/><strong>Company Name:</strong> Bizgenix Ai Solution Pvt Ltd<br/><strong>Website:</strong> https://bizgenix.ai/</p>
+            <p><strong>Effective Date:</strong> 1 April 2026<br/><strong>Company Name:</strong> Bizgenix AI Solutions Pvt Ltd<br/><strong>Website:</strong> https://bizgenix.ai/</p>
             <h2>1. Acceptance of Terms</h2>
-            <p>By accessing or using the website, services, or WhatsApp Business communication channels of Bizgenix Ai Solution Pvt Ltd, you agree to comply with and be bound by these Terms of Service.</p>
+            <p>By accessing or using the website, services, or WhatsApp Business communication channels of Bizgenix AI Solutions Pvt Ltd, you agree to comply with and be bound by these Terms of Service.</p>
             <p>If you do not agree with these terms, please do not use our services.</p>
             <h2>2. Services</h2>
-            <p>Bizgenix Ai Solution Pvt Ltd provides architecture, planning, design, interior, consultation, and related professional services.</p>
+            <p>Bizgenix AI Solutions Pvt Ltd provides AI consulting, custom AI solutions and automation, AI software products and corporate AI training.</p>
             <p>All services are subject to availability and may be modified or discontinued at our discretion.</p>
             <h2>3. User Responsibilities</h2>
             <p>Users agree:</p>
@@ -37,13 +37,13 @@ export default function TermsPage() {
             <ul><li>To use respectful and lawful communication</li><li>Not to send spam, abusive content, or malicious files</li><li>That message delivery depends on third-party platforms including Meta and WhatsApp</li></ul>
             <p>We reserve the right to block or restrict communication from users violating these terms.</p>
             <h2>5. Intellectual Property</h2>
-            <p>All website content including text, graphics, logos, designs, images, and branding are the property of Bizgenix Ai Solution Pvt Ltd unless otherwise stated.</p>
+            <p>All website content including text, graphics, logos, designs, images, and branding are the property of Bizgenix AI Solutions Pvt Ltd unless otherwise stated.</p>
             <p>Users may not reproduce, distribute, or use any content without prior written permission.</p>
             <h2>6. Project Information and Estimates</h2>
             <p>Any quotations, timelines, or project estimates shared are subject to revision based on project scope, client requirements, and operational conditions.</p>
             <p>Final agreements and deliverables will be governed by separate project contracts where applicable.</p>
             <h2>7. Limitation of Liability</h2>
-            <p>Bizgenix Ai Solution Pvt Ltd shall not be liable for:</p>
+            <p>Bizgenix AI Solutions Pvt Ltd shall not be liable for:</p>
             <ul><li>Indirect or consequential damages</li><li>Delays caused by third-party services</li><li>Technical interruptions or communication failures</li><li>User misuse of information or services</li></ul>
             <p>Use of the website and communication platforms is at the user&#x27;s own risk.</p>
             <h2>8. Third-Party Platforms</h2>

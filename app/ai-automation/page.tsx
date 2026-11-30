@@ -49,7 +49,7 @@ const content: ServiceContent = {
       { title: 'Built on Indian business tools', text: 'Connects directly to TallyPrime, WhatsApp Business Platform, IndiaMART, Justdial, Gmail, Outlook and Google Sheets without replacing your core software.' },
       { title: 'Human approval before external action', text: 'Payment reminders, quotations and customer messages pause for a named person’s review until the workflow earns trust.' },
       { title: 'Code and accounts stay yours', text: 'Systems run on your cloud hosting and API accounts with written documentation and handover, not locked inside a black box.' },
-      { title: 'India and global delivery', text: 'Based in Ahmedabad with a team of 24. We build for Indian MSMEs, and remotely for businesses in the US, UK, UAE and Singapore, where a single-workflow build starts from USD 500.' },
+      { title: 'India and global delivery', text: 'Based in Ahmedabad with a team of about 20. We build for Indian MSMEs, and remotely for businesses in the US, UK, UAE and Singapore, where a single-workflow build starts from USD 500.' },
     ],
   },
   faqs: [

@@ -27,7 +27,7 @@ const GIProductPage = () => {
             <span>/</span>
             <span className="text-[#25663F] font-bold">Growth Intelligence</span>
             <span className="hidden sm:inline-block text-[11px] bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded font-mono ml-2 border border-emerald-300">
-              Tally &amp; Virtual CFO
+              Chief Value Officer for Tally
             </span>
           </div>
 

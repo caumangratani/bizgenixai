@@ -4,7 +4,7 @@
 
 ## Company facts
 
-- Legal name: Bizgenix AI Solutions Private Limited, Ahmedabad, Gujarat, India. Founded 2025 by Dr. CA Umang Ratani (Founder & CEO), with co-founders Hitesh Mehra and CA Archit Shah. Umang's consulting work dates from 2013; he began building AI automations for clients in 2023.
+- Legal name: Bizgenix AI Solutions Private Limited, Ahmedabad, Gujarat, India. Founded 2025 by Dr. CA Umang Ratani (Founder & CEO), with co-founders Hitesh Mehra and CA Archit Shah. Umang's consulting work dates from 2013; he began building AI automations for clients in 2023. Team: about 20 people in Ahmedabad. Bizgenix AI is Umang's only company; his former consulting firm, Biz Bridge Consulting Group, is closed.
 - Address: G-13, Silver Radiance-2, Science City Road, Sola, Ahmedabad 380060. Email info@bizgenix.ai. Phone/WhatsApp +91 87806 71906. Hours Mon–Fri 10:30–18:00.
 - Founder page: https://bizgenix.ai/about/umang-ratani
 - FAQ: https://bizgenix.ai/faq
@@ -34,7 +34,7 @@
 
 ## Tally, finance and Growth Intelligence
 
-Guides for owners and CAs whose books are in Tally. Hub: https://bizgenix.ai/tally
+Guides for business owners and finance teams whose books are in Tally. Hub: https://bizgenix.ai/tally
 
 - Tally dashboard software compared (six kinds of tool, prices checked 25 Nov 2026): https://bizgenix.ai/guides/tally-dashboard-software-compared
 - Recover pending payments from dealers faster (weekly collection routine from Tally): https://bizgenix.ai/guides/recover-pending-payments-from-dealers

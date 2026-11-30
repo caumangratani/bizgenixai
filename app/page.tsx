@@ -54,7 +54,7 @@ export default function Home(){return <SplashIntro><main><ScrollAnimations/>
       <div className={featured.capabilities} aria-label="Growth Intelligence capabilities">
         <div>See clearly</div>
         <div>Ask GI</div>
-        <div>Decide with Virtual CFO guidance</div>
+        <div>Decide with Chief Value Officer guidance</div>
         <div>Follow up with an AI employee, with approval</div>
       </div>
       <p className={featured.note}>Tally remains the source. Connection setup and data refresh timing are confirmed during the demo.</p>
