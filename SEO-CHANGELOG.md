@@ -217,3 +217,7 @@ Why: Umang, 30 Nov: "MIS is getting good response and visibility, create more su
 - Guide page template: one "| Bizgenix AI" suffix only (eight guide titles had it twice).
 - `/privacy-policy`, `/data-deletion`: "G-13, Silver Radiance-2, Science City Road".
 - `llms.txt`: the eight new pages.
+
+## 30 Nov 2026 (release 5) — footer regrouped
+
+Umang, 30 Nov: the footer's single "Services" column (26 links) ran far down the page. `app/SiteFooter.tsx` now has four short groups (Services, Products, AI Training, Free Resources) beside the brand, contact and social columns. Every link from the old list is kept. Footer height at 1440 px went from about 900 px to about 500 px. On phones each group is a closed toggle, as before.

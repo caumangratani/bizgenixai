@@ -5,34 +5,44 @@
 import { useEffect, useRef } from 'react';
 import styles from './SiteFooter.module.css';
 
-const services = [
-  ['AI Consulting', '/ai-consulting'],
-  ['AI Automation', '/ai-automation'],
-  ['Custom AI Solutions', '/custom-solutions'],
-  ['AI Training & Workshops', '/courses'],
-  ['AI CRM', '/products/ai-crm'],
-  ['Growth Intelligence', '/products/growth-intelligence'],
-  ['Voice AI', '/products/voice-ai'],
-  ['BizChat WhatsApp Automation', '/products/bizchat'],
-  ['ScaleOS', '/products/scaleos'],
-  ['AI Consultant in Ahmedabad', '/ai-consultant-ahmedabad'],
-  ['AI Trainer in India', '/ai-trainer-india'],
-  ['AI Trainer in Ahmedabad', '/ai-trainer-ahmedabad'],
-  ['Business Guides', '/guides'],
-  ['Tally & Finance Guides', '/tally'],
-  ['Clients Outside India', '/global'],
-  ['Corporate AI Training', '/corporate-ai-training'],
-  ['Scale With AI Events', '/scale-with-ai'],
-  ['Free AI Guides & Brochures', '/resources'],
-  ['AI for Business Videos', '/videos'],
-  ['AI Playbooks (Free Prompts)', '/playbooks'],
-  ['AI Agent Development', '/ai-agent-development'],
-  ['Free Tool: Where Is My Money Stuck?', '/tools/where-is-my-money-stuck'],
-  ['Free Tool: The 5-Leak Score', '/tools/five-leak-score'],
-  ['Pricing', '/pricing'],
-  ['FAQ', '/faq'],
-  ['Founder: Dr. CA Umang Ratani', '/about/umang-ratani'],
-] as const;
+// Footer links in four short groups (30 Nov 2026: Umang asked for the one long "Services" column to be broken up).
+// Every link that was in the old list is still here, so no page loses its footer link.
+const linkGroups: readonly { heading: string; links: readonly (readonly [string, string])[] }[] = [
+  { heading: 'Services', links: [
+    ['AI Consulting', '/ai-consulting'],
+    ['AI Automation', '/ai-automation'],
+    ['Custom AI Solutions', '/custom-solutions'],
+    ['AI Agent Development', '/ai-agent-development'],
+    ['AI Consultant in Ahmedabad', '/ai-consultant-ahmedabad'],
+    ['Clients Outside India', '/global'],
+  ] },
+  { heading: 'Products', links: [
+    ['Growth Intelligence', '/products/growth-intelligence'],
+    ['AI CRM', '/products/ai-crm'],
+    ['BizChat WhatsApp Automation', '/products/bizchat'],
+    ['Voice AI', '/products/voice-ai'],
+    ['ScaleOS', '/products/scaleos'],
+    ['Pricing', '/pricing'],
+  ] },
+  { heading: 'AI Training', links: [
+    ['Corporate AI Training', '/corporate-ai-training'],
+    ['AI Training & Workshops', '/courses'],
+    ['Scale With AI Events', '/scale-with-ai'],
+    ['AI Trainer in India', '/ai-trainer-india'],
+    ['AI Trainer in Ahmedabad', '/ai-trainer-ahmedabad'],
+    ['Dr. CA Umang Ratani', '/about/umang-ratani'],
+  ] },
+  { heading: 'Free Resources', links: [
+    ['Business Guides', '/guides'],
+    ['Tally & Finance Guides', '/tally'],
+    ['Free AI Guides & Templates', '/resources'],
+    ['AI Playbooks (Free Prompts)', '/playbooks'],
+    ['AI for Business Videos', '/videos'],
+    ['Money-Stuck Calculator', '/tools/where-is-my-money-stuck'],
+    ['5-Leak Score Tool', '/tools/five-leak-score'],
+    ['FAQ', '/faq'],
+  ] },
+];
 
 const founderSocials: readonly { name: string; icon: string; href: string }[] = [
   { name: 'Facebook', icon: 'facebook', href: 'https://www.facebook.com/caumangratani' },
@@ -71,52 +81,56 @@ export default function SiteFooter() {
     <footer className={styles.footer} ref={footerRef}>
       <div className={styles.inner}>
         <div className={styles.grid}>
-          <div className={styles.brand}>
-            <a href="/" className={styles.brandLink} aria-label="Bizgenix AI home">
-              <img src="/bizgenixlogo.webp" alt="Bizgenix AI" className={styles.brandLogo} width={640} height={240} loading="lazy" />
-            </a>
-            <p className={styles.description}>India&apos;s trusted AI business consultant — delivering AI automation, AI strategy, AI training, and digital transformation to enterprises and SMEs nationwide.</p>
-          </div>
+          <div className={styles.brandCol}>
+            <div className={styles.brand}>
+              <a href="/" className={styles.brandLink} aria-label="Bizgenix AI home">
+                <img src="/bizgenixlogo.webp" alt="Bizgenix AI" className={styles.brandLogo} width={640} height={240} loading="lazy" />
+              </a>
+              <p className={styles.description}>India&apos;s trusted AI business consultant — delivering AI automation, AI strategy, AI training, and digital transformation to enterprises and SMEs nationwide.</p>
+            </div>
 
-          <details className={styles.footerGroup} open>
-            <summary><h2 className={styles.heading}>Services</h2><span className={styles.groupArrow} aria-hidden="true">⌄</span></summary>
-            <nav className={styles.linkGroup} aria-label="Footer services">
-              <ul>{services.map(([label, href]) => <li key={label}><a href={href}>{label}</a></li>)}</ul>
-            </nav>
-          </details>
-
-          <details className={styles.footerGroup} open>
-            <summary><h2 className={styles.heading}>Contact</h2><span className={styles.groupArrow} aria-hidden="true">⌄</span></summary>
-            <address className={styles.contactList}>
+            <details className={styles.footerGroup} open>
+              <summary><h2 className={styles.heading}>Contact</h2><span className={styles.groupArrow} aria-hidden="true">⌄</span></summary>
+              <address className={styles.contactList}>
                 <a href="mailto:info@bizgenix.ai"><span className={styles.contactIcon}><img src="/footer/mail.svg" alt="" width={20} height={20} /></span><span>info@bizgenix.ai</span></a>
                 <a href="tel:+918780671906"><span className={styles.contactIcon}><img src="/footer/phone.svg" alt="" width={20} height={20} /></span><span>+91 87806 71906</span></a>
                 <a href={mapUrl} target="_blank" rel="noopener noreferrer"><span className={styles.contactIcon}><img src="/footer/map-pin.svg" alt="" width={20} height={20} /></span><span>G-13, Silver Radiance-2, Science City Road, Sola, Ahmedabad, Gujarat 380060</span></a>
               </address>
-          </details>
+            </details>
+          </div>
 
-          <details className={`${styles.footerGroup} ${styles.follow}`} open>
-            <summary><h2 className={styles.heading}>Founder&apos;s Handles</h2><span className={styles.groupArrow} aria-hidden="true">⌄</span></summary>
-            <ul className={styles.socials}>
-              {founderSocials.map(social => <li key={social.icon}>
-                <a className={styles.social} href={social.href} target="_blank" rel="noopener noreferrer">
-                  <img src={`/footer/${social.icon}.svg`} alt="" width={20} height={20} />
-                  <span>{social.name}</span>
-                </a>
-              </li>)}
-            </ul>
-          </details>
+          {linkGroups.map(group => <details className={styles.footerGroup} key={group.heading} open>
+            <summary><h2 className={styles.heading}>{group.heading}</h2><span className={styles.groupArrow} aria-hidden="true">⌄</span></summary>
+            <nav className={styles.linkGroup} aria-label={`Footer: ${group.heading}`}>
+              <ul>{group.links.map(([label, href]) => <li key={href}><a href={href}>{label}</a></li>)}</ul>
+            </nav>
+          </details>)}
 
-          <details className={`${styles.footerGroup} ${styles.follow}`} open>
-            <summary><h2 className={styles.heading}>Follow us on</h2><span className={styles.groupArrow} aria-hidden="true">⌄</span></summary>
-            <ul className={styles.socials}>
-              {companySocials.map(social => <li key={social.icon}>
-                <a className={styles.social} href={social.href} target={social.href.startsWith('http') ? '_blank' : undefined} rel={social.href.startsWith('http') ? 'noopener noreferrer' : undefined}>
-                  <img src={`/footer/${social.icon}.svg`} alt="" width={20} height={20} />
-                  <span>{social.name}</span>
-                </a>
-              </li>)}
-            </ul>
-          </details>
+          <div className={styles.followCol}>
+            <details className={`${styles.footerGroup} ${styles.follow}`} open>
+              <summary><h2 className={styles.heading}>Founder&apos;s Handles</h2><span className={styles.groupArrow} aria-hidden="true">⌄</span></summary>
+              <ul className={styles.socials}>
+                {founderSocials.map(social => <li key={social.icon}>
+                  <a className={styles.social} href={social.href} target="_blank" rel="noopener noreferrer">
+                    <img src={`/footer/${social.icon}.svg`} alt="" width={20} height={20} />
+                    <span>{social.name}</span>
+                  </a>
+                </li>)}
+              </ul>
+            </details>
+
+            <details className={`${styles.footerGroup} ${styles.follow}`} open>
+              <summary><h2 className={styles.heading}>Follow us on</h2><span className={styles.groupArrow} aria-hidden="true">⌄</span></summary>
+              <ul className={styles.socials}>
+                {companySocials.map(social => <li key={social.icon}>
+                  <a className={styles.social} href={social.href} target={social.href.startsWith('http') ? '_blank' : undefined} rel={social.href.startsWith('http') ? 'noopener noreferrer' : undefined}>
+                    <img src={`/footer/${social.icon}.svg`} alt="" width={20} height={20} />
+                    <span>{social.name}</span>
+                  </a>
+                </li>)}
+              </ul>
+            </details>
+          </div>
         </div>
 
         <div className={styles.bottom}>
