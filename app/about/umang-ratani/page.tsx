@@ -4,7 +4,7 @@ import ServicePage, { type ServiceContent } from '../../services/ServicePage';
 
 // Founder page (owned by Claude; see seo-audit-nov-2026/COORDINATION.md). Ties the person to the company for search
 // engines and AI answers. Facts only from Team-Brochure-Kit 02-Founder and 03-Facts-Numbers-and-Rules (20 Nov 2026).
-// Rules: no family details; no Thermochem figure (open point); no ICAI AICA faculty line (removed on Umang's instruction, 29 Nov 2026); Biz Bridge is his former firm, now closed; honorary PhD.
+// Rules: no family details; no Thermochem figure (open point); nothing about ICAI anywhere on the site (Umang, 30 Nov 2026); Biz Bridge is his former firm, now closed; honorary PhD.
 
 const title = 'Dr. CA Umang Ratani | Founder & CEO, Bizgenix AI | AI Business Architect';
 const description = 'Dr. CA Umang Ratani is the founder and CEO of Bizgenix AI, an AI consulting and AI solutions company in Ahmedabad. Chartered accountant, Virtual CEO to 350+ companies, TEDx speaker and lead trainer of Scale With AI.';

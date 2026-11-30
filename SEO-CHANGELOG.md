@@ -196,3 +196,11 @@ Source: workspace branch `next-level-2026-11-29` (`FACTS.md` v1.1, `copy-fixes/`
 - New free scorecard built from edition 1 of Umang's LinkedIn newsletter "The 4 PM AI Owner" (29 Nov 2026): five leaks scored 0 to 2, total out of 10, the leak to fix first with links to the matching product or guide, his AI prompt, FAQ, WebApplication schema. Runs in the browser; nothing is sent.
 - Linked from the footer, the founder page and the money-stuck calculator; added to the sitemap (130 URLs) and `llms.txt`.
 - Reason for a second release in one day: the Wednesday edition of the newsletter can link to it.
+
+## 30 Nov 2026 (third release) — every ICAI mention removed (Claude, on Umang's instruction)
+
+Umang, 30 Nov: "Do not keep or put anything about ICAI right now because they have specifically said no to us."
+
+- Home page institutions strip: the ICAI logo and name removed. Logo files deleted from `public/`.
+- `/courses` gallery (Codex's file): the "AICA Level 1, Surat", "ICAI AICA, Gandhinagar" and "AI for Chartered Accountants, Jamnagar" cards removed; the three photos deleted from `public/corporate-training/`.
+- After this release `grep -rni "icai\|aica" app public` returns nothing visible. Standing rule for every agent: no ICAI or AICA name, logo, photo label or credential on any Bizgenix or Umang property until he says otherwise.

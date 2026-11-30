@@ -17,10 +17,7 @@ export const metadata: Metadata = pageMeta({ title, description, path: '/courses
 
 const corporateTrainingGallery = [
   { file: 'sj-sangath-gift-city.jpeg', title: 'Corporate AI Enablement', location: 'GIFT City', format: 'Team workshop' },
-  { file: 'aica-surat.png', title: 'AICA Level 1', location: 'Surat', format: 'Full-day AI workshop' },
-  { file: 'icai-aica-gandhinagar.png', title: 'ICAI AICA', location: 'Gandhinagar', format: 'Professional learning' },
   { file: 'cmai.png', title: 'AI Leadership Session', location: 'CMAI', format: 'Industry workshop' },
-  { file: 'ai-for-cas-jamnagar.png', title: 'AI for Chartered Accountants', location: 'Jamnagar', format: 'Professional training' },
   { file: 'amog-group.png', title: 'AI Business Summit', location: 'Gurugram', format: 'Leadership forum' },
   { file: 'lialac-insight-group.png', title: 'Applied AI at Work', location: 'Lilac Insights', format: 'Team training' },
 ];

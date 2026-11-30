@@ -24,7 +24,6 @@ const title = 'Bizgenix AI | AI Automation & Custom AI Solutions in India';
 const description = 'AI automation company in Ahmedabad. Bizgenix AI builds AI agents, workflow and WhatsApp automation, CRM, voice AI and custom AI solutions for Indian businesses.';
 export const metadata: Metadata = pageMeta({ title, description, path: '/' });
 const institutions=[
-  ['ICAI','Institute of Chartered Accountants of India','icai','/institution-icai.webp'],
   ['CMAI','The Clothing Manufacturers Association of India','cmai','/institution-cmai.webp'],
   ['JITO Ladies','JITO Ladies','jito','/institution-jito-ladies.webp'],
   ['TEDx','TEDx','tedx'],
