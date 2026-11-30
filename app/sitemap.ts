@@ -43,6 +43,7 @@ const routes: { path: string; priority: number }[] = [
   { path: '/pricing', priority: 0.8 },
   { path: '/ai-agent-development', priority: 0.9 },
   { path: '/tools/where-is-my-money-stuck', priority: 0.9 },
+  { path: '/tools/five-leak-score', priority: 0.9 },
   { path: '/industries/manufacturing', priority: 0.8 },
   ...editions.map(e => ({ path: `/scale-with-ai/${e.slug}`, priority: 0.7 })),
   ...resources.map(r => ({ path: `/resources/${r.slug}`, priority: 0.6 })),

@@ -52,6 +52,7 @@ const content: ServiceContent = {
     { label: '13-week cash flow forecast from Tally', href: '/guides/cash-flow-forecast-from-tally' },
     { label: 'Weekly Tally review: 10 numbers', href: '/guides/tally-weekly-owner-review' },
     { label: 'Tally and finance library', href: '/tally' },
+    { label: 'The 5-leak score (free scorecard)', href: '/tools/five-leak-score' },
   ],
   extraJsonLd: [
     {

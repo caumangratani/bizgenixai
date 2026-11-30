@@ -27,6 +27,7 @@ const services = [
   ['AI Playbooks (Free Prompts)', '/playbooks'],
   ['AI Agent Development', '/ai-agent-development'],
   ['Free Tool: Where Is My Money Stuck?', '/tools/where-is-my-money-stuck'],
+  ['Free Tool: The 5-Leak Score', '/tools/five-leak-score'],
   ['Pricing', '/pricing'],
   ['FAQ', '/faq'],
   ['Founder: Dr. CA Umang Ratani', '/about/umang-ratani'],

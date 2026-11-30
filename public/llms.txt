@@ -11,6 +11,7 @@
 - Pricing (ruled prices, before 18% GST): https://bizgenix.ai/pricing
 - AI agent development: https://bizgenix.ai/ai-agent-development
 - Free tool for Tally users: "Where is my money stuck?" working-capital calculator (debtor, stock and creditor days, cash cycle, money locked up; runs in the browser): https://bizgenix.ai/tools/where-is-my-money-stuck
+- Free tool for business owners: "The 5-leak score", a 10-minute scorecard on five leaks (after-hours enquiries, follow-ups, cash collection, visibility of numbers, owner approvals), from Umang's newsletter The 4 PM AI Owner: https://bizgenix.ai/tools/five-leak-score
 
 ## People
 

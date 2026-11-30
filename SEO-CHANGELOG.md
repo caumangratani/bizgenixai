@@ -190,3 +190,9 @@ Source: workspace branch `next-level-2026-11-29` (`FACTS.md` v1.1, `copy-fixes/`
 - BZ23: `/terms` said the company "provides architecture, planning, design, interior, consultation" (template text). Now states what we do. Company name corrected to "Bizgenix AI Solutions Pvt Ltd" on `/terms`, `/privacy-policy` and `/data-deletion`.
 - Also: the Growth Intelligence page badge read "Tally & Virtual CFO"; now "Chief Value Officer for Tally". Footer links to `/ai-trainer-ahmedabad` (it had no link from the home page).
 - Not changed, waiting on Umang (FACTS.md open question 6): the ICAI logo in the home page institutions strip and the "ICAI AICA" and "AI for Chartered Accountants" session labels on `/courses`; "Chartered accountants" in the `/courses` audience list (Codex's file).
+
+## 30 Nov 2026 (second release) — free tool `/tools/five-leak-score` (Claude)
+
+- New free scorecard built from edition 1 of Umang's LinkedIn newsletter "The 4 PM AI Owner" (29 Nov 2026): five leaks scored 0 to 2, total out of 10, the leak to fix first with links to the matching product or guide, his AI prompt, FAQ, WebApplication schema. Runs in the browser; nothing is sent.
+- Linked from the footer, the founder page and the money-stuck calculator; added to the sitemap (130 URLs) and `llms.txt`.
+- Reason for a second release in one day: the Wednesday edition of the newsletter can link to it.
