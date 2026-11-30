@@ -104,7 +104,7 @@ export const WhatsAppModal: React.FC<WhatsAppModalProps> = ({
                 </div>
                 <div className="flex justify-between text-slate-600">
                   <span>Audit Trail Logged:</span>
-                  <span className="font-medium text-slate-800">Yes (Logged in Bizgenix activity)</span>
+                  <span className="font-medium text-slate-800">Yes (Logged in Bizgenix AI activity)</span>
                 </div>
               </div>
 

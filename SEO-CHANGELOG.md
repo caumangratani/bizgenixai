@@ -221,3 +221,8 @@ Why: Umang, 30 Nov: "MIS is getting good response and visibility, create more su
 ## 30 Nov 2026 (release 5) — footer regrouped
 
 Umang, 30 Nov: the footer's single "Services" column (26 links) ran far down the page. `app/SiteFooter.tsx` now has four short groups (Services, Products, AI Training, Free Resources) beside the brand, contact and social columns. Every link from the old list is kept. Footer height at 1440 px went from about 900 px to about 500 px. On phones each group is a closed toggle, as before.
+
+## 30 Nov 2026 (release 6) — "Bizgenix AI" everywhere; Wikidata links
+
+- Umang, 30 Nov: "Whenever you use the Bizgenix word, use Bizgenix AI." 82 uses of the bare word replaced in visible text, titles, labels and `llms.txt` across 37 files (other owners' files included; wording only, no logic). "Bizgenix Voice AI" is now "Bizgenix AI Voice Agent"; "Bizgenix Chat AI" is "BizChat".
+- `app/seo.ts`: Organization and founder `sameAs` now start with their Wikidata entries (Q142340076, Q142340104), created by Grok Bot from Umang's account on 30 Nov. `alternateName` no longer lists the bare word.

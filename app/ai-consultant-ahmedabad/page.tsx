@@ -55,7 +55,7 @@ const content: ServiceContent = {
     { q: 'How much will an AI solution cost?', a: 'Cost depends on scope, data preparation, integrations, usage and support. A scoped proposal follows the requirements discussion. We do not quote a universal price or guaranteed return for every workflow.' },
     { q: 'Where is Bizgenix AI located in Ahmedabad?', a: 'G-13, Silver Radiance-2, Science City Road, Sola, Ahmedabad, Gujarat 380060.' },
     { q: 'What does an AI consultant do for a business?', a: 'An AI consultant identifies where AI will pay back, checks whether the data and processes are ready, chooses between buying and building, and guides implementation until the system is in daily use.' },
-    { q: 'Who leads the work?', a: 'Dr. CA Umang Ratani, founder of Bizgenix AI and a Chartered Accountant, with the Bizgenix team delivering the build.' },
+    { q: 'Who leads the work?', a: 'Dr. CA Umang Ratani, founder of Bizgenix AI and a Chartered Accountant, with the Bizgenix AI team delivering the build.' },
     { q: 'Which industries do you work with?', a: 'Our published work covers textile manufacturing, real estate and construction, dyes and chemicals, interiors, franchise operations and professional services.' },
     { q: 'Do you only work in Ahmedabad?', a: 'No. Our office is in Ahmedabad and we work with businesses across India, in person and remotely.' },
     { q: 'Do you run AI workshops for teams in Ahmedabad?', a: 'Yes. In-house corporate AI workshops are run for teams, and the Scale With AI programme is for business owners.' },

@@ -34,7 +34,7 @@ export default function LearningMap() {
   const [activeIndex, setActiveIndex] = useState(0);
 
   return (
-    <div className={styles.learningMap} aria-label="Choose a way to learn with Bizgenix">
+    <div className={styles.learningMap} aria-label="Choose a way to learn with Bizgenix AI">
       <svg className={styles.learningPath} viewBox="0 0 1000 120" preserveAspectRatio="none" aria-hidden="true">
         <path className={styles.pathBase} d="M 155 55 H 845" />
         <path className={`${styles.pathActive} ${activeIndex === 0 || activeIndex === 1 ? styles.visiblePath : ''}`} d="M 155 55 H 500" />

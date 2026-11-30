@@ -273,11 +273,11 @@ export const mockPricingPlans: PricingPlan[] = [
 export const mockFaqs = [
   {
     question: "Will installing the connector slow down our Tally or corrupt accounting data?",
-    answer: "No. The Bizgenix connector is a lightweight 5MB service that uses Tally's standard, read-only XML/ODBC interface. It never writes back, modifies, or deletes any vouchers, ledgers, or transactions. Your Tally data remains 100% intact and untouched."
+    answer: "No. The Bizgenix AI connector is a lightweight 5MB service that uses Tally's standard, read-only XML/ODBC interface. It never writes back, modifies, or deletes any vouchers, ledgers, or transactions. Your Tally data remains 100% intact and untouched."
   },
   {
     question: "Do our accountants need technical coding or database expertise?",
-    answer: "Zero technical skills needed. Setup takes under 15 minutes: download the connector installer, enter your secure Bizgenix token, and select your Tally company. Your live executive dashboard and WhatsApp triggers activate automatically."
+    answer: "Zero technical skills needed. Setup takes under 15 minutes: download the connector installer, enter your secure Bizgenix AI token, and select your Tally company. Your live executive dashboard and WhatsApp triggers activate automatically."
   },
   {
     question: "Can our sales executives see customer outstandings without viewing company profit margins?",
@@ -285,7 +285,7 @@ export const mockFaqs = [
   },
   {
     question: "How do automated WhatsApp payment follow-ups work?",
-    answer: "You define the rules (for example: send a friendly reminder on Day 30, a formal statement on Day 45, and an escalation notice on Day 60). Bizgenix drafts the personalized WhatsApp message with the itemized bill reference, outstanding balance, and your bank NEFT/UPI details. You can review and approve with one click or set full autopilot."
+    answer: "You define the rules (for example: send a friendly reminder on Day 30, a formal statement on Day 45, and an escalation notice on Day 60). Bizgenix AI drafts the personalized WhatsApp message with the itemized bill reference, outstanding balance, and your bank NEFT/UPI details. You can review and approve with one click or set full autopilot."
   },
   {
     question: "Where is our financial data stored, and who has access to it?",

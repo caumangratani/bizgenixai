@@ -38,7 +38,7 @@ export default function CaseStudiesPage() {
         </div>
       </section>
 
-      <section className={`${styles.container} ${styles.stats}`} aria-label="Bizgenix portfolio at a glance">{portfolioStats.map(([value, label]) => <div key={label}><strong>{value}</strong><span>{label}</span></div>)}</section>
+      <section className={`${styles.container} ${styles.stats}`} aria-label="Bizgenix AI portfolio at a glance">{portfolioStats.map(([value, label]) => <div key={label}><strong>{value}</strong><span>{label}</span></div>)}</section>
 
       <section className={`${styles.container} ${styles.featured}`} id="featured-case" aria-labelledby="featured-title">
         <div className={styles.featuredCopy}><span className={`${styles.pill} ${styles.solidPill}`}>FEATURED CASE STUDY</span><h2 id="featured-title">Waffle Castle</h2><p className={styles.featuredLead}>From manual coordination to a franchise control tower.</p><p>Store openings, department handoffs and ad-fund collection — connected in a custom AI-powered system built for a growing franchise network.</p><div className={styles.featuredMetrics}>{[featured.metrics[0], featured.metrics[2], featured.metrics[1]].map(([value, label]) => <div key={label}><strong>{value}</strong><span>{label}</span></div>)}</div><Link className={styles.primary} href="/case-studies/waffle-castle">Read Full Case Study <span aria-hidden="true">→</span></Link></div>

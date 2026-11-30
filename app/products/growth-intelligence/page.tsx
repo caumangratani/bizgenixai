@@ -23,7 +23,7 @@ const GIProductPage = () => {
       {/* <div className="bg-slate-50 border-b border-slate-200/80 sticky top-20 z-30 backdrop-blur-md">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-12 flex items-center justify-between text-xs">
           <div className="flex items-center gap-2 text-slate-600">
-            <span className="font-semibold text-slate-900">Bizgenix Platform</span>
+            <span className="font-semibold text-slate-900">Bizgenix AI Platform</span>
             <span>/</span>
             <span className="text-[#25663F] font-bold">Growth Intelligence</span>
             <span className="hidden sm:inline-block text-[11px] bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded font-mono ml-2 border border-emerald-300">
@@ -79,7 +79,7 @@ const GIProductPage = () => {
       {/* Working Capital ROI & Transparent Pricing */}
       <RoiCalculator onOpenDemo={onOpenDemo} />
 
-      {/* Cross-Product Bridge to Bizgenix CRM */}
+      {/* Cross-Product Bridge to Bizgenix AI CRM */}
       <section className="py-12 bg-white border-t border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="p-6 rounded-2xl bg-slate-50 border border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4">
@@ -89,14 +89,14 @@ const GIProductPage = () => {
               </div>
               <div>
                 <span className="font-bold text-slate-900 block text-sm">Need to accelerate sales and stop lead leakage?</span>
-                <span className="text-xs text-slate-500">Explore Bizgenix CRM for sales follow-up; confirm required integrations during your demo.</span>
+                <span className="text-xs text-slate-500">Explore Bizgenix AI CRM for sales follow-up; confirm required integrations during your demo.</span>
               </div>
             </div>
             <button
               onClick={onNavigateToCRM}
               className="px-5 py-2.5 bg-slate-900 hover:bg-slate-800 text-white rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 shrink-0"
             >
-              <span>Explore Bizgenix CRM</span>
+              <span>Explore Bizgenix AI CRM</span>
               <ArrowRight className="w-3.5 h-3.5" />
             </button>
           </div>

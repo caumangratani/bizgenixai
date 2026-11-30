@@ -73,7 +73,7 @@ export default function WhyBizgenix() {
     <section className={styles.section} id="why-bizgenix" aria-labelledby="why-bizgenix-title">
       <div className={styles.inner}>
         <header className={styles.header}>
-          <h2 className={styles.eyebrow} id="why-bizgenix-title"><span>WHY BIZGENIX</span></h2>
+          <h2 className={styles.eyebrow} id="why-bizgenix-title"><span>WHY BIZGENIX AI</span></h2>
         </header>
 
 

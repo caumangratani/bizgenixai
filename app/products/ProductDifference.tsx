@@ -24,7 +24,7 @@ const links = [
   { href: '/contact#contact-form', label: 'Discuss supported business integrations' },
   { href: '/contact#contact-form', label: 'Discuss products made for global businesses' },
   { href: '/contact#contact-form', label: 'Discuss implementation, training and support' },
-  { href: '/contact#contact-form', label: 'Discuss a prototype with Bizgenix' },
+  { href: '/contact#contact-form', label: 'Discuss a prototype with Bizgenix AI' },
 ];
 
 function CardIllustration({ index }: { index: number }) {
@@ -41,7 +41,7 @@ export default function ProductDifference() {
     <div className={styles.container}>
       <div className={styles.heading}>
         <div className={styles.intro}>
-          <p className={styles.eyebrow}>03 / THE BIZGENIX DIFFERENCE</p>
+          <p className={styles.eyebrow}>03 / THE BIZGENIX AI DIFFERENCE</p>
           <h2 id="reasons-title">Built to deliver.<br /><em>Supported to grow.</em></h2>
           <p className={styles.description}>Practical products, configurable workflows and support throughout your implementation journey.</p>
         </div>

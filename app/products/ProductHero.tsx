@@ -139,7 +139,7 @@ export default function ProductHero() {
         <ul className={styles.trust}>{['Built for real workflows', 'Trusted by businesses', 'Designed for scale'].map(item => <li key={item}><span aria-hidden="true">✓</span>{item}</li>)}</ul>
         <p className={styles.note}>One platform.<br />Many possibilities.</p>
       </div>
-      <div className={styles.diagram} ref={diagramRef} role="group" aria-label="AI for real business connects five Bizgenix products">
+      <div className={styles.diagram} ref={diagramRef} role="group" aria-label="AI for real business connects five Bizgenix AI products">
         <div className={styles.hub} data-hub><h2>AI for<br /> real business</h2><span aria-hidden="true" /><p>A complete suite of AI products, built to work together for greater impact.</p></div>
         <svg className={styles.desktopConnections} viewBox="0 0 1000 600" preserveAspectRatio="none" aria-hidden="true">
           <defs><linearGradient id={gradientId}><stop stopColor="#5AAA6C" /><stop offset="1" stopColor="#FFFFFF" /></linearGradient></defs>
@@ -159,7 +159,7 @@ export default function ProductHero() {
       </div>
     </div>
   </section>
-    <section className={styles.proof} aria-label="Bizgenix experience" ref={metricsRef}>
+    <section className={styles.proof} aria-label="Bizgenix AI experience" ref={metricsRef}>
       <dl className={styles.metricsLayout}>
         {metrics.map(metric => <div key={metric.label}>
           <dt>{metric.label}</dt>

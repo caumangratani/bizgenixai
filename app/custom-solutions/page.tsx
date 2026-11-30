@@ -10,7 +10,7 @@ import ProductDifference from '../products/ProductDifference';
 import styles from './page.module.css';
 
 const title = 'Custom AI Development Company in India | Bizgenix AI';
-const description = 'Bizgenix builds custom AI applications, CRM, ERP, enterprise web and mobile platforms, business intelligence, integrations and workflow automation around your business.';
+const description = 'Bizgenix AI builds custom AI applications, CRM, ERP, enterprise web and mobile platforms, business intelligence, integrations and workflow automation around your business.';
 
 export const metadata: Metadata = pageMeta({ title, description, path: '/custom-solutions' });
 

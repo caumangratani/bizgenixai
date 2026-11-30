@@ -58,7 +58,7 @@ export default function ProductFAQ() {
         </div>
       </div>
 
-      <aside className={styles.support} aria-label="More help from Bizgenix">
+      <aside className={styles.support} aria-label="More help from Bizgenix AI">
         <div className={styles.noteScene}>
           <span className={styles.questionMark} aria-hidden="true">?</span>
           <a className={styles.note} href="/contact?intent=product#contact-form">

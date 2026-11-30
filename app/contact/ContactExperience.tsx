@@ -55,7 +55,7 @@ export default function ContactExperience({ initialIntent = '', initialProduct =
           <h1 id="contact-title">Let’s discuss your business need</h1>
           <p className={styles.introduction}>Choose a custom AI solution, a product demo or corporate AI training. Tell us what needs to change in your business.</p>
         </div></section>
-        <section className={styles.contactSection} aria-label="Contact the Bizgenix team">
+        <section className={styles.contactSection} aria-label="Contact the Bizgenix AI team">
           <div className={styles.contactGrid}>
             <div className={styles.card}>
               <div className={styles.cardHeading}><h2>Tell us what you need</h2><p>Share a short brief so our team can prepare a relevant conversation.
@@ -71,7 +71,7 @@ export default function ContactExperience({ initialIntent = '', initialProduct =
                 <p id="brief-help" className={styles.formHelp}>{enquiryPrompt(queryType)}</p>
                 <div aria-hidden="true" style={{position:'absolute',left:'-10000px'}}><label htmlFor="website">Leave this empty</label><input id="website" name="website" tabIndex={-1} autoComplete="off" /></div>
                 <button className={styles.sendButton} type="submit" disabled={submitting || Boolean(receipt)}>{submitting ? 'Saving enquiry…' : receipt ? 'Enquiry received' : <>Send Enquiry <span aria-hidden="true">→</span></>}</button>
-                <p className={styles.formHelp}>Your brief is saved securely and sent to our business team. By submitting, you ask Bizgenix to contact you about this enquiry. <a href="/privacy-policy">Privacy policy</a></p>
+                <p className={styles.formHelp}>Your brief is saved securely and sent to our business team. By submitting, you ask Bizgenix AI to contact you about this enquiry. <a href="/privacy-policy">Privacy policy</a></p>
                 {receipt && <p className={styles.formStatus} role="status">Your enquiry has been received. Reference: {receipt}. Our team will review your brief and contact you about the next step.</p>}
                 {error && <p className={styles.formStatus} role="alert">{error} You can also email <a href={`mailto:${email}`} onClick={()=>track('email_click')}>{email}</a>.</p>}
                 <p className={styles.formHelp}>Prefer a conversation? <a href="https://wa.me/918780671906" target="_blank" rel="noopener noreferrer" onClick={()=>track('whatsapp_click')}>Message the business on WhatsApp</a>, <a href="tel:+918780671906" onClick={()=>track('phone_click')}>call {phone}</a> or <a href={`mailto:${email}`} onClick={()=>track('email_click')}>email us</a>.</p>

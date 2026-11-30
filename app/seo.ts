@@ -47,7 +47,7 @@ export const organizationJsonLd = {
       '@id': `${SITE_URL}/#organization`,
       name: 'Bizgenix AI Solutions Pvt Ltd',
       legalName: 'Bizgenix AI Solutions Private Limited',
-      alternateName: ['Bizgenix AI', 'Bizgenix'],
+      alternateName: ['Bizgenix AI', 'Bizgenix AI Solutions Pvt Ltd'],
       taxID: '24AANCB9672M1ZX',
       url: `${SITE_URL}/`,
       logo: `${SITE_URL}/bizgenixlogo.webp`,
@@ -70,7 +70,7 @@ export const organizationJsonLd = {
       foundingDate: '2025',
       foundingLocation: { '@type': 'Place', name: 'Ahmedabad, Gujarat, India' },
       founder: { '@id': `${SITE_URL}/#founder` },
-      sameAs: ['https://www.linkedin.com/company/bizgenix-ai-solutions/', 'https://www.instagram.com/bizgenix.ai/', 'https://www.crunchbase.com/organization/bizgenix-ai', 'https://clutch.co/profile/bizgenix-ai', 'https://www.sortlist.com/agency/bizgenix-ai'],
+      sameAs: ['https://www.wikidata.org/wiki/Q142340076', 'https://www.linkedin.com/company/bizgenix-ai-solutions/', 'https://www.instagram.com/bizgenix.ai/', 'https://www.crunchbase.com/organization/bizgenix-ai', 'https://clutch.co/profile/bizgenix-ai', 'https://www.sortlist.com/agency/bizgenix-ai'],
       knowsAbout: ['AI automation', 'Custom AI solutions', 'AI consulting', 'AI agents', 'WhatsApp automation', 'Voice AI', 'AI CRM', 'Corporate AI training', 'Business analytics on Tally data', 'AI for textile manufacturing', 'AI for real estate and construction'],
     },
     {
@@ -85,7 +85,7 @@ export const organizationJsonLd = {
       worksFor: { '@id': `${SITE_URL}/#organization` },
       url: `${SITE_URL}/about/umang-ratani`,
       image: `${SITE_URL}/people/dr-ca-umang-ratani.jpg`,
-      sameAs: ['https://www.linkedin.com/in/umangratani/', 'https://www.umangratani.com/', 'https://www.instagram.com/umangratani.ai/', 'https://www.youtube.com/@umangratani', 'https://x.com/umangratani'],
+      sameAs: ['https://www.wikidata.org/wiki/Q142340104', 'https://www.linkedin.com/in/umangratani/', 'https://www.umangratani.com/', 'https://www.instagram.com/umangratani.ai/', 'https://www.youtube.com/@umangratani', 'https://x.com/umangratani'],
     },
     {
       '@type': 'WebSite',

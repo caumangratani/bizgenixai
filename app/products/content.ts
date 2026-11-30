@@ -53,12 +53,12 @@ const productCatalog = [
     summary: 'Manage leads, follow-ups and customer relationships in one place.',
     bestFor: 'Sales pipelines, lead tracking and customer management',
     headline: 'Every lead visible. Every follow-up on time.',
-    description: 'Bizgenix CRM gives sales and customer-facing teams one connected workspace for enquiries, lead stages, follow-ups, ownership and customer history. It helps businesses respond consistently and move opportunities forward with better visibility.',
+    description: 'Bizgenix AI CRM gives sales and customer-facing teams one connected workspace for enquiries, lead stages, follow-ups, ownership and customer history. It helps businesses respond consistently and move opportunities forward with better visibility.',
     capabilities: ['Central lead and customer database', 'Custom sales pipelines and lead stages', 'Follow-up tasks, reminders and ownership', 'Customer interaction and activity history', 'Team dashboards and performance visibility', 'Lead-source and conversion reporting', 'Role-based access and workflow controls', 'Integration-ready business workflows'],
     useCases: ['Website and campaign lead management', 'Sales pipeline and opportunity tracking', 'Dealer, channel and partner follow-ups', 'Customer onboarding and relationship management', 'Team assignment and escalation', 'Management review of lead conversion'],
     benefits: ['Create one source of truth for every lead', 'Reduce missed and delayed follow-ups', 'Improve sales-team accountability', 'Understand pipeline health in real time', 'Build consistent customer journeys'],
     workflow: ['Capture the lead', 'Assign ownership', 'Track every follow-up', 'Convert & grow'],
-    action: 'Open Bizgenix CRM',
+    action: 'Open Bizgenix AI CRM',
     externalUrl: 'https://crm.bizgenix.ai/',
   },
 ] as const;
@@ -105,7 +105,7 @@ export const journey = [
 ] as const;
 
 export const faqs = [
-  ['Are Bizgenix products ready-made or custom-built?', 'They are productized platforms that can be configured and integrated according to business requirements. Some organizations may also need custom modules.'],
+  ['Are Bizgenix AI products ready-made or custom-built?', 'They are productized platforms that can be configured and integrated according to business requirements. Some organizations may also need custom modules.'],
   ['Can the products connect with our existing software?', 'Yes. Integration depends on the software, available APIs, database access and workflow requirements.'],
   ['Does Growth Intelligence connect with Tally?', 'It is designed to support Tally-based analytics through a secure connector and server-side data synchronization setup.'],
   ['Can Voice AI work in Indian languages?', 'Voice experiences can be designed for English, Hindi, Hinglish and selected Indian-language requirements depending on the use case and selected speech technology.'],

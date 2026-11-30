@@ -3,14 +3,14 @@ import { pageMeta } from '../../seo';
 import ServicePage, { type ServiceContent } from '../../services/ServicePage';
 
 const title = 'Voice AI for Business | AI Voice Bot for Sales and Support Calls';
-const description = 'Bizgenix Voice AI answers and makes customer calls in Hindi, Gujarati and English, qualifies leads, books visits and updates your CRM. Schedule a live demo.';
+const description = 'Bizgenix AI Voice Agent answers and makes customer calls in Hindi, Gujarati and English, qualifies leads, books visits and updates your CRM. Schedule a live demo.';
 
 export const metadata: Metadata = pageMeta({ title, description, path: '/products/voice-ai' });
 
 const content: ServiceContent = {
   path: '/products/voice-ai',
   eyebrow: 'Voice AI',
-  serviceType: 'Bizgenix Voice AI',
+  serviceType: 'Bizgenix AI Voice Agent',
   schemaType: 'SoftwareApplication',
   parent: {
     name: 'Products',

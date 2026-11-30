@@ -68,7 +68,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                   onClick={(e) => handleClick(e, 'crm')}
                   className="hover:text-white transition-colors flex items-center justify-between"
                 >
-                  <span>Bizgenix CRM</span>
+                  <span>Bizgenix AI CRM</span>
                   <span className="text-[10px] text-slate-500 font-mono">crm.bizgenix.ai</span>
                 </a>
               </li>
@@ -78,7 +78,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                   onClick={(e) => handleClick(e, 'voice')}
                   className="hover:text-white transition-colors flex items-center justify-between"
                 >
-                  <span>Bizgenix Voice AI</span>
+                  <span>Bizgenix AI Voice Agent</span>
                   <span className="text-[10px] text-slate-500 font-mono">voice.bizgenix.ai</span>
                 </a>
               </li>
@@ -88,7 +88,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                   onClick={(e) => handleClick(e, 'chat')}
                   className="hover:text-white transition-colors flex items-center justify-between"
                 >
-                  <span>Bizgenix Chat AI</span>
+                  <span>BizChat</span>
                   <span className="text-[10px] text-slate-500 font-mono">chat.bizgenix.ai</span>
                 </a>
               </li>

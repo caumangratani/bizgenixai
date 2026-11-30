@@ -26,7 +26,7 @@ export const learningJourney = [
   ['Learn the fundamentals', 'Build clarity on the tools, concepts and business opportunities.'],
   ['Apply through projects', 'Use live exercises, templates and assignments to build practical confidence.'],
   ['Implement in real work', 'Apply your learning to your business, role, academic project or team workflow.'],
-  ['Continue with community', 'Stay connected with the Bizgenix learning community and new AI updates.'],
+  ['Continue with community', 'Stay connected with the Bizgenix AI learning community and new AI updates.'],
 ];
 export const corporateTopics = [
   'AI awareness sessions for leadership teams.',
@@ -42,7 +42,7 @@ export const courseFaqs = [
   ['Are the courses theoretical or practical?', 'The learning is implementation-focused and includes demonstrations, exercises, templates, case studies and projects.'],
   ['Will I receive a certificate?', 'Eligible programs include a course completion certificate.'],
   ['Are the courses online or offline?', 'Programs may be online, offline or hybrid depending on the course and schedule.'],
-  ['Can companies request customized training?', 'Yes. Bizgenix creates customized corporate programs based on industry, departments and business priorities.'],
+  ['Can companies request customized training?', 'Yes. Bizgenix AI creates customized corporate programs based on industry, departments and business priorities.'],
   ['Will the course content remain updated?', 'Programs are reviewed regularly to reflect changes in AI tools, automation platforms and market practices.'],
   ['Can I join as a complete beginner?', 'Yes. Several programs start with fundamentals and do not assume prior AI experience.'],
   ['Is support available after the course?', 'Support options depend on the course and may include community access, resources, updates or consulting.'],

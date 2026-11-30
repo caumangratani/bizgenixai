@@ -24,7 +24,7 @@ export const SetupFlow: React.FC = () => {
             Keep Tally as Your Accounting Source.
           </h2>
           <p className="mt-4 text-base sm:text-lg text-[#475569] leading-relaxed">
-            Your accountant continues using Tally exactly as they do today. Bizgenix operates quietly in the background as your executive intelligence layer.
+            Your accountant continues using Tally exactly as they do today. Bizgenix AI operates quietly in the background as your executive intelligence layer.
           </p>
         </div>
 
@@ -113,7 +113,7 @@ export const SetupFlow: React.FC = () => {
               <MonitorSmartphone className="w-5 h-5" />
             </div>
             <div>
-              <div className="font-bold text-slate-900">Bizgenix Executive Cloud</div>
+              <div className="font-bold text-slate-900">Bizgenix AI Executive Cloud</div>
               <div className="text-[11px] text-slate-500">Dated dashboards + approved workflows</div>
             </div>
           </div>

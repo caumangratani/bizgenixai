@@ -46,7 +46,7 @@ export const GlobalNavbar: React.FC<GlobalNavbarProps> = ({
   const getPageLabel = () => {
     switch (currentPage) {
       case 'gi': return 'Growth Intelligence (gi.bizgenix.ai)';
-      case 'crm': return 'Bizgenix CRM (crm.bizgenix.ai)';
+      case 'crm': return 'Bizgenix AI CRM (crm.bizgenix.ai)';
       case 'voice': return 'Voice AI (voice.bizgenix.ai)';
       case 'chat': return 'Chat AI (chat.bizgenix.ai)';
       case 'products': return 'All Products (bizgenix.ai/products)';
@@ -158,7 +158,7 @@ export const GlobalNavbar: React.FC<GlobalNavbarProps> = ({
                     </div>
                   </button>
 
-                  {/* Bizgenix CRM */}
+                  {/* Bizgenix AI CRM */}
                   <button
                     onClick={() => {
                       onNavigate('crm');
@@ -173,7 +173,7 @@ export const GlobalNavbar: React.FC<GlobalNavbarProps> = ({
                     </div>
                     <div>
                       <div className="flex items-center gap-2">
-                        <span className="font-bold text-slate-900 text-xs">Bizgenix CRM</span>
+                        <span className="font-bold text-slate-900 text-xs">Bizgenix AI CRM</span>
                         <span className="text-[10px] text-slate-600 bg-slate-100 px-1.5 py-0.2 rounded font-mono">crm.bizgenix.ai</span>
                       </div>
                       <p className="text-[11px] text-slate-500 mt-0.5 leading-tight">
@@ -182,7 +182,7 @@ export const GlobalNavbar: React.FC<GlobalNavbarProps> = ({
                     </div>
                   </button>
 
-                  {/* Bizgenix Voice AI */}
+                  {/* Bizgenix AI Voice Agent */}
                   <button
                     onClick={() => {
                       onNavigate('voice');
@@ -197,7 +197,7 @@ export const GlobalNavbar: React.FC<GlobalNavbarProps> = ({
                     </div>
                     <div>
                       <div className="flex items-center gap-2">
-                        <span className="font-bold text-slate-900 text-xs">Bizgenix Voice AI</span>
+                        <span className="font-bold text-slate-900 text-xs">Bizgenix AI Voice Agent</span>
                         <span className="text-[10px] text-emerald-700 bg-emerald-50 px-1.5 py-0.2 rounded font-mono">voice.bizgenix.ai</span>
                       </div>
                       <p className="text-[11px] text-slate-500 mt-0.5 leading-tight">
@@ -206,7 +206,7 @@ export const GlobalNavbar: React.FC<GlobalNavbarProps> = ({
                     </div>
                   </button>
 
-                  {/* Bizgenix Chat AI */}
+                  {/* BizChat */}
                   <button
                     onClick={() => {
                       onNavigate('chat');
@@ -221,7 +221,7 @@ export const GlobalNavbar: React.FC<GlobalNavbarProps> = ({
                     </div>
                     <div>
                       <div className="flex items-center gap-2">
-                        <span className="font-bold text-slate-900 text-xs">Bizgenix Chat AI</span>
+                        <span className="font-bold text-slate-900 text-xs">BizChat</span>
                         <span className="text-[10px] text-purple-700 bg-purple-50 px-1.5 py-0.2 rounded font-mono">chat.bizgenix.ai</span>
                       </div>
                       <p className="text-[11px] text-slate-500 mt-0.5 leading-tight">
@@ -442,7 +442,7 @@ export const GlobalNavbar: React.FC<GlobalNavbarProps> = ({
               }}
               className="p-2.5 rounded-xl text-left text-xs font-semibold bg-slate-50 text-slate-800"
             >
-              Bizgenix CRM
+              Bizgenix AI CRM
             </button>
             <button
               onClick={() => {
@@ -451,7 +451,7 @@ export const GlobalNavbar: React.FC<GlobalNavbarProps> = ({
               }}
               className="p-2.5 rounded-xl text-left text-xs font-semibold bg-slate-50 text-slate-800"
             >
-              Bizgenix Voice AI
+              Bizgenix AI Voice Agent
             </button>
             <button
               onClick={() => {
@@ -460,7 +460,7 @@ export const GlobalNavbar: React.FC<GlobalNavbarProps> = ({
               }}
               className="p-2.5 rounded-xl text-left text-xs font-semibold bg-slate-50 text-slate-800"
             >
-              Bizgenix Chat AI
+              BizChat
             </button>
           </div>
 

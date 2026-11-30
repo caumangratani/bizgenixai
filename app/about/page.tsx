@@ -10,7 +10,7 @@ import ScrollReveal from './ScrollReveal';
 import styles from './page.module.css';
 
 const title = 'About Bizgenix AI | AI Company in Ahmedabad, India';
-const description = 'Meet Bizgenix, an AI implementation and business automation company building intelligent products, custom solutions and practical AI education for Indian businesses.';
+const description = 'Meet Bizgenix AI, an AI implementation and business automation company building intelligent products, custom solutions and practical AI education for Indian businesses.';
 export const metadata: Metadata = pageMeta({ title, description, path: '/about' });
 
 const journey = [
@@ -37,7 +37,7 @@ export default function AboutPage() {
 
       <section className={`${styles.container} ${styles.results}`} aria-labelledby="results-title"><header><p className={styles.eyebrow}>WHAT WE CREATE</p><h2 id="results-title">All that matters is<br /><em>real business impact.</em></h2></header><div>{impact.slice(0, 4).map(([name, copy], index) => <article key={name}><span>0{index + 1}</span><h3>{name}</h3><p>{copy}</p></article>)}</div></section>
 
-      <section className={styles.team} aria-labelledby="team-title"><div className={styles.container}><header><p className={styles.eyebrow}>ABOUT BIZGENIX</p><h2 id="team-title">The people behind<br /><em>practical AI.</em></h2></header><Image className={styles.teamPortrait} src="/bizgenix-team.png" alt="The Bizgenix team together at a company event" width={1410} height={899} sizes="(max-width: 700px) calc(100vw - 36px), (max-width: 1200px) 84vw, 1100px" /><p className={styles.teamCopy}>We are strategists, builders and educators working together to turn emerging technology into systems businesses can actually use.</p></div></section>
+      <section className={styles.team} aria-labelledby="team-title"><div className={styles.container}><header><p className={styles.eyebrow}>ABOUT BIZGENIX AI</p><h2 id="team-title">The people behind<br /><em>practical AI.</em></h2></header><Image className={styles.teamPortrait} src="/bizgenix-team.png" alt="The Bizgenix AI team together at a company event" width={1410} height={899} sizes="(max-width: 700px) calc(100vw - 36px), (max-width: 1200px) 84vw, 1100px" /><p className={styles.teamCopy}>We are strategists, builders and educators working together to turn emerging technology into systems businesses can actually use.</p></div></section>
 
       <section className={styles.cta} aria-labelledby="cta-title"><div className={styles.container}><p className={styles.eyebrow}>LET’S BUILD WHAT COMES NEXT</p><h2 id="cta-title">Bring us the challenge.<br /><em>We’ll build the intelligent way forward.</em></h2><div><Link className={styles.secondary} href="/contact#contact-form">Contact our team</Link></div></div></section>
     </main>

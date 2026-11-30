@@ -3,7 +3,7 @@ import styles from './page.module.css';
 
 export default function InsightArt({ kind, large = false }: { kind: Insight['art']; large?: boolean }) {
   return <div className={`${styles.art} ${styles[kind]} ${large ? styles.largeArt : ''}`} aria-hidden="true">
-    <span className={styles.artLabel}>BIZGENIX / FIELD NOTES</span>
+    <span className={styles.artLabel}>BIZGENIX AI / FIELD NOTES</span>
     {kind === 'voice' ? <div className={styles.wave}>{[20, 37, 55, 30, 78, 100, 63, 38, 90, 65, 30, 50, 23].map((height, i) => <i key={i} style={{ height: `${height}%` }} />)}</div>
       : kind === 'analytics' ? <div className={styles.chart}>{[27, 45, 36, 62, 53, 78, 96].map((height, i) => <i key={i} style={{ height: `${height}%` }} />)}</div>
       : kind === 'whatsapp' ? <div className={styles.messages}><span>New enquiry <b>↗</b></span><span>Follow-up, handled. <b>✓✓</b></span><span>Next step? Connected. <b>✓</b></span></div>

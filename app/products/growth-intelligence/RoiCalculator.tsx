@@ -26,7 +26,7 @@ export const RoiCalculator: React.FC<RoiCalculatorProps> = ({ onOpenDemo }) => {
   const dailyTurnover = (turnoverCrores * 10000000) / 365;
   const currentReceivables = dailyTurnover * currentDso;
   
-  // Illustrative scenario assumption only; not a measured or promised Bizgenix result.
+  // Illustrative scenario assumption only; not a measured or promised Bizgenix AI result.
   const dsoReduction = Math.min(14, Math.max(7, Math.round(currentDso * 0.22)));
   const freedWorkingCapital = dailyTurnover * dsoReduction;
   const annualInterestSaved = freedWorkingCapital * (interestRate / 100);
@@ -45,7 +45,7 @@ export const RoiCalculator: React.FC<RoiCalculatorProps> = ({ onOpenDemo }) => {
             Using Your Own Assumptions
           </h2>
           <p className="mt-4 text-base sm:text-lg text-[#475569] leading-relaxed">
-            This simplified scenario assumes an improvement in collection timing. It is not a forecast of Bizgenix results. Interest savings require an actual reduction in interest-bearing borrowing.
+            This simplified scenario assumes an improvement in collection timing. It is not a forecast of Bizgenix AI results. Interest savings require an actual reduction in interest-bearing borrowing.
           </p>
         </div>
 

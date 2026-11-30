@@ -135,7 +135,7 @@ export const tallyFinanceGuides: Guide[] = [
 <tr><td>Rhythm</td><td>Monthly close, quarterly board</td><td>A few days a month</td><td>Every week, as the books change</td></tr>
 <tr><td>Output</td><td>Reports, budgets, funding</td><td>MIS and reviews</td><td>Ranked decisions with the money attached, and proof of what changed</td></tr>
 </tbody></table></div>
-<p>A CVO does not replace the CA, the auditor or the accountant. Clean, correct books remain the foundation. The CVO uses them. For how Bizgenix applies the idea in software, see <a href="/guides/chief-value-officer-ai-finance">Chief Value Officer vs CFO: AI decision support</a>.</p>
+<p>A CVO does not replace the CA, the auditor or the accountant. Clean, correct books remain the foundation. The CVO uses them. For how Bizgenix AI applies the idea in software, see <a href="/guides/chief-value-officer-ai-finance">Chief Value Officer vs CFO: AI decision support</a>.</p>
 
 <h2>Why owner-led businesses lack one</h2>
 <p>A business with ₹10–200 crore of sales usually has a good accountant, a CA who handles compliance, and an owner who carries everything else in their head. Nobody’s job is to read the books every week, rank what matters and follow it through. So the signals arrive late: the customer who stopped ordering in August is noticed in November; the stock that stopped moving is found at the annual count.</p>

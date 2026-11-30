@@ -25,7 +25,7 @@ export default function GuidesPage() {
       <div className={`${styles.container} ${styles.previewLayout}`}>
         <nav className={styles.breadcrumbs} aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span><span aria-current="page">Guides</span></nav>
         <div className={styles.previewArticle}>
-          <p className={styles.eyebrow}>BIZGENIX GUIDES</p>
+          <p className={styles.eyebrow}>BIZGENIX AI GUIDES</p>
           <h1>Straight answers for business owners</h1>
           <p className={styles.byline}>Each guide starts with the answer, then shows the steps. Written by the Bizgenix AI team.</p>
           <p className={styles.byline}><Link href="/tally">Tally, finance and AI library ↗</Link></p>

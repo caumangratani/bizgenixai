@@ -46,7 +46,7 @@ const content: ServiceContent = {
     ],
   },
   proofTitle: 'WhatsApp automation we have built.',
-  proofIntro: 'Examples of custom WhatsApp workflows built by Bizgenix. These demonstrate implementation experience; they do not mean every workflow is included in the standard BizChat subscription.',
+  proofIntro: 'Examples of custom WhatsApp workflows built by Bizgenix AI. These demonstrate implementation experience; they do not mean every workflow is included in the standard BizChat subscription.',
   proof: [
     { label: 'Automated cheque reminder system', slug: 'cheque-reminder-system' },
     { label: 'Dispatch OCR and customer follow-up', slug: 'dispatch-ocr-follow-up' },

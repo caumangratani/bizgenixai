@@ -9,7 +9,7 @@ import ProductFAQ from './ProductFAQ';
 import ProductJourney from './ProductJourney';
 import styles from './page.module.css';
 
-const title = 'AI Products for Business Automation, Voice and Analytics | Bizgenix';
+const title = 'AI Products for Business Automation, Voice and Analytics | Bizgenix AI';
 const description = 'Explore Bizgenix AI products including Voice AI, BizChat, ScaleOS and Growth Intelligence for customer communication, business automation, operations and analytics.';
 export const metadata: Metadata = pageMeta({ title, description, path: '/products' });
 
@@ -19,7 +19,7 @@ export default function ProductsPage() {
     <Navigation activePath="/products" theme="light" />
     <main id="main-content">
       <ProductHero />
-      <section className={`${styles.suite} ${styles.container}`} id="product-suite" aria-label="Bizgenix product details">
+      <section className={`${styles.suite} ${styles.container}`} id="product-suite" aria-label="Bizgenix AI product details">
         <ProductShowcase />
       </section>
       <section className={`${styles.functionSection} ${styles.container}`} aria-labelledby="function-title">
@@ -28,7 +28,7 @@ export default function ProductsPage() {
       </section>
       <ProductJourney />
       <ProductFAQ />
-      <section className={styles.finalCta} id="contact" aria-labelledby="contact-title"><div className={styles.container}><p className={styles.eyebrow}>YOUR NEXT CHAPTER STARTS HERE</p><h2 id="contact-title">Choose the right AI product<br /><em>for your business.</em></h2><p>Tell us where your business is losing time, leads, visibility or revenue. Our team will help you identify the most suitable Bizgenix product and implementation path.</p><div className={styles.actions}><a className={styles.exploreLink} href="/contact?intent=product#contact-form">Send Your Requirement</a></div></div></section>
+      <section className={styles.finalCta} id="contact" aria-labelledby="contact-title"><div className={styles.container}><p className={styles.eyebrow}>YOUR NEXT CHAPTER STARTS HERE</p><h2 id="contact-title">Choose the right AI product<br /><em>for your business.</em></h2><p>Tell us where your business is losing time, leads, visibility or revenue. Our team will help you identify the most suitable Bizgenix AI product and implementation path.</p><div className={styles.actions}><a className={styles.exploreLink} href="/contact?intent=product#contact-form">Send Your Requirement</a></div></div></section>
       <ContactSection homeHref="/" footerOnly />
     </main>
   </div>;

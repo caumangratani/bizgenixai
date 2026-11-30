@@ -30,7 +30,7 @@ export const ValuePillars: React.FC<ValuePillarsProps> = ({ onOpenWhatsApp }) =>
       kicker: "Strategic Capital Protection",
       icon: Compass,
       summary: "Plain-English recommendations on working capital, cash runway alerts, and supplier early-payment cash discounts.",
-      description: "Bizgenix continuously scans your Tally vouchers to identify high-impact financial moves. It calculates whether taking a 2% 10-day cash discount from your chemical supplier beats keeping cash in a 7% bank deposit, and flags dangerous cash troughs 3 weeks ahead.",
+      description: "Bizgenix AI continuously scans your Tally vouchers to identify high-impact financial moves. It calculates whether taking a 2% 10-day cash discount from your chemical supplier beats keeping cash in a 7% bank deposit, and flags dangerous cash troughs 3 weeks ahead.",
       scenario: {
         title: "Illustrative CVO review question:",
         details: [
@@ -67,7 +67,7 @@ export const ValuePillars: React.FC<ValuePillarsProps> = ({ onOpenWhatsApp }) =>
       kicker: "Warehouse Working Capital",
       icon: Package,
       summary: "Identifies non-moving and slow-moving stock locking up capital in godowns across multiple warehouses.",
-      description: "Indian manufacturing and trading companies often have 15-25% of their working capital tied up in slow-moving raw materials or finished goods. Bizgenix flags items with zero movement over 60, 90, or 120 days, calculates daily carrying costs, and suggests liquidation targets.",
+      description: "Indian manufacturing and trading companies often have 15-25% of their working capital tied up in slow-moving raw materials or finished goods. Bizgenix AI flags items with zero movement over 60, 90, or 120 days, calculates daily carrying costs, and suggests liquidation targets.",
       scenario: {
         title: "Non-Moving Inventory Audit (Surat Godown #4):",
         details: [
@@ -85,7 +85,7 @@ export const ValuePillars: React.FC<ValuePillarsProps> = ({ onOpenWhatsApp }) =>
       kicker: "Conglomerate View",
       icon: Network,
       summary: "One unified login for multiple Tally companies, sister concerns, branches, and inter-company ledger matching.",
-      description: "If you operate multiple GSTINs or sister entities (e.g., manufacturing in Gujarat, trading in Mumbai, logistics in Delhi), Bizgenix merges them into a single consolidated financial cockpit while eliminating duplicate inter-company balances.",
+      description: "If you operate multiple GSTINs or sister entities (e.g., manufacturing in Gujarat, trading in Mumbai, logistics in Delhi), Bizgenix AI merges them into a single consolidated financial cockpit while eliminating duplicate inter-company balances.",
       scenario: {
         title: "Multi-Entity Group Health Check:",
         details: [

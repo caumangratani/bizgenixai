@@ -39,7 +39,7 @@ const content: ServiceContent = {
     { title: 'Corporate AI training', text: 'The method adapted for one organisation: leadership sessions and role-based workshops for each department, online, at your office or hybrid.' },
     { title: 'What the course covers', text: 'Prompting and context engineering, Claude Projects and Cowork, AI for marketing and WhatsApp follow-up, Claude Code and vibe coding, AI agents, and private local AI models.' },
     { title: 'What members built', text: 'A CA practice task manager, a dealer-ordering portal, Excel-to-KPI dashboards, a visitor management system with QR check-in and a WhatsApp broker-order tracker, among others.' },
-    { title: 'The member portal', text: 'Every module comes with the session recording, notes, ready-to-copy prompts, a quiz, the transcript and a workbook, on the Bizgenix Academy portal.' },
+    { title: 'The member portal', text: 'Every module comes with the session recording, notes, ready-to-copy prompts, a quiz, the transcript and a workbook, on the Bizgenix AI learning portal.' },
   ],
   extra: {
     title: 'Five editions so far.',

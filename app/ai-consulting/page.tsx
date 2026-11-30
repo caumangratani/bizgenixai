@@ -12,10 +12,10 @@ const content: ServiceContent = {
   eyebrow: 'AI Consulting',
   serviceType: 'AI consulting services',
   h1: 'AI consulting for business owners, led by Dr CA Umang Ratani.',
-  lead: 'Bizgenix AI provides AI consulting, custom AI solutions and team training for businesses in India. Founder Dr CA Umang Ratani and the Bizgenix team help you define a useful workflow, assess data and integration requirements, and choose a product, a custom build or a focused pilot.',
+  lead: 'Bizgenix AI provides AI consulting, custom AI solutions and team training for businesses in India. Founder Dr CA Umang Ratani and the Bizgenix AI team help you define a useful workflow, assess data and integration requirements, and choose a product, a custom build or a focused pilot.',
   primaryCta: 'Book a first conversation',
   whatTitle: 'What the engagement covers.',
-  whatIntro: 'AI strategy and AI implementation for owner-led Indian businesses, led by Dr. CA Umang Ratani and delivered by the Bizgenix team.',
+  whatIntro: 'AI strategy and AI implementation for owner-led Indian businesses, led by Dr. CA Umang Ratani and delivered by the Bizgenix AI team.',
   items: [
     { title: 'Use-case assessment', text: 'We sort your tasks into what AI should do, what people should keep, and what is not worth touching yet.' },
     { title: 'Data readiness', text: 'Money, customers, products and knowledge: the four registers are cleaned before anything is built on them.' },
@@ -41,7 +41,7 @@ const content: ServiceContent = {
     { title: 'Prototype, then build', text: 'You see it working on your own data before the full build. The plan is revised from what the prototype shows.' },
   ],
   faqs: [
-    { q: 'Who leads AI consulting at Bizgenix?', a: 'Dr CA Umang Ratani is the founder of Bizgenix AI. Founder-led business assessment connects with the team delivering custom solutions, products and practical AI training.' },
+    { q: 'Who leads AI consulting at Bizgenix AI?', a: 'Dr CA Umang Ratani is the founder of Bizgenix AI. Founder-led business assessment connects with the team delivering custom solutions, products and practical AI training.' },
     { q: 'How much does AI consulting cost?', a: 'Fees depend on the assessment, workflow, integrations, delivery scope and ongoing support. Share your current process and desired outcome for a scoped proposal; there is no single price for every project.' },
     { q: 'Should we buy an AI product or build a custom solution?', a: 'Evaluate a product when its workflow fits your requirements. Consider custom development when essential integrations, processes or controls need adaptation. Compare implementation, maintenance and human review as well as licence fees.' },
     { q: 'What should we prepare for the first conversation?', a: 'Bring one workflow, your current tools, the people who use it, the problem to resolve and your target timeline. Use anonymised examples initially and agree a secure process before sharing confidential records.' },

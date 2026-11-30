@@ -57,7 +57,7 @@ export const directors = [
     id: 'hitesh-mehra',
     name: 'Hitesh Mehra',
     image: '/directors/hitesh-mehra.jpeg',
-    imageAlt: 'Hitesh Mehra, Director at Bizgenix',
+    imageAlt: 'Hitesh Mehra, Director at Bizgenix AI',
     imagePosition: 'center 18%',
     focus: 'Finance leadership, strategic advisory & investment',
     paragraphs: [
@@ -71,7 +71,7 @@ export const directors = [
     id: 'archit-shah',
     name: 'Archit Shah',
     image: '/directors/archit-shah.jpeg',
-    imageAlt: 'Archit Shah, Director at Bizgenix',
+    imageAlt: 'Archit Shah, Director at Bizgenix AI',
     imagePosition: 'center 28%',
     focus: 'Chartered accountancy, corporate finance & business advisory',
     paragraphs: [

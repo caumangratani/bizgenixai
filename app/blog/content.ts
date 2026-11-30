@@ -12,7 +12,7 @@ export const categories = [
   ['Industry AI', 'AI use cases for manufacturing, textile, real estate, healthcare, education, retail, finance, hospitality and other industries.'],
   ['AI Tools and Productivity', 'Practical reviews, workflows, prompts and systems for professionals and business teams.'],
   ['Case Studies', 'Real implementation stories showing the problem, solution, process and measurable result.'],
-  ['Events and Community', 'Updates, learning highlights and practical takeaways from Bizgenix workshops and community programs.'],
+  ['Events and Community', 'Updates, learning highlights and practical takeaways from Bizgenix AI workshops and community programs.'],
 ] as const;
 
 export type Insight = { slug: string; title: string; category: string; summary: string; industry: string; type: 'Article' | 'Guide'; tags: string[]; art: 'strategy' | 'automation' | 'voice' | 'whatsapp' | 'analytics' | 'industry'; };
@@ -41,12 +41,12 @@ export const industries = [
 ] as const;
 export const resources = ['AI Readiness Checklist for Businesses', 'AI Automation Opportunity Worksheet', 'Guide to Implementing Voice AI', 'WhatsApp Automation Planning Template', 'AI ROI Calculator or assessment', 'Industry-specific AI use-case guide', 'Business Intelligence dashboard checklist', 'Corporate AI training brochure'];
 export const faqs = [
-  ['What topics does the Bizgenix Blog cover?', 'The Blog covers AI strategy, automation, AI agents, Voice AI, WhatsApp automation, analytics, industry applications, business productivity, case studies and events.'],
+  ['What topics does the Bizgenix AI Blog cover?', 'The Blog covers AI strategy, automation, AI agents, Voice AI, WhatsApp automation, analytics, industry applications, business productivity, case studies and events.'],
   ['Who is the content designed for?', 'The content is designed for business owners, founders, professionals, corporate teams, students and anyone interested in practical AI implementation.'],
   ['Is the content technical?', 'Most articles are business-friendly and practical. Technical articles will clearly mention the expected knowledge level.'],
   ['How often will new articles be published?', 'New articles and guides are being prepared. Check the blog for new insights as they become available.'],
   ['Can I receive new articles by email?', 'You can request selected articles, resources, event updates and product insights using the AI updates form below.'],
-  ['Can I suggest a topic?', 'Yes. Contact the Bizgenix team with a specific business problem you would like us to cover.'],
-  ['Do you publish guest articles?', 'Guest contributions can be considered selectively when they match Bizgenix quality, experience and relevance standards.'],
-  ['Can I discuss an article with the Bizgenix team?', 'Yes. Get in touch for a strategy session, product demo or a discussion about a solution for your business.'],
+  ['Can I suggest a topic?', 'Yes. Contact the Bizgenix AI team with a specific business problem you would like us to cover.'],
+  ['Do you publish guest articles?', 'Guest contributions can be considered selectively when they match Bizgenix AI quality, experience and relevance standards.'],
+  ['Can I discuss an article with the Bizgenix AI team?', 'Yes. Get in touch for a strategy session, product demo or a discussion about a solution for your business.'],
 ] as const;

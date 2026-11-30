@@ -8,7 +8,7 @@ export default function HeroAnimation() {
       className={styles.visual}
       data-hero-animation
       role="img"
-      aria-label="Business signals flowing into the Bizgenix intelligence core"
+      aria-label="Business signals flowing into the Bizgenix AI intelligence core"
     >
       <video
         className={styles.desktopVideo}

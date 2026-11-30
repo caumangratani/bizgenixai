@@ -48,7 +48,7 @@ export default function ProductShowcase() {
 
   return <>
     <div className={details.details} ref={detailsRef} id="product-details">
-      <div className={details.tabs} role="tablist" aria-label="Explore a Bizgenix product" ref={tabsRef}>
+      <div className={details.tabs} role="tablist" aria-label="Explore a Bizgenix AI product" ref={tabsRef}>
         {products.map((product, index) => <a key={product.id} id={product.id} role="tab" href={`#${product.id}`} aria-selected={active === product.id} aria-controls={`${product.id}-panel`} tabIndex={active === product.id ? 0 : -1} onClick={event => { event.preventDefault(); select(product.id); }} onKeyDown={event => navigate(event, index)}>
           <span className={details.tabNumber} aria-hidden="true">0{index + 1}</span><span><strong>{product.name}</strong><small>{tabDescriptions[index]}</small></span>
         </a>)}
