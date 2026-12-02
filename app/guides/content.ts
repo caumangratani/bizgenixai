@@ -557,6 +557,14 @@ export const guides: Guide[] = [
 <tr><td>Slow stock &gt; 90 days</td><td>18.0</td><td>16.5</td><td>12.5</td><td>Which items should be paused from the next purchase order?</td></tr>
 </tbody></table></div>
 
+<h2>Which overdue account should the owner call first?</h2>
+<p>In the fictional MIS above, receivables older than 60 days rose from ₹15.6 lakh to ₹22.4 lakh. That ₹6.8 lakh increase tells you where to investigate. It does not tell you which customer to call.</p>
+<ol>
+<li><strong>Set the cut-off.</strong> Export bill-wise outstanding amounts from the same Tally company on the reporting date. State whether ageing runs from invoice date or due date. Use the same basis for both periods.</li>
+<li><strong>Reconcile before ranking.</strong> Match the overdue subtotal to the MIS. Check payments on account, credit notes and disputed invoices. If a customer paid after month end, keep the closing balance in the report and mark the payment in today's call list.</li>
+<li><strong>Choose a next action.</strong> Suppose one dealer owes ₹3 lakh, including ₹2 lakh under dispute, and a second owes ₹1.5 lakh with a missed promise. Send the dispute to the billing owner and call the second dealer about the missed payment. Record the owner, amount and next review date for both.</li>
+</ol>
+<p>For a <a href="/products/growth-intelligence">Growth Intelligence demo</a>, bring a redacted ageing report and ask the team to trace one recommendation back to its bills. If you are evaluating an assistant connection, use the <a href="/guides/connect-tally-to-ai-mcp">Tally and MCP guide</a> to check the data available to your setup.</p>
 <h2>More on MIS reports</h2>
 <ul>
 <li><a href="/guides/monthly-mis-report-format">Monthly MIS report format</a>: the nine-page pack, a filled sample and a free Excel template.</li>
