@@ -76,3 +76,11 @@
   .actions{gap:12px}
   .primary,.secondary{width:100%}
 }
+.press{scroll-margin-top:96px}
+.pressEvents{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-bottom:44px}
+.pressHeadline{margin-top:14px!important;font-size:13.5px!important}
+.pressLabel{margin:0 0 6px;font:700 11px/1.5 Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#2f7d45}
+.pressQuote{margin:40px 0 34px;padding:26px 30px;border-left:4px solid #5AAA6C;background:#F3F9F4;border-radius:0 12px 12px 0;max-width:900px}
+.pressQuote p{margin:0;font-size:19px;line-height:1.6;font-weight:600}
+.pressQuote p.pressBy{margin-top:14px;font-size:13.5px;line-height:1.6;font-weight:400}
+@media(max-width:900px){.pressEvents{grid-template-columns:minmax(0,1fr)}}

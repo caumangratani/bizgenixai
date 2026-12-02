@@ -4,6 +4,7 @@ import Link from '../InternalLink';
 import Navigation from '../custom-solutions/Navigation';
 import ContactSection from '../ContactSection';
 import { SITE_URL } from '../seo';
+import { CMAI_PRESS, JAGRAN_HEADLINE, PRESS_EVENTS, PRESS_QUOTE } from '../press';
 import styles from './service.module.css';
 
 export type ServiceContent = {
@@ -45,6 +46,8 @@ export type ServiceContent = {
   tool?: ReactNode;
   /** Heading for the FAQ block. */
   faqTitle?: string;
+  /** Shows the press coverage of our founder's sessions (data in app/press.ts). */
+  press?: boolean;
 };
 
 export default function ServicePage({ content }: { content: ServiceContent }) {
@@ -140,6 +143,25 @@ export default function ServicePage({ content }: { content: ServiceContent }) {
         <div className={styles.container}>
           <div className={styles.sectionHead}><h2 id="proof-title">{content.proofTitle}</h2><p>{content.proofIntro}</p></div>
           <ul className={styles.proofList}>{content.proof.map(item => <li key={item.label}><Link href={item.href ?? `/case-studies/${item.slug}`}><span>{item.label}</span><span aria-hidden="true">↗</span></Link></li>)}</ul>
+        </div>
+      </section>}
+
+      {content.press && <section className={`${styles.section} ${styles.ruled} ${styles.press}`} id="press" aria-labelledby="press-title">
+        <div className={styles.container}>
+          <div className={styles.sectionHead}><h2 id="press-title">Our founder in the press.</h2><p>Two AI sessions led by our founder and CEO, Dr. CA Umang Ratani, were covered by the trade press and a national Hindi daily in 2026.</p></div>
+          <div className={styles.pressEvents}>{PRESS_EVENTS.map((item, index) => <article className={styles.card} key={item.title}>
+            <h3>{item.title}</h3>
+            <p>{item.text}</p>
+            {index === 1 && <p className={styles.pressHeadline}><span lang="hi">“{JAGRAN_HEADLINE}”</span> (AI will change how business is done; whoever learns it today will lead the market tomorrow).</p>}
+          </article>)}</div>
+          <p className={styles.pressLabel}>Reports on the CMAI masterclass</p>
+          <ul className={styles.proofList}>{CMAI_PRESS.map(item => <li key={item.url}><a href={item.url} target="_blank" rel="noopener noreferrer"><span>{item.publisher}, {item.date}</span><span aria-hidden="true">↗</span></a></li>)}</ul>
+          <blockquote className={styles.pressQuote}><p>“{PRESS_QUOTE.text}”</p><p className={styles.pressBy}>{PRESS_QUOTE.by}</p></blockquote>
+          <div className={styles.related}>
+            <Link href="/videos/traditional-business-to-ai-powered-business-cmai-talk">Watch the CMAI talk <span aria-hidden="true">↗</span></Link>
+            {content.path !== '/corporate-ai-training' && <Link href="/corporate-ai-training">Book corporate AI training <span aria-hidden="true">↗</span></Link>}
+            {content.path !== '/about/umang-ratani' && <Link href="/about/umang-ratani">About Dr. CA Umang Ratani <span aria-hidden="true">↗</span></Link>}
+          </div>
         </div>
       </section>}
 

@@ -230,3 +230,11 @@ Umang, 30 Nov: the footer's single "Services" column (26 links) ran far down the
 ## 30 Nov 2026 (release 7) — Bing verification file
 
 `public/BingSiteAuth.xml` added so the site is verified in the company Bing Webmaster Tools account. Do not remove it.
+
+## 2 Dec 2026 — release 8: press coverage, 600+ at CMAI, 2,100+ trained (Umang's yes, 2 Dec)
+
+- New `app/press.ts` (four CMAI trade-press reports of June 2026, the Dainik Jagran print report of 9 Sep 2026 on the Gurugram AI Summit, the Nirav Sanghvi quote) and an optional `press` section in `ServicePage`, shown on `/about/umang-ratani`, `/corporate-ai-training` and `/ai-trainer-india` (`#press`). Wording: "our founder and CEO"; the reports name him, not the company.
+- Founder `Person` node in `app/seo.ts` now carries the five reports as `subjectOf` (NewsArticle). The two Wikidata `sameAs` links are removed: both items were deleted on Wikidata on 30 Nov and the links returned "not found".
+- Counts (FACTS.md v1.6): CMAI Mumbai is 600+ apparel professionals (was 800+); "2,100+ people trained on AI physically in the last two years" replaces "2,000+ business owners trained on AI". Changed on the founder page, corporate training, AI trainer India, AI trainer Ahmedabad, Scale With AI and `llms.txt`.
+- Gurugram AI Summit now dated 7 September 2026 (from the newspaper report).
+- `SITE_UPDATED` → 2026-12-02.

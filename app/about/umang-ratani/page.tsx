@@ -33,10 +33,10 @@ const content: ServiceContent = {
   whatIntro: 'One company, three engines, and the consulting seat that feeds all of them.',
   items: [
     { title: 'Founder & CEO, Bizgenix AI Solutions', text: 'An agentic AI company in Ahmedabad that builds custom AI systems and runs its own products: Growth Intelligence, Bizgenix AI CRM, Biz Chat, AI Voice Agent and ScaleOS. 110+ AI solutions and automations built for 60+ organisations.' },
-    { title: 'Creator of Scale With AI', text: 'Full-day AI workshops and a 12-module programme where owners and professionals build with AI on their own business. Held in Ahmedabad, Surat, Mumbai and Vadodara; 2,000+ business owners trained on AI.' },
+    { title: 'Creator of Scale With AI', text: 'Full-day AI workshops and a 12-module programme where owners and professionals build with AI on their own business. Held in Ahmedabad, Surat, Mumbai and Vadodara. He has trained 2,100+ people on AI physically in the last two years.' },
     { title: 'Growth Intelligence', text: 'The company’s flagship product: a Chief Value Officer for businesses on Tally that reads the books and tells the owner what needs attention this week.' },
     { title: 'Virtual CEO', text: 'The model he introduced: a CEO’s thinking for a company that cannot yet hire one. Used in 350+ companies since 2019, with 1,000+ businesses guided.' },
-    { title: 'Corporate trainer and speaker', text: 'TEDx speaker and trainer to 20,000+ people across his career, including 800+ at CMAI in Mumbai (June 2026) and the AI Summit in Gurugram (September 2026).' },
+    { title: 'Corporate trainer and speaker', text: 'TEDx speaker and trainer to 20,000+ people across his career, including 600+ apparel professionals at CMAI in Mumbai (June 2026) and the AI Summit in Gurugram (September 2026). Both sessions were covered in the press.' },
     { title: 'Author and mentor', text: 'Author of “Choose Success Today”, startup mentor, and creator of BCAP, a programme that trains other consultants in his method. Bizgenix AI is now his only company; his former firm, Biz Bridge Consulting Group, is closed.' },
   ],
   extra: {
@@ -51,6 +51,7 @@ const content: ServiceContent = {
       { title: '2026: four cities and a product', text: 'Scale With AI filled rooms in Ahmedabad, Surat, Mumbai and Vadodara; CMAI felicitated him in Mumbai; Growth Intelligence went live.' },
     ],
   },
+  press: true,
   proofTitle: 'Read more.',
   proofIntro: 'His work, in documents and on the record.',
   proof: [

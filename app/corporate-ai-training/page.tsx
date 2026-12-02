@@ -4,8 +4,8 @@ import ServicePage, { type ServiceContent } from '../services/ServicePage';
 
 // Owned by Claude (see seo-audit-nov-2026/COORDINATION.md). Facts only from: bizgenix.ai/courses (corporate topics,
 // formats, sessions gallery), course.bizgenix.ai and event.bizgenix.ai (22 Nov 2026), and the canonical numbers sheet
-// and Team-Brochure-Kit 03-Facts-Numbers-and-Rules (20 Nov 2026): 2,000+ business owners trained on AI, 20,000+ professionals
-// across his career, CMAI 800+ (June 2026), JITO 300, Kalamandir 150; full day ₹1,40,000 + GST (ruled). Half-day and
+// and Team-Brochure-Kit 03-Facts-Numbers-and-Rules (20 Nov 2026) and FACTS.md v1.6 (2 Dec 2026): 2,100+ people trained on AI physically, 20,000+ professionals
+// across his career, CMAI 600+ (June 2026, matches the press), JITO 300, Kalamandir 150; full day ₹1,40,000 + GST (ruled). Half-day and
 // workshop-plus-review fees are NOT ruled: do not publish them.
 // No training prices are published. No client results are claimed.
 
@@ -42,15 +42,16 @@ const content: ServiceContent = {
   ],
   extra: {
     title: 'Rooms we have trained in.',
-    intro: 'From company training rooms to industry forums. Dr. CA Umang Ratani has trained 2,000+ business owners on AI and 20,000+ professionals across his career.',
+    intro: 'From company training rooms to industry forums. Dr. CA Umang Ratani has trained 2,100+ people on AI physically in the last two years, and 20,000+ professionals across his career.',
     items: [
-      { title: 'CMAI, Mumbai', text: 'An AI leadership session for more than 800 professionals from the Clothing Manufacturers Association of India, 3 June 2026.' },
-      { title: 'AI Summit, Gurugram', text: 'A business-leadership session on AI at the AI Summit with RAI and CMAI in September 2026, covered by Dainik Jagran.' },
+      { title: 'CMAI, Mumbai', text: 'An AI leadership session for more than 600 apparel professionals from the Clothing Manufacturers Association of India, 3 June 2026, covered by four trade publications.' },
+      { title: 'AI Summit, Gurugram', text: 'A session on practical uses of AI for traders and business owners at the AI Summit with RAI and CMAI, 7 September 2026, covered by Dainik Jagran.' },
       { title: 'Corporate AI enablement, GIFT City', text: 'A team workshop on putting AI to work inside the company’s own processes.' },
       { title: 'Applied AI at work, Lilac Insights', text: 'Team training on using AI in day-to-day work across functions.' },
       { title: 'JITO and corporate days', text: 'An AI session for 300 business leaders at JITO, and a corporate AI day for 150 participants at Kalamandir Jewellers, Surat.' },
     ],
   },
+  press: true,
   proofTitle: 'See the training in practice.',
   proofIntro: 'Our public programme and what members built in it.',
   proof: [

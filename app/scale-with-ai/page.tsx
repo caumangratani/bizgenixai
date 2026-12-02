@@ -47,7 +47,7 @@ const content: ServiceContent = {
     items: [
       { title: 'Ahmedabad: the first edition', text: 'Where Scale With AI began, with more than 100 participants.' },
       { title: 'Surat, 28 February 2026', text: 'The second city, with more than 200 participants.' },
-      { title: 'Mumbai, 2 May 2026', text: 'More than 300 participants. Separately, Dr. CA Umang Ratani addressed more than 800 professionals at CMAI in Mumbai on 3 June 2026.' },
+      { title: 'Mumbai, 2 May 2026', text: 'More than 300 participants. Separately, Dr. CA Umang Ratani addressed more than 600 apparel professionals at CMAI in Mumbai on 3 June 2026.' },
       { title: 'Vadodara, 22 August 2026', text: 'A one-day AI accelerator at Hyatt Place Vadodara, run to a full house.' },
       { title: 'Ahmedabad, 5th edition, 31 October 2026', text: 'A full day at Hyatt Ahmedabad focused on implementation: AI agents and AI employees, workflow automation, vibe coding and a 90-day AI execution blueprint.' },
       { title: 'Next edition', text: 'The next city and date are announced on event.bizgenix.ai. Companies can also book the programme for their own teams.' },
@@ -76,7 +76,7 @@ const content: ServiceContent = {
   faqTitle: 'Questions people ask about Scale With AI',
   faqs: [
     { q: 'What is Scale With AI?', a: 'Scale With AI is the AI education and implementation programme of Bizgenix AI, led by Dr. CA Umang Ratani. It runs as one-day in-person AI workshops in Indian cities, a 12-module recorded AI course, and corporate AI training for companies.' },
-    { q: 'Who is Dr. CA Umang Ratani?', a: 'He is the Founder and CEO of Bizgenix AI, a chartered accountant and TEDx speaker who has advised more than 1,000 businesses over 13+ years. He has trained more than 2,000 business owners on AI, and more than 20,000 professionals across his career.' },
+    { q: 'Who is Dr. CA Umang Ratani?', a: 'He is the Founder and CEO of Bizgenix AI, a chartered accountant and TEDx speaker who has advised more than 1,000 businesses over 13+ years. He has trained 2,100+ people on AI physically in the last two years, and more than 20,000 professionals across his career.' },
     { q: 'Where have Scale With AI events been held?', a: 'Ahmedabad, Surat, Mumbai and Vadodara, with a fifth edition at Hyatt Ahmedabad on 31 October 2026. The next city and date are published on event.bizgenix.ai.' },
     { q: 'Is there an online or recorded version?', a: 'Yes. The full Cohort 1 classroom is available as a 12-module recorded programme at course.bizgenix.ai for ₹15,000 + 18% GST (₹17,700 in total), with 12 months of access, notes, prompts, quizzes, transcripts and workbooks.' },
     { q: 'Do I need to know coding?', a: 'No. Scale With AI was taught to business owners, managers, professionals and students with no coding assumed. You need a laptop and the willingness to build alongside the session.' },

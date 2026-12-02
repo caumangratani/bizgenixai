@@ -8,7 +8,7 @@ import ServicePage, { type ServiceContent } from '../services/ServicePage';
 // Only engagements listed in FACTS.md are named. No client quotes until Umang supplies permitted ones.
 
 const title = 'AI Trainer in India: Dr. CA Umang Ratani | Bizgenix AI';
-const description = 'Dr. CA Umang Ratani has trained 2,000+ business owners on AI. Hands-on AI training for owners and company teams across India, in English, Hindi or Gujarati.';
+const description = 'Dr. CA Umang Ratani has trained 2,100+ people on AI physically in the last two years. Hands-on AI training for owners and teams across India.';
 
 export const metadata: Metadata = pageMeta({ title, description, path: '/ai-trainer-india' });
 
@@ -17,7 +17,7 @@ const content: ServiceContent = {
   eyebrow: 'AI Trainer in India',
   serviceType: 'AI training for business owners and company teams',
   h1: 'AI trainer in India for business owners and company teams.',
-  lead: 'Dr. CA Umang Ratani is an AI trainer and business consultant who works with companies across India, and the founder and CEO of Bizgenix AI. He has trained 2,000+ business owners on AI in the last two years, in company training rooms, at industry associations and through the Scale With AI workshops. Sessions are hands-on, built on the participants’ own work, and run in English, Hindi or Gujarati.',
+  lead: 'Dr. CA Umang Ratani is an AI trainer and business consultant who works with companies across India, and the founder and CEO of Bizgenix AI. He has trained 2,100+ people on AI physically in the last two years, in company training rooms, at industry associations and through the Scale With AI workshops. Sessions are hands-on, built on the participants’ own work, and run in English, Hindi or Gujarati.',
   primaryCta: 'Plan training for your team',
   contactHref: '/contact?intent=training#contact-form',
   secondaryCta: { label: 'Watch him teach', href: '/videos' },
@@ -29,8 +29,8 @@ const content: ServiceContent = {
     { title: 'He has sat in the owner’s chair', text: 'A chartered accountant with 13+ years advising businesses, he served as Virtual CEO to 350+ companies between 2019 and 2024. Training starts from business problems: follow-ups, collections, reporting and hiring.' },
     { title: 'People leave with something working', text: 'Laptops are open from the first hour. Each participant leaves with prompts for their own role and a plan for the next 30 days.' },
     { title: 'In the language of the room', text: 'Sessions move between English, Hindi and Gujarati as the audience needs.' },
-    { title: '2,000+ business owners trained on AI', text: 'In the last two years, through company training and the Scale With AI workshops. Across his career he has trained 20,000+ people.' },
-    { title: 'On stage for industry bodies', text: 'An AI session for 800+ professionals at CMAI in Mumbai on 3 June 2026, the AI Summit in Gurugram in September 2026, and a session for 300 business leaders at JITO. He is also a TEDx speaker.' },
+    { title: '2,100+ people trained on AI physically', text: 'In the last two years, through company training and the Scale With AI workshops. Across his career he has trained 20,000+ people.' },
+    { title: 'On stage for industry bodies', text: 'An AI session for 600+ apparel professionals at CMAI in Mumbai on 3 June 2026, the AI Summit in Gurugram on 7 September 2026, and a session for 300 business leaders at JITO. The first two were covered in the press. He is also a TEDx speaker.' },
   ],
   extra: {
     title: 'Formats.',
@@ -44,6 +44,7 @@ const content: ServiceContent = {
       { title: 'Free lessons before you decide', text: 'The video library has his lessons on prompting, ChatGPT, Claude and Gemini, each with a written summary.' },
     ],
   },
+  press: true,
   proofTitle: 'See the teaching before you book.',
   proofIntro: 'Recorded lessons, the corporate training details and his profile.',
   proof: [
@@ -62,7 +63,7 @@ const content: ServiceContent = {
   ],
   faqTitle: 'Questions people ask about AI training in India',
   faqs: [
-    { q: 'Who is Dr. CA Umang Ratani?', a: 'He is an AI trainer and business consultant who works with companies across India, and the founder and CEO of Bizgenix AI. He is a chartered accountant with 13+ years advising businesses, a TEDx speaker, and has trained 2,000+ business owners on AI in the last two years.' },
+    { q: 'Who is Dr. CA Umang Ratani?', a: 'He is an AI trainer and business consultant who works with companies across India, and the founder and CEO of Bizgenix AI. He is a chartered accountant with 13+ years advising businesses, a TEDx speaker, and has trained 2,100+ people on AI physically in the last two years.' },
     { q: 'Does he train teams anywhere in India?', a: 'Yes. He trains company teams at their own offices across India and runs online sessions for teams in several cities. He has spoken on AI in Mumbai and Gurugram, and the Scale With AI workshops have been held in Ahmedabad, Surat, Mumbai and Vadodara.' },
     { q: 'What does corporate AI training cost?', a: 'A customised full day at your office is ₹1,40,000 plus GST for a group of 20 to 150 people. Travel and stay are charged at actuals.' },
     { q: 'Do participants need to know coding?', a: 'No. Sessions are built for owners, managers and staff who are not technical. Teams that want to go further can learn automation and AI agents.' },
