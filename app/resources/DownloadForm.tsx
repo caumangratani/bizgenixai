@@ -1,6 +1,7 @@
 'use client';
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import styles from './resources.module.css';
+import { gaEvent } from '../Analytics';
 
 const SAVED = 'bizgenix-downloader';
 
@@ -58,6 +59,7 @@ export default function DownloadForm({ title, file, labels = {} }: { title: stri
       if (!response.ok || !result.accepted) throw new Error(result.error || 'Unable to send. Please try again.');
       try { localStorage.setItem(SAVED, JSON.stringify({ name: data.name, email: data.email, phone: data.phone, company: data.company })); } catch { /* storage unavailable */ }
       setDone(true);
+      gaEvent('generate_lead', { enquiry_type: 'Resource Download', product: title });
       openFile();
     } catch (e) {
       setError(e instanceof Error ? e.message : 'Unable to send. Please try again.');

@@ -6,6 +6,7 @@ import { email, phone, queryTypes, productNames, intentTypes, productSlugs, enqu
 import styles from './page.module.css';
 import SiteFooter from '../SiteFooter';
 import Navigation from '../custom-solutions/Navigation';
+import {gaEvent} from '../Analytics';
 
 export default function ContactExperience({ initialIntent = '', initialProduct = '' }: { initialIntent?: string; initialProduct?: string }) {
 
@@ -22,6 +23,7 @@ export default function ContactExperience({ initialIntent = '', initialProduct =
   const nextSteps = enquirySteps(queryType);
   function track(event: string) {
     void fetch('/api/metrics', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({event,segment:queryType,product,...attribution.current}), keepalive:true}).catch(() => {});
+    gaEvent(event, {enquiry_type:queryType, product});
   }
   useEffect(() => {
     idRef.current = crypto.randomUUID();
@@ -41,6 +43,7 @@ export default function ContactExperience({ initialIntent = '', initialProduct =
       const result=await response.json();
       if(!response.ok||!result.accepted)throw new Error(result.error||'Unable to save your enquiry.');
       setReceipt(result.id);
+      gaEvent('generate_lead', {enquiry_type:String(data.queryType||queryType), product:String(data.product||product)});
     } catch(e) {setError(e instanceof Error?e.message:'Unable to save your enquiry.');track('enquiry_error');}
     finally{setSubmitting(false);}
   }

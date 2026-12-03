@@ -65,7 +65,7 @@ const content: ServiceContent = {
     { q: 'Can our workflow be customised?', a: 'Share your requirements. Our team reviews scope, feasibility and commercial terms before any commitment.' },
   ],
   related: [
-    { label: 'Meet Dr CA Umang Ratani, founder of Bizgenix AI', href: '/about/umang-ratani' },
+    { label: 'Meet Dr. CA Umang Ratani, founder of Bizgenix AI', href: '/about/umang-ratani' },
     { label: 'Open Bizgenix AI CRM', href: 'https://crm.bizgenix.ai/' },
     { label: 'Compare CRM, WhatsApp and voice automation costs', href: '/guides/compare-ai-sales-automation-costs' },
     { label: 'WhatsApp CRM buyer guide', href: '/guides/whatsapp-crm-for-indian-sales-teams' },

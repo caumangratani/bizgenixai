@@ -1,5 +1,6 @@
 import Attribution from './Attribution';
 import Clarity from './Clarity';
+import Analytics from './Analytics';
 import type { Metadata } from 'next';
 import './globals.css';
 import { organizationJsonLd } from './seo';
@@ -35,4 +36,4 @@ export const metadata: Metadata = {
     images: ['/custom-solutions-hero.webp'],
   },
 };
-export default function RootLayout({children}:Readonly<{children:React.ReactNode}>){return <html lang="en-IN"><body><Attribution /><Clarity />{children}<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }} /></body></html>}
+export default function RootLayout({children}:Readonly<{children:React.ReactNode}>){return <html lang="en-IN"><body><Attribution /><Clarity /><Analytics />{children}<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }} /></body></html>}
