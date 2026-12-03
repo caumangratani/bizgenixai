@@ -57,6 +57,7 @@ const content: ServiceContent = {
     { q: 'What is an AI CRM?', a: 'An AI CRM is a customer relationship management system that uses AI for the steps people skip when busy: reading enquiry emails, scoring leads and, where enabled, calling new leads and logging the outcome.' },
     { q: 'Who is Bizgenix AI CRM for?', a: 'Sales teams in Indian businesses that want enquiries, sales stages and follow-up activity organised in one place instead of across spreadsheets and chats.' },
     { q: 'Does it capture IndiaMART and Justdial leads?', a: 'Yes. Once connected, enquiries from IndiaMART and Justdial and leads from Facebook and Instagram ads arrive in the CRM automatically.' },
+    { q: 'How should we test lead follow-up in a CRM demo?', a: 'Bring one anonymised enquiry, for example a buyer asking for a quote on WhatsApp. Ask the demo team to show how it enters your proposed setup, who owns the reply and where the promised callback appears. Then move the callback to tomorrow and hand the enquiry to another representative. Check that the new owner can see the conversation, due date and reason for the handover. Agree who reviews overdue follow-ups before starting a pilot.' },
     { q: 'Does it work with WhatsApp?', a: 'Yes, where the WhatsApp integration is enabled for your account: a shared inbox, campaigns, your product catalogue and orders.' },
     { q: 'Is AI calling included?', a: 'Availability, activation and usage charges depend on the confirmed configuration. Our team clarifies this before purchase.' },
     { q: 'How is it priced?', a: 'CRM-only pricing is ₹1,700 per user per month on monthly billing, ₹1,450 per user per month on a six-month term, or ₹1,300 per user per month on an annual term. The complete-system rates are ₹2,500, ₹2,150 and ₹1,900 respectively. All prices are + GST. Confirm the package, billing commitment, implementation scope and usage charges in your written quote.' },
@@ -64,6 +65,7 @@ const content: ServiceContent = {
     { q: 'Can our workflow be customised?', a: 'Share your requirements. Our team reviews scope, feasibility and commercial terms before any commitment.' },
   ],
   related: [
+    { label: 'Meet Dr CA Umang Ratani, founder of Bizgenix AI', href: '/about/umang-ratani' },
     { label: 'Open Bizgenix AI CRM', href: 'https://crm.bizgenix.ai/' },
     { label: 'Compare CRM, WhatsApp and voice automation costs', href: '/guides/compare-ai-sales-automation-costs' },
     { label: 'WhatsApp CRM buyer guide', href: '/guides/whatsapp-crm-for-indian-sales-teams' },
