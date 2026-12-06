@@ -15,7 +15,7 @@ const linkGroups: readonly { heading: string; links: readonly (readonly [string,
     ['AI Agent Development', '/ai-agent-development'],
     ['AI Consultant in Ahmedabad', '/ai-consultant-ahmedabad'],
     ['Clients Outside India', '/global'],
-    ['Proof of Work', '/proof-of-work'],
+    ['Proof of Work', '/proof'],
   ] },
   { heading: 'Products', links: [
     ['Growth Intelligence', '/products/growth-intelligence'],

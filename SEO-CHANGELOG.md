@@ -1,3 +1,14 @@
+# 6 December 2026 (Grok, SEO desk) — PR 4 fixes: `/proof` replaces `/proof-of-work`
+
+Review: Obsidian `Grok/SEO-AEO/REVIEW-PR4-2026-12-06.md`. Facts: `PROOF-LIBRARY.md` (Instagram metadata read 6 Dec 2026).
+
+- Canonical slug `/proof` (Umang, 6 Dec); `/proof-of-work` 308-redirects to it. Sitemap 0.8, footer, `/about`, `/corporate-ai-training`, `/scale-with-ai` and `llms.txt` point to `/proof`.
+- Attendance from captions with the source shown: Surat 210+, Mumbai 350+, Vadodara nearly 150, Ahmedabad 31 Oct 300+, first Ahmedabad more than 100, Precihole 100+, Kalamandir 150, CMAI 600+ (press). JITO 300 removed (not in the caption). Lialac Insight spelling.
+- Label-to-link pairs checked against each post: DdOo6GFoU4I is a learn-AI story reel (now under most-watched reels, not events); Dew7qj7IA1x is the 31 Oct invite, not an all-events reel; the five "event reels" are AI-tools explainers (views shown as reach, as of 6 Dec 2026).
+- Added: SJ Sangath Group on-site Level 2 training at its GIFT City office, BNI Ahmedabad (Vinci chapter), Growth Intelligence launch (100+ per Umang), and full-day AI workshops delivered for ICAI members in Surat, Gandhinagar and Jamnagar in 2026 (plain text and reel links only; no logo, badge or partner wording).
+- Real photos as WebP cards (`public/proof/`, 8–45 KB each), no Instagram embed scripts. "What participants say" section and a "Review us on Google" link to the company profile.
+- Schema: CollectionPage with an ItemList of the five dated Scale With AI editions as Event, FAQPage, BreadcrumbList. No Review or AggregateRating. FAQ answer no longer quotes a price.
+
 # 6 December 2026 (Claude) — new `/proof-of-work` page
 
 Why: Umang, 6 Dec 2026: one shareable page that links the reels, posts and events, for corporate training and AI solution enquiries.
