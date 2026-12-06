@@ -39,7 +39,7 @@ export default function AboutPage() {
 
       <section className={styles.team} aria-labelledby="team-title"><div className={styles.container}><header><p className={styles.eyebrow}>ABOUT BIZGENIX AI</p><h2 id="team-title">The people behind<br /><em>practical AI.</em></h2></header><Image className={styles.teamPortrait} src="/bizgenix-team.png" alt="The Bizgenix AI team together at a company event" width={1410} height={899} sizes="(max-width: 700px) calc(100vw - 36px), (max-width: 1200px) 84vw, 1100px" /><p className={styles.teamCopy}>We are strategists, builders and educators working together to turn emerging technology into systems businesses can actually use.</p></div></section>
 
-      <section className={styles.cta} aria-labelledby="cta-title"><div className={styles.container}><p className={styles.eyebrow}>LET’S BUILD WHAT COMES NEXT</p><h2 id="cta-title">Bring us the challenge.<br /><em>We’ll build the intelligent way forward.</em></h2><div><Link className={styles.secondary} href="/contact#contact-form">Contact our team</Link></div></div></section>
+      <section className={styles.cta} aria-labelledby="cta-title"><div className={styles.container}><p className={styles.eyebrow}>LET’S BUILD WHAT COMES NEXT</p><h2 id="cta-title">Bring us the challenge.<br /><em>We’ll build the intelligent way forward.</em></h2><div><Link className={styles.secondary} href="/contact#contact-form">Contact our team</Link> <Link className={styles.secondary} href="/proof">See our proof of work</Link></div></div></section>
     </main>
     <ContactSection homeHref="/" footerOnly />
   </div>;
