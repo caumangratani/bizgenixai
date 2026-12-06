@@ -17,6 +17,18 @@ Why: Umang, 6 Dec 2026: one shareable page that links the reels, posts and event
 - Sitemap, footer link and `llms.txt` line.
 - To check before merge: the label-to-link mapping (Instagram cannot be read by the build agent) and the event head-counts Umang gave on 6 Dec (first event 120+, Surat 200+, Mumbai 250+, Vadodara 250+, Ahmedabad 350+, GI launch 100+) against the hub.
 - Held back: three ICAI AICA workshop reels (Surat, Gandhinagar, Jamnagar), because of the no-ICAI rule. Waiting for Umang's decision.
+# 6 December 2026 (Claude, SEO manager thread) — release 11: India, Gujarat and Ahmedabad pages, and a third free tool
+
+Why: Umang, 6 Dec 2026: build pages for India, Ahmedabad and Gujarat, and more tools like the ones that brought enquiries. Each page has its own content (no city-swapped copies), and no client is claimed in a city unless a published case study or the training page already says so.
+
+- Local proof added after a research note on Google's scaled-content policy (6 Dec): each place page now carries proof from that place. Gujarat training: Scale With AI in Ahmedabad, Vadodara and Surat. Ahmedabad automation: the 31 Oct Ahmedabad workshop and the Ahmedabad consultant page. India: CMAI Mumbai (600+) and the four-city workshops.
+- New `/ai-solutions-company-india`: hub for "AI solutions company in India" with the three routes (products, custom, training) and the published product prices.
+- New `/ai-solutions-company-gujarat`: Gujarati, Hindi and English; example workflows by industry, labelled as examples and not client results.
+- New `/corporate-ai-training-gujarat`: in-house training at the client's unit; full day ₹1,40,000 + GST (half-day fees are still not ruled, so not published).
+- New `/ai-automation-ahmedabad`: automation focus, distinct from `/ai-consultant-ahmedabad` (consulting) and `/ai-automation` (India).
+- New free tool `/tools/ai-readiness-score` (eight checks, 0 to 2 each, out of 16; runs in the browser, nothing sent). WebApplication and FAQPage schema.
+- Sitemap (5 URLs), footer (2 links), `llms.txt` (5 lines) and related links on six existing pages.
+- After deploy: `node scripts/indexnow.mjs` and request indexing for the 5 new URLs.
 
 # 6 December 2026 (Claude, SEO manager thread) — release 10: answer-first openings for the questions AI engines lose
 

@@ -69,6 +69,7 @@ const content: ServiceContent = {
   related: [
     { label: 'AI trainer in India: training for teams in any city', href: '/ai-trainer-india' },
     { label: 'Corporate AI training', href: '/corporate-ai-training' },
+    { label: 'Corporate AI training in Gujarat', href: '/corporate-ai-training-gujarat' },
     { label: 'Scale With AI workshops and course', href: '/scale-with-ai' },
     { label: 'AI training in Gujarati for small businesses', href: '/guides/ai-training-in-gujarati-for-small-businesses' },
     { label: 'AI consultant in Ahmedabad', href: '/ai-consultant-ahmedabad' },
