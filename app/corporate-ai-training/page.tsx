@@ -55,6 +55,7 @@ const content: ServiceContent = {
   proofTitle: 'See the training in practice.',
   proofIntro: 'Our public programme and what members built in it.',
   proof: [
+    { label: 'Proof of work: named company and association sessions, with reels', href: '/proof' },
     { label: 'Scale With AI events and programme', href: '/scale-with-ai' },
     { label: 'Watch Umang teach: video library', href: '/videos' },
     { label: 'AI trainer in India: Dr. CA Umang Ratani', href: '/ai-trainer-india' },
