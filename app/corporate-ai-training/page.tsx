@@ -45,7 +45,7 @@ const content: ServiceContent = {
   // to be added once Umang confirms which link is which.
   workshops: {
     title: 'Workshops delivered.',
-    intro: 'From company training rooms to industry forums. Umang Ratani has trained 2,100+ people on AI physically in the last two years, and 20,000+ professionals across his career.',
+    intro: 'From company training rooms to industry forums. Dr. CA Umang Ratani has trained 2,100+ people on AI physically in the last two years, and 20,000+ professionals across his career.',
     items: [
       { org: 'CMAI (Clothing Manufacturers Association of India)', place: 'Mumbai', date: '3 June 2026', format: 'AI leadership session.', audience: 'More than 600 apparel professionals. Covered by four trade publications.', photo: { src: '/corporate-training/cmai.png', alt: 'Umang Ratani at the CMAI AI leadership session in Mumbai', width: 477, height: 574 } },
       { org: 'AI Summit with RAI and CMAI', place: 'Gurugram', date: '7 September 2026', format: 'Session on practical uses of AI.', audience: 'Traders and business owners. Covered by Dainik Jagran.', photo: { src: '/corporate-training/amog-group.png', alt: 'Umang Ratani speaking at the AI business summit in Gurugram', width: 645, height: 806 } },
