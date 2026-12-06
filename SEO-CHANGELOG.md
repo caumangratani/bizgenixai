@@ -9,7 +9,7 @@ Why: Umang asked for the proof of work to be split so a training enquiry and a s
 - Head-counts checked against the proof library (`/mnt/project-files/seo-aeo/proof-library/`, all 28 posts opened). Where Umang's figure and the post differ, the lower one is used until he decides: Mumbai 250+ (post 350+), Vadodara nearly 150, Ahmedabad 31 Oct 300+, CMAI 600+. The live `/proof` hub shows Mumbai 350+.
 - The hub `/proof` can reuse `app/proof/_ui/` once its source is in the repo.
 - Sitemap: both at 0.8. No footer or `llms.txt` change here, to stay clear of the desk's uncommitted live edits; the hub should link to both once its source is committed.
-- Names (Umang, 6 Dec 2026, 5:34 PM IST): "Dr. CA Umang Ratani" is kept everywhere; this replaces the earlier "Umang Ratani" rule. The client is spelled "Lialac Insight", as in his posts. ICAI, JITO and BNI sessions may appear publicly.
+- Names (Umang, 6 Dec 2026, 5:34 PM IST): "Dr. CA Umang Ratani" is kept everywhere; this replaces the earlier "Umang Ratani" rule. The client is "Lilac Insights" (Umang, 6 Dec, 5:41 PM IST; the registered company is Lilac Insights Private Limited). The live `/proof` hub says "Lialac Insight" and needs correcting. ICAI, JITO and BNI sessions may appear publicly.
 - Depends on `/proof` existing in the repo: both pages link to it, so merge after the hub's source is committed, or the link 404s on a clean build.
 
 # 6 December 2026 (Claude, SEO manager thread) — release 10: answer-first openings for the questions AI engines lose

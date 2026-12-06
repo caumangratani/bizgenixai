@@ -17,7 +17,7 @@ export const events: EventItem[] = [
 
 export const corporate: Session[] = [
   { tag: 'Leadership team', org: 'SJ Sangath Group', place: 'GIFT City · 18 February 2026', text: 'Level 2 session with the MD and the leadership team.', youtube: 'gWMdvgxzlRo', videoTitle: 'Corporate AI Training for Leadership Team, SJ Sangath Group, GIFT City, February 2026', instagram: ig('reel/DU5bej9iIg_') },
-  { tag: 'Management', org: 'Lialac Insight', place: 'Navi Mumbai · 2 June 2026', text: 'Management training on using AI in day-to-day work.', photo: { src: '/corporate-training/lialac-insight-group.png', alt: 'Team at Lialac Insight after the AI training in Navi Mumbai, 2 June 2026', pos: 'center 30%' }, instagram: ig('reel/DZAmbCuyyzV') },
+  { tag: 'Management', org: 'Lilac Insights', place: 'Navi Mumbai · 2 June 2026', text: 'Management training on using AI in day-to-day work.', photo: { src: '/corporate-training/lialac-insight-group.png', alt: 'Team at Lilac Insights after the AI training in Navi Mumbai, 2 June 2026', pos: 'center 30%' }, instagram: ig('reel/DZAmbCuyyzV') },
   { tag: 'Company-wide', org: 'Precihole Group', place: 'Posted 18 October 2026', text: 'AI training for 100+ people across the group.', instagram: ig('reel/Den_74aN1S5') },
   { tag: 'Retail team', org: 'Kalamandir Jewellers', place: 'Surat · 19 September 2026', text: 'AI training for 150 people.', instagram: ig('p/DdeJ5YnFAu9') },
 ];
@@ -48,5 +48,5 @@ export const voiceReels = [
   { title: 'Ahmedabad participants', place: 'Ahmedabad · 10 January 2026', href: ig('reel/DT9_qntD97D') },
 ];
 
-export const clientNames = ['CMAI', 'RAI (ReTechCon)', 'Precihole', 'Kalamandir Jewellers', 'SJ Sangath Group', 'Lialac Insight', 'JITO Pune', 'Amog Group', 'BNI Ahmedabad', 'Gurgaon Vyapar Mandal'];
+export const clientNames = ['CMAI', 'RAI (ReTechCon)', 'Precihole', 'Kalamandir Jewellers', 'SJ Sangath Group', 'Lilac Insights', 'JITO Pune', 'Amog Group', 'BNI Ahmedabad', 'Gurgaon Vyapar Mandal'];
 export const cities = 'Ahmedabad · Surat · Mumbai · Vadodara · Pune · Gurugram · GIFT City · Navi Mumbai';
