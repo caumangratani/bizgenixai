@@ -7,7 +7,7 @@ import s from './proof.module.css';
 import { stats, events, testimonials, corporate, alsoTrained, associations, professionalBodies, reviewUrl, profileUrl, faqs, reels, viewsAsOf, launch, solutions, caseStudyPicks, type ProofItem } from './content';
 
 const title = 'Proof of work | Bizgenix AI';
-const description = 'Events, workshops, corporate AI training and AI solutions by Bizgenix AI and Umang Ratani, in one place: Scale With AI city editions, participant feedback, named company and association sessions, and the products we have built.';
+const description = 'Events, workshops, corporate AI training and AI solutions by Bizgenix AI and Dr. CA Umang Ratani, in one place: Scale With AI city editions, participant feedback, named company and association sessions, and the products we have built.';
 export const metadata: Metadata = pageMeta({ title, description, path: '/proof', image: { url: '/proof/ahmedabad-oct-2026.webp', width: 640, height: 480, alt: 'Umang Ratani on stage at Scale With AI Ahmedabad' } });
 
 const TRAINING = '/contact?intent=training#contact-form';
@@ -43,7 +43,7 @@ export default function ProofPage() {
       {
         '@type': 'CollectionPage',
         '@id': `${SITE_URL}/proof#page`,
-        name: 'Proof of work: Bizgenix AI and Umang Ratani',
+        name: 'Proof of work: Bizgenix AI and Dr. CA Umang Ratani',
         url: `${SITE_URL}/proof`,
         description,
         inLanguage: 'en-IN',
@@ -88,7 +88,7 @@ export default function ProofPage() {
       <header className={s.hero}>
         <p className={s.eyebrow}>PROOF OF WORK</p>
         <h1>The rooms, the teams and the AI we have built.</h1>
-        <p className={s.lead}>Bizgenix AI builds AI solutions for Indian businesses and runs hands-on AI training. Umang Ratani, Founder and CEO, leads the training. Every item below links to the original post or page.</p>
+        <p className={s.lead}>Bizgenix AI builds AI solutions for Indian businesses and runs hands-on AI training. Dr. CA Umang Ratani, Founder and CEO, leads the training. Every item below links to the original post or page.</p>
         <ul className={s.stats}>{stats.map(([n, l]) => <li key={n}><strong>{n}</strong><span>{l}</span></li>)}</ul>
         <div className={s.ctas}>
           <Link className={s.primary} href={TRAINING}>Corporate training enquiry</Link>
@@ -136,7 +136,7 @@ export default function ProofPage() {
 
       <section className={s.section} id="reels" aria-labelledby="reels-title">
         <h2 id="reels-title">Most-watched reels</h2>
-        <p className={s.intro}>Short AI explainers from Umang Ratani on Instagram. Views as of {viewsAsOf}; these are reach, not attendance.</p>
+        <p className={s.intro}>Short AI explainers from Dr. CA Umang Ratani on Instagram. Views as of {viewsAsOf}; these are reach, not attendance.</p>
         <ol className={s.reels}>{reels.map(r => <li key={r.id}><a href={r.href} rel="noopener" target="_blank"><span className={s.views}>{r.views}<small> views</small></span><span className={s.reelText}><strong>{r.title}</strong><span>{r.text}</span><small>{r.account} · {fmt(r.posted!)}</small></span><span aria-hidden="true">↗</span></a></li>)}</ol>
         <p className={s.more}><Link href="/videos">Full talks and lessons on video →</Link></p>
       </section>

@@ -101,6 +101,9 @@ Rules that apply to every entry:
 
 ---
 
+## 2026-12-06: Release 12 (combined)
+One branch that contains the live state (desk commit 3cce5f9), the desk's proof fixes (8d5dc50), and PRs 2, 3, 5 and 7. Extra edits in this branch: /proof hub says "Lilac Insights" and "Dr. CA Umang Ratani" (Umang's rulings, 6 Dec 5:34 PM and 5:41 PM IST), llms.txt proof line says "Lilac Insights", and the AI Readiness Score is listed on /tools.
+
 ## 28 Nov 2026 (late night) — Keyword-map fixes, quotable answers, GI cash handoff, R038 playbook, global cost guide (Gemini)
 
 - `/ai-automation`: strengthened for "AI automation agency in India" with agency comparison points, 110+ solutions / 60+ organisations / 20+ industries / 7–10 working days prototype facts, and expanded FAQs.

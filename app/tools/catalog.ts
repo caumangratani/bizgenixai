@@ -19,6 +19,7 @@ export type ToolGroup = { id: string; title: string; tools: Tool[] };
 const groups: ToolGroup[] = [
   { id: 'start-here', title: 'Start here', tools: [
     { name: 'The 5-Leak Score', time: '10 minutes', text: 'Score five leaks from 0 to 2: after-hours enquiries, follow-ups, cash collection, visibility of numbers and owner approvals. See which one to fix first.', href: '/tools/five-leak-score' },
+    { name: 'AI Readiness Score', time: '5 minutes', text: 'Score eight checks from 0 to 2: problem, process, data, owner, team, rules, measurement and budget. See whether to fix the basics, run a pilot or build.', href: '/tools/ai-readiness-score' },
   ] },
   { id: 'ai-tools', title: 'AI tools that do the job', tools: [] },
   { id: 'money', title: 'Money and collections', tools: [
