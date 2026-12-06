@@ -12,7 +12,7 @@ const content: ServiceContent = {
   eyebrow: 'AI Consulting',
   serviceType: 'AI consulting services',
   h1: 'AI consulting company for Indian SMEs and owner-led businesses.',
-  lead: 'Bizgenix AI is an Ahmedabad AI consulting company that helps Indian SMEs pick the right AI use case, then builds and runs it. The team has built 110+ AI solutions and automations for 60+ organisations across 20+ industries. Founder Dr. CA Umang Ratani and the Bizgenix AI team help you define a useful workflow, check the data it needs, and choose a product, a custom build or a focused pilot.',
+  lead: 'Bizgenix AI is an Indian AI consulting company that helps Indian SMEs pick the right AI use case, then builds and runs it. The team has built 110+ AI solutions and automations for 60+ organisations across 20+ industries. Founder Dr. CA Umang Ratani and the Bizgenix AI team help you define a useful workflow, check the data it needs, and choose a product, a custom build or a focused pilot.',
   primaryCta: 'Book a first conversation',
   whatTitle: 'What the engagement covers.',
   whatIntro: 'AI strategy and AI implementation for owner-led Indian businesses, led by Dr. CA Umang Ratani and delivered by the Bizgenix AI team.',

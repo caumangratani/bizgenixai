@@ -4,6 +4,7 @@ Why: Grok's AI answer test of 6 Dec 2026 (10 buyer questions in ChatGPT, Gemini 
 
 - Title, meta description, H1 and first sentences now answer the buyer question on `/ai-consulting` ("AI consulting company for SMEs in India"), `/corporate-ai-training`, `/ai-trainer-india` ("corporate AI trainer in India"), `/custom-solutions` ("custom AI solutions company in India"), `/products/ai-crm` ("AI CRM for Indian businesses"), `/products/bizchat` ("WhatsApp AI chatbot for Indian SMEs") and `/products/voice-ai` ("voice AI agent in Gujarati, Hindi and English"). Numbers and prices only from FACTS.md and the existing page FAQs (110+ / 60+ / 20+, 2,100+ trained in two years, ₹1,40,000, ₹1,700 / ₹1,300, ₹50,000, ₹1,20,000, all + GST).
 - `/custom-solutions`: visible FAQ (6 questions) plus Service and FAQPage JSON-LD; the page had only the site-wide Organization schema.
+- `/ai-consulting` first sentence: "an Indian AI consulting company", not "an Ahmedabad AI consulting company" (Umang, 6 Dec: national brand).
 - Home page: the H1 text appeared twice in the HTML (screen-reader copy plus typed copy). Now once, with `aria-label`.
 - Redirects (301) to `/products/voice-ai` from `/products/voice` (404 in Grok's audit), `/products/ai-voice`, `/products/voice-agent`, `/voice`, `/voice-ai`.
 - New guide `/guides/gujarati-voice-ai-agent` (`app/guides/voice.ts`): no engine named us for "Gujarati voice AI agent". Linked from `/products/voice-ai`; added to `llms.txt`. Sitemap `SITE_UPDATED` 2026-12-06.
