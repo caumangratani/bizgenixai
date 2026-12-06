@@ -1,0 +1,66 @@
+import type { Metadata } from 'next';
+import Link from '../InternalLink';
+import Navigation from '../custom-solutions/Navigation';
+import ContactSection from '../ContactSection';
+import { pageMeta, SITE_URL } from '../seo';
+import styles from '../services/service.module.css';
+
+// Index of the free tools. /tools returned 404 (toolkit review, 6 Dec 2026) while the tool pages sit under it.
+// Add a tool here when its page ships.
+const path = '/tools';
+const title = 'Free Business Tools for Owners: Scorecards and Calculators | Bizgenix AI';
+const description = 'Free tools for business owners from Bizgenix AI: the 5-Leak Score and a working capital calculator for Tally users. No sign-up. We do not store your answers.';
+
+export const metadata: Metadata = pageMeta({ title, description, path });
+
+const tools = [
+  { name: 'The 5-Leak Score', time: '10 minutes', text: 'Score five leaks from 0 to 2: after-hours enquiries, follow-ups, cash collection, visibility of numbers and owner approvals. See which one to fix first.', href: '/tools/five-leak-score' },
+  { name: 'Where Is My Money Stuck?', time: 'Five numbers from Tally', text: 'See your debtor days, stock days, creditor days and cash cycle, the money locked in your business, and what collecting 15 days faster would free.', href: '/tools/where-is-my-money-stuck' },
+];
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    { '@type': 'CollectionPage', name: title, description, url: `${SITE_URL}${path}`, about: { '@id': `${SITE_URL}/#organization` } },
+    { '@type': 'ItemList', itemListElement: tools.map((tool, index) => ({ '@type': 'ListItem', position: index + 1, name: tool.name, url: `${SITE_URL}${tool.href}` })) },
+    { '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+      { '@type': 'ListItem', position: 2, name: 'Free tools', item: `${SITE_URL}${path}` },
+    ] },
+  ],
+};
+
+export default function ToolsPage() {
+  return <div className={styles.page} id="top">
+    <a className={styles.skipLink} href="#main-content">Skip to content</a>
+    <Navigation activePath={path} theme="light" />
+    <main id="main-content">
+      <header className={styles.hero}>
+        <div className={styles.container}>
+          <p className={styles.eyebrow}>Free tools</p>
+          <h1>Free tools for business owners.</h1>
+          <p className={styles.lead}>Short scorecards and calculators from Bizgenix AI that show where time and money are stuck in your business. They are free, need no sign-up, and run in your browser. We do not store or send your answers.</p>
+        </div>
+      </header>
+      <section className={styles.section} aria-label="Tools">
+        <div className={styles.container}>
+          <div className={styles.grid}>{tools.map(tool => <article className={styles.card} key={tool.href}>
+            <span className={styles.cardIndex}>{tool.time}</span>
+            <h2 style={{ fontSize: 22, lineHeight: 1.25, fontWeight: 500, marginBottom: 12 }}>{tool.name}</h2>
+            <p>{tool.text}</p>
+            <p style={{ marginTop: 16 }}><Link href={tool.href} style={{ fontWeight: 600, textDecoration: 'underline' }}>Open the tool <span aria-hidden="true">→</span></Link></p>
+          </article>)}</div>
+        </div>
+      </section>
+      <section className={styles.section} aria-label="Related pages">
+        <div className={`${styles.container} ${styles.related}`}>
+          <Link href="/resources">Free guides and templates <span aria-hidden="true">↗</span></Link>
+          <Link href="/playbooks">AI playbooks <span aria-hidden="true">↗</span></Link>
+          <Link href="/ai-consulting">AI consulting <span aria-hidden="true">↗</span></Link>
+        </div>
+      </section>
+      <ContactSection homeHref="/" />
+    </main>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+  </div>;
+}

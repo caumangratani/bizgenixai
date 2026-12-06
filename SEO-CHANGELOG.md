@@ -1,3 +1,8 @@
+# 6 December 2026 (Claude, SEO manager thread) — /tools index page
+
+- New `/tools` (`app/tools/page.tsx`): `/tools` returned 404 while two tool pages sit under it (toolkit review, 6 Dec). Lists the 5-Leak Score and Where Is My Money Stuck. CollectionPage, ItemList and BreadcrumbList JSON-LD. Sitemap 0.7.
+- When PR 2 merges, add `/tools/ai-readiness-score` to the `tools` array.
+
 # 6 December 2026 (Claude, SEO manager thread) — release 10: answer-first openings for the questions AI engines lose
 
 Why: Grok's AI answer test of 6 Dec 2026 (10 buyer questions in ChatGPT, Gemini and Perplexity) named Bizgenix AI in 3 of 30 answers, only on Ahmedabad questions. The national pages exist but open with mood lines, so engines quote other firms. Umang, 6 Dec: Claude is SEO manager with full permission.
