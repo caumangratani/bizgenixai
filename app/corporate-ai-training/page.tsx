@@ -5,7 +5,7 @@ import ServicePage, { type ServiceContent } from '../services/ServicePage';
 // Owned by Claude (see seo-audit-nov-2026/COORDINATION.md). Facts only from: bizgenix.ai/courses (corporate topics,
 // formats, sessions gallery), course.bizgenix.ai and event.bizgenix.ai (22 Nov 2026), and the canonical numbers sheet
 // and Team-Brochure-Kit 03-Facts-Numbers-and-Rules (20 Nov 2026) and FACTS.md v1.6 (2 Dec 2026): 2,100+ people trained on AI physically, 20,000+ professionals
-// across his career, CMAI 600+ (June 2026, matches the press), JITO 300, Kalamandir 150; full day ₹1,40,000 + GST (ruled). Half-day and
+// across his career, CMAI 700+ (June 2026, matches the press), JITO 300, Kalamandir 150; full day ₹1,40,000 + GST (ruled). Half-day and
 // workshop-plus-review fees are NOT ruled: do not publish them.
 // No training prices are published. No client results are claimed.
 
@@ -47,7 +47,7 @@ const content: ServiceContent = {
     title: 'Workshops delivered.',
     intro: 'From company training rooms to industry forums. Dr. CA Umang Ratani has trained 2,100+ people on AI physically in the last two years, and 20,000+ professionals across his career.',
     items: [
-      { org: 'CMAI (Clothing Manufacturers Association of India)', place: 'Mumbai', date: '3 June 2026', format: 'AI leadership session.', audience: 'More than 600 apparel professionals. Covered by four trade publications.', photo: { src: '/corporate-training/cmai.png', alt: 'Umang Ratani at the CMAI AI leadership session in Mumbai', width: 477, height: 574 } },
+      { org: 'CMAI (Clothing Manufacturers Association of India)', place: 'Mumbai', date: '3 June 2026', format: 'AI leadership session.', audience: 'More than 700 apparel professionals. Covered by four trade publications.', photo: { src: '/corporate-training/cmai.png', alt: 'Umang Ratani at the CMAI AI leadership session in Mumbai', width: 477, height: 574 } },
       { org: 'AI Summit with RAI and CMAI', place: 'Gurugram', date: '7 September 2026', format: 'Session on practical uses of AI.', audience: 'Traders and business owners. Covered by Dainik Jagran.', photo: { src: '/corporate-training/amog-group.png', alt: 'Umang Ratani speaking at the AI business summit in Gurugram', width: 645, height: 806 } },
       { org: 'SJ Sangath, GIFT City', place: 'GIFT City, Gujarat', format: 'Corporate AI enablement workshop.', audience: 'A company team, on putting AI to work inside its own processes.', photo: { src: '/corporate-training/sj-sangath-gift-city.jpeg', alt: 'Corporate AI enablement workshop at GIFT City', width: 1280, height: 1187 } },
       { org: 'Lilac Insights', format: 'Applied AI at work: team training.', audience: 'Teams across functions, on using AI in day-to-day work.', photo: { src: '/corporate-training/lialac-insight-group.png', alt: 'Applied AI at work team training at Lilac Insights', width: 481, height: 489 } },

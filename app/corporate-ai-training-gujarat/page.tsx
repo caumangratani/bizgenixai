@@ -3,7 +3,7 @@ import { pageMeta } from '../seo';
 import ServicePage, { type ServiceContent } from '../services/ServicePage';
 
 // Corporate AI training, Gujarat (Claude, release 11, 6 Dec 2026). Facts from /corporate-ai-training and FACTS.md:
-// 2,100+ trained physically in two years, Kalamandir Jewellers Surat 150, CMAI Mumbai 600+, full day ₹1,40,000 + GST.
+// 2,100+ trained physically in two years, Kalamandir Jewellers Surat 150, CMAI Mumbai 700+, full day ₹1,40,000 + GST.
 // Half-day fees are not ruled: do not publish them.
 
 const title = 'Corporate AI Training in Gujarat, in Gujarati, Hindi or English | Bizgenix AI';

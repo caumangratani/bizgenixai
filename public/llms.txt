@@ -17,7 +17,7 @@
 
 ## People
 
-- Founder: Dr. CA Umang Ratani, AI and business consultant, Chartered Accountant, TEDx speaker, and lead trainer of Scale With AI. Has trained 2,100+ people on AI physically in the last two years and 20,000+ professionals across his career; addressed 600+ apparel professionals at CMAI Mumbai (3 Jun 2026) and spoke at the AI Summit, Gurugram (7 Sep 2026). Press: the CMAI masterclass was reported by Indian Textile Journal, InFashion Business, Screen Print India and Indian Apparel (June 2026); the Gurugram summit by Dainik Jagran (9 Sep 2026). Links: https://bizgenix.ai/about/umang-ratani#press https://www.umangratani.com/
+- Founder: Dr. CA Umang Ratani, AI and business consultant, Chartered Accountant, TEDx speaker, and lead trainer of Scale With AI. Has trained 2,100+ people on AI physically in the last two years and 20,000+ professionals across his career; addressed 700+ apparel professionals at CMAI Mumbai (3 Jun 2026) and spoke at the AI Summit, Gurugram (7 Sep 2026). Press: the CMAI masterclass was reported by Indian Textile Journal, InFashion Business, Screen Print India and Indian Apparel (June 2026); the Gurugram summit by Dainik Jagran (9 Sep 2026). Links: https://bizgenix.ai/about/umang-ratani#press https://www.umangratani.com/
 
 ## Services
 
@@ -77,7 +77,7 @@ Guides for business owners and finance teams whose books are in Tally. Hub: http
 ## Proof
 
 - [Case studies](https://bizgenix.ai/case-studies): 18 published implementations across franchise operations, real estate, textiles, chemicals, interiors and roofing.
-- [Proof of work](https://bizgenix.ai/proof): one page with the Scale With AI city editions (Ahmedabad, Surat, Mumbai, Vadodara), participant feedback films, named corporate AI training (Precihole Group, Kalamandir Jewellers, SJ Sangath Group, Lilac Insights), sessions for associations and business networks (CMAI Mumbai 600+, RAI, JITO Pune, BNI Ahmedabad), full-day AI workshops delivered for ICAI members in Surat, Gandhinagar and Jamnagar in 2026, and the AI products and case studies Bizgenix AI has built. Attendance is given only where a caption, press report or event page states it.
+- [Proof of work](https://bizgenix.ai/proof): one page with the Scale With AI city editions (Ahmedabad, Surat, Mumbai, Vadodara), participant feedback films, named corporate AI training (Precihole Group, Kalamandir Jewellers, SJ Sangath Group, Lilac Insights), sessions for associations and business networks (CMAI Mumbai 700+, RAI, JITO Pune, BNI Ahmedabad), full-day AI workshops delivered for ICAI members in Surat, Gandhinagar and Jamnagar in 2026, and the AI products and case studies Bizgenix AI has built. Attendance is given only where a caption, press report or event page states it.
 
 ## Articles
 
@@ -110,7 +110,7 @@ Bizgenix AI works remotely with businesses in the United States, United Kingdom,
 
 ## AI education and corporate AI training
 
-- [AI trainer in India: Dr. CA Umang Ratani](https://bizgenix.ai/ai-trainer-india): an AI trainer and business consultant who works with companies across India; 2,100+ people trained on AI physically in the last two years; corporate AI training at ₹1,40,000 + GST for a full day for 20 to 150 people; sessions in English, Hindi or Gujarati; CMAI Mumbai (600+), AI Summit Gurugram, JITO (300), TEDx speaker.
+- [AI trainer in India: Dr. CA Umang Ratani](https://bizgenix.ai/ai-trainer-india): an AI trainer and business consultant who works with companies across India; 2,100+ people trained on AI physically in the last two years; corporate AI training at ₹1,40,000 + GST for a full day for 20 to 150 people; sessions in English, Hindi or Gujarati; CMAI Mumbai (700+), AI Summit Gurugram, JITO (300), TEDx speaker.
 - [AI trainer in Ahmedabad](https://bizgenix.ai/ai-trainer-ahmedabad): Dr. CA Umang Ratani trains business owners and company teams in practical AI, in Hindi, Gujarati and English; 2,100+ people trained on AI physically in the last two years; full-day corporate session ₹1,40,000 plus GST.
 - [Corporate AI training in Gujarat](https://bizgenix.ai/corporate-ai-training-gujarat): in-house sessions at the client's office or factory in Gujarati, Hindi or English; full day ₹1,40,000 plus GST.
 - Corporate AI training: hands-on AI training for leadership teams and departments, led by Dr. CA Umang Ratani; online, at the client's office or hybrid, in India and abroad. https://bizgenix.ai/corporate-ai-training

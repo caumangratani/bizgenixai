@@ -23,7 +23,7 @@ export const corporate: Session[] = [
 ];
 
 export const associations: Session[] = [
-  { tag: 'Apparel industry', org: 'CMAI', place: 'Mumbai · 3 June 2026', text: 'Masterclass for 600+ apparel professionals.', youtube: 'sOXXUzSpSQU', videoTitle: 'Full CMAI Masterclass, Mumbai, 3 June 2026', instagram: ig('reel/DZKTU_JNYzQ') },
+  { tag: 'Apparel industry', org: 'CMAI', place: 'Mumbai · 3 June 2026', text: 'Masterclass for 700+ apparel professionals.', youtube: 'sOXXUzSpSQU', videoTitle: 'Full CMAI Masterclass, Mumbai, 3 June 2026', instagram: ig('reel/DZKTU_JNYzQ') },
   { tag: 'Retail', org: 'RAI with CMAI', place: 'JW Marriott Mumbai Sahar · 23 September 2026', text: 'ReTechCon 2026 masterclass on AI for MSMEs, Retailers Association of India with CMAI.', youtube: 'Z85WdZrzRRA', videoTitle: 'MSME AI Training at ReTechCon 2026, Mumbai', instagram: ig('p/Ddx4gjpkzu3') },
   { tag: 'Business community', org: 'JITO Pune', place: 'Pune · 25–26 April 2026', text: 'Skillathon: a three-hour session for business leaders.', youtube: 'm68_ZVoNhD4', videoTitle: 'AI Training for Business Leaders, JITO Pune, April 2026', instagram: ig('reel/DXl81oxCDp9') },
   { tag: 'Business network', org: 'BNI Ahmedabad, Vinci chapter', place: 'Ahmedabad · 26 February 2026', text: 'AI for business talk to the chapter.', youtube: '1FexSCTJxVY', videoTitle: 'AI for Business Talk at BNI Vinci, Ahmedabad, February 2026', instagram: ig('reel/DVNXbtGCKtG') },
