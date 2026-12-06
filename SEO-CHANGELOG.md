@@ -4,7 +4,8 @@
 - Features the 4 PM AI Owner Toolkit, linked to `https://4pmaiowner.bizgenix.ai/` for now. The subdomain stays as it is (Umang, 6 Dec, 6:07 PM IST); the toolkit's tools will be rebuilt under `/tools` in a follow-up PR by the toolkit thread, and this page will link to them then.
 - Footer (Free resources): new link "Free AI Tools & 4 PM AI Owner Toolkit" to `/tools`, which features the toolkit.
 - "Pick by problem" block: six owner problems linked to the matching product or service page, no prices (toolkit review suggestion). Not added: a page for the new "AI-Ready Business Owner" PDF, which is not in this repo yet.
-- When PR 2 merges, add `/tools/ai-readiness-score` to the `tools` array.
+- The tool list is in `app/tools/catalog.ts`, grouped to match the URL map for the toolkit pages that will be built under `/tools` (`4pm-change-list-2026-12-06.md`, "Plan change"). Adding a tool is one entry there; empty groups are hidden.
+- When PR 2 merges, add `/tools/ai-readiness-score` to the `start-here` group.
 
 # 6 December 2026 (Claude, SEO manager thread) — release 10: answer-first openings for the questions AI engines lose
 

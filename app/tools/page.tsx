@@ -4,6 +4,7 @@ import Navigation from '../custom-solutions/Navigation';
 import ContactSection from '../ContactSection';
 import { pageMeta, SITE_URL } from '../seo';
 import styles from '../services/service.module.css';
+import { toolGroups } from './catalog';
 
 // Index of the free tools. /tools returned 404 (toolkit review, 6 Dec 2026) while the tool pages sit under it.
 // Add a tool here when its page ships.
@@ -16,10 +17,8 @@ export const metadata: Metadata = pageMeta({ title, description, path });
 // The toolkit stays on its own subdomain (Umang, 6 Dec 2026). Its tools will also be rebuilt under /tools in a follow-up PR.
 const toolkit = { name: 'The 4 PM AI Owner Toolkit', text: 'Free tools and ready AI jobs for the work that eats an owner\'s week: payment follow-ups, customer replies, SOPs and hiring. No sign-up. Each result shows what a person still needs to check.', href: 'https://4pmaiowner.bizgenix.ai/' };
 
-const tools = [
-  { name: 'The 5-Leak Score', time: '10 minutes', text: 'Score five leaks from 0 to 2: after-hours enquiries, follow-ups, cash collection, visibility of numbers and owner approvals. See which one to fix first.', href: '/tools/five-leak-score' },
-  { name: 'Where Is My Money Stuck?', time: 'Five numbers from Tally', text: 'See your debtor days, stock days, creditor days and cash cycle, the money locked in your business, and what collecting 15 days faster would free.', href: '/tools/where-is-my-money-stuck' },
-];
+
+const tools = toolGroups.flatMap(group => group.tools);
 
 // Mirrors the toolkit's "connect" cards (toolkit review, 6 Dec 2026). Links go to our own pages. No prices here.
 const byProblem = [
@@ -58,17 +57,20 @@ export default function ToolsPage() {
       <section className={styles.section} aria-label="Tools">
         <div className={styles.container}>
           <article className={styles.card} style={{ marginBottom: 22 }}>
-            <span className={styles.cardIndex}>Start here</span>
+            <span className={styles.cardIndex}>The full toolkit</span>
             <h2 style={{ fontSize: 26, lineHeight: 1.2, fontWeight: 500, marginBottom: 12 }}>{toolkit.name}</h2>
             <p style={{ maxWidth: 720 }}>{toolkit.text}</p>
             <p style={{ marginTop: 16 }}><a href={toolkit.href} style={{ fontWeight: 600, textDecoration: 'underline' }}>Open the toolkit <span aria-hidden="true">→</span></a></p>
           </article>
-          <div className={styles.grid}>{tools.map(tool => <article className={styles.card} key={tool.href}>
-            <span className={styles.cardIndex}>{tool.time}</span>
-            <h2 style={{ fontSize: 22, lineHeight: 1.25, fontWeight: 500, marginBottom: 12 }}>{tool.name}</h2>
-            <p>{tool.text}</p>
-            <p style={{ marginTop: 16 }}><Link href={tool.href} style={{ fontWeight: 600, textDecoration: 'underline' }}>Open the tool <span aria-hidden="true">→</span></Link></p>
-          </article>)}</div>
+          {toolGroups.map(group => <div key={group.id} id={group.id} style={{ marginBottom: 44, scrollMarginTop: 100 }}>
+            <h2 style={{ fontSize: 28, lineHeight: 1.15, fontWeight: 500, marginBottom: 18 }}>{group.title}</h2>
+            <div className={styles.grid}>{group.tools.map(tool => <article className={styles.card} key={tool.href}>
+              <span className={styles.cardIndex}>{tool.time}</span>
+              <h3>{tool.name}</h3>
+              <p>{tool.text}</p>
+              <p style={{ marginTop: 16 }}><Link href={tool.href} style={{ fontWeight: 600, textDecoration: 'underline' }}>Open the tool <span aria-hidden="true">→</span></Link></p>
+            </article>)}</div>
+          </div>)}
         </div>
       </section>
       <section className={`${styles.section} ${styles.ruled}`} aria-labelledby="problem-title">
