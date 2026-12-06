@@ -1,3 +1,12 @@
+# 6 December 2026 (Claude) — new `/proof-of-work` page
+
+Why: Umang, 6 Dec 2026: one shareable page that links the reels, posts and events, for corporate training and AI solution enquiries.
+
+- New `/proof-of-work` (`app/proof-of-work/page.tsx`, link data in `content.ts`): numbers, corporate training and industry sessions, Scale With AI events, participant testimonials, event reels, the Growth Intelligence launch, published implementations, FAQ. CollectionPage, FAQPage and BreadcrumbList schema. All Instagram links open the post; nothing is embedded, so no third-party script loads.
+- Sitemap, footer link and `llms.txt` line.
+- To check before merge: the label-to-link mapping (Instagram cannot be read by the build agent) and the event head-counts Umang gave on 6 Dec (first event 120+, Surat 200+, Mumbai 250+, Vadodara 250+, Ahmedabad 350+, GI launch 100+) against the hub.
+- Held back: three ICAI AICA workshop reels (Surat, Gandhinagar, Jamnagar), because of the no-ICAI rule. Waiting for Umang's decision.
+
 # 6 December 2026 (Claude, SEO manager thread) — release 10: answer-first openings for the questions AI engines lose
 
 Why: Grok's AI answer test of 6 Dec 2026 (10 buyer questions in ChatGPT, Gemini and Perplexity) named Bizgenix AI in 3 of 30 answers, only on Ahmedabad questions. The national pages exist but open with mood lines, so engines quote other firms. Umang, 6 Dec: Claude is SEO manager with full permission.

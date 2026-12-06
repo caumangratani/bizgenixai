@@ -67,6 +67,7 @@ Guides for business owners and finance teams whose books are in Tally. Hub: http
 
 ## Location
 
+- [Proof of work](https://bizgenix.ai/proof-of-work): links to posts and reels from corporate AI training sessions (CMAI, RAI, Kalamandir Jewellers, Precihole, Lilac Insights, SJ Sangath, JITO), the Scale With AI events, participant testimonials and published implementations.
 - [AI consultant in Ahmedabad](https://bizgenix.ai/ai-consultant-ahmedabad): office on Science City Road, Sola; works with businesses across India.
 
 ## Proof
