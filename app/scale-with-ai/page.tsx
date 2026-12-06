@@ -47,7 +47,7 @@ const content: ServiceContent = {
     items: [
       { title: 'Ahmedabad: the first edition', text: 'Where Scale With AI began, with more than 100 participants.' },
       { title: 'Surat, 28 February 2026', text: 'The second city, with more than 200 participants.' },
-      { title: 'Mumbai, 2 May 2026', text: 'More than 300 participants. Separately, Dr. CA Umang Ratani addressed more than 600 apparel professionals at CMAI in Mumbai on 3 June 2026.' },
+      { title: 'Mumbai, 2 May 2026', text: 'More than 300 participants. Separately, Dr. CA Umang Ratani addressed more than 700 apparel professionals at CMAI in Mumbai on 3 June 2026.' },
       { title: 'Vadodara, 22 August 2026', text: 'A one-day AI accelerator at Hyatt Place Vadodara, run to a full house.' },
       { title: 'Ahmedabad, 5th edition, 31 October 2026', text: 'A full day at Hyatt Ahmedabad focused on implementation: AI agents and AI employees, workflow automation, vibe coding and a 90-day AI execution blueprint.' },
       { title: 'Next edition', text: 'The next city and date are announced on event.bizgenix.ai. Companies can also book the programme for their own teams.' },
@@ -60,6 +60,7 @@ const content: ServiceContent = {
     { label: 'Mumbai, 2 May 2026', href: '/scale-with-ai/mumbai-may-2026' },
     { label: 'Vadodara, 22 August 2026', href: '/scale-with-ai/vadodara-august-2026' },
     { label: 'Ahmedabad, 5th edition, 31 October 2026', href: '/scale-with-ai/ahmedabad-october-2026' },
+    { label: 'Proof of work: every edition, feedback film and session in one place', href: '/proof' },
     { label: 'Scale With AI event page (event.bizgenix.ai)', href: 'https://event.bizgenix.ai/' },
     { label: 'Recorded programme (course.bizgenix.ai)', href: 'https://course.bizgenix.ai/' },
     { label: 'Corporate AI training', href: '/corporate-ai-training' },

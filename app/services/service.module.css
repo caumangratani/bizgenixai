@@ -84,3 +84,7 @@
 .pressQuote p{margin:0;font-size:19px;line-height:1.6;font-weight:600}
 .pressQuote p.pressBy{margin-top:14px;font-size:13.5px;line-height:1.6;font-weight:400}
 @media(max-width:900px){.pressEvents{grid-template-columns:minmax(0,1fr)}}
+
+.workshop img{width:100%;height:220px;object-fit:cover;border-radius:10px;margin-bottom:18px}
+.workshopMeta{font:700 12px Arial,sans-serif!important;letter-spacing:.06em;text-transform:uppercase;color:#25663F;margin-bottom:10px!important}
+.workshop a{font-weight:600;text-decoration:underline}

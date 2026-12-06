@@ -5,7 +5,7 @@ import ServicePage, { type ServiceContent } from '../services/ServicePage';
 // Owned by Claude (see seo-audit-nov-2026/COORDINATION.md). Facts only from: bizgenix.ai/courses (corporate topics,
 // formats, sessions gallery), course.bizgenix.ai and event.bizgenix.ai (22 Nov 2026), and the canonical numbers sheet
 // and Team-Brochure-Kit 03-Facts-Numbers-and-Rules (20 Nov 2026) and FACTS.md v1.6 (2 Dec 2026): 2,100+ people trained on AI physically, 20,000+ professionals
-// across his career, CMAI 600+ (June 2026, matches the press), JITO 300, Kalamandir 150; full day ₹1,40,000 + GST (ruled). Half-day and
+// across his career, CMAI 700+ (June 2026, matches the press), JITO 300, Kalamandir 150; full day ₹1,40,000 + GST (ruled). Half-day and
 // workshop-plus-review fees are NOT ruled: do not publish them.
 // No training prices are published. No client results are claimed.
 
@@ -40,21 +40,26 @@ const content: ServiceContent = {
     { title: 'Responsible AI, privacy and governance', text: 'What staff may put into which AI tool, how to handle client and employee data, and when a person must approve the output.' },
     { title: 'A 30-day plan for every participant', text: 'Each person leaves with ready-to-use prompts for their own role and a 30-day plan with three quick wins; each department head commits to theirs.' },
   ],
-  extra: {
-    title: 'Rooms we have trained in.',
+  // Named with Umang's approval (6 Dec 2026, via the SEO desk): RAI, Precihole, CMAI, Kalamandir Jewellers, Lilac, plus Amog Group,
+  // SJ Sangath and GIFT City already on the site. Figures only from FACTS.md and the hub. Reel links: /seo-aeo/workshop-proof-links.md,
+  // to be added once Umang confirms which link is which.
+  workshops: {
+    title: 'Workshops delivered.',
     intro: 'From company training rooms to industry forums. Dr. CA Umang Ratani has trained 2,100+ people on AI physically in the last two years, and 20,000+ professionals across his career.',
     items: [
-      { title: 'CMAI, Mumbai', text: 'An AI leadership session for more than 600 apparel professionals from the Clothing Manufacturers Association of India, 3 June 2026, covered by four trade publications.' },
-      { title: 'AI Summit, Gurugram', text: 'A session on practical uses of AI for traders and business owners at the AI Summit with RAI and CMAI, 7 September 2026, covered by Dainik Jagran.' },
-      { title: 'Corporate AI enablement, GIFT City', text: 'A team workshop on putting AI to work inside the company’s own processes.' },
-      { title: 'Applied AI at work, Lilac Insights', text: 'Team training on using AI in day-to-day work across functions.' },
-      { title: 'JITO and corporate days', text: 'An AI session for 300 business leaders at JITO, and a corporate AI day for 150 participants at Kalamandir Jewellers, Surat.' },
+      { org: 'CMAI (Clothing Manufacturers Association of India)', place: 'Mumbai', date: '3 June 2026', format: 'AI leadership session.', audience: 'More than 700 apparel professionals. Covered by four trade publications.', photo: { src: '/corporate-training/cmai.png', alt: 'Umang Ratani at the CMAI AI leadership session in Mumbai', width: 477, height: 574 } },
+      { org: 'AI Summit with RAI and CMAI', place: 'Gurugram', date: '7 September 2026', format: 'Session on practical uses of AI.', audience: 'Traders and business owners. Covered by Dainik Jagran.', photo: { src: '/corporate-training/amog-group.png', alt: 'Umang Ratani speaking at the AI business summit in Gurugram', width: 645, height: 806 } },
+      { org: 'SJ Sangath, GIFT City', place: 'GIFT City, Gujarat', format: 'Corporate AI enablement workshop.', audience: 'A company team, on putting AI to work inside its own processes.', photo: { src: '/corporate-training/sj-sangath-gift-city.jpeg', alt: 'Corporate AI enablement workshop at GIFT City', width: 1280, height: 1187 } },
+      { org: 'Lilac Insights', format: 'Applied AI at work: team training.', audience: 'Teams across functions, on using AI in day-to-day work.', photo: { src: '/corporate-training/lialac-insight-group.png', alt: 'Applied AI at work team training at Lilac Insights', width: 481, height: 489 } },
+      { org: 'Kalamandir Jewellers', place: 'Surat', format: 'Corporate AI day.', audience: '150 participants.' },
+      { org: 'JITO', format: 'AI session.', audience: '300 business leaders.' },
     ],
   },
   press: true,
   proofTitle: 'See the training in practice.',
   proofIntro: 'Our public programme and what members built in it.',
   proof: [
+    { label: 'Proof of work: named company and association sessions, with reels', href: '/proof' },
     { label: 'Scale With AI events and programme', href: '/scale-with-ai' },
     { label: 'Watch Umang teach: video library', href: '/videos' },
     { label: 'AI trainer in India: Dr. CA Umang Ratani', href: '/ai-trainer-india' },
@@ -83,6 +88,7 @@ const content: ServiceContent = {
     { q: 'What happens after the training?', a: 'Each team keeps its prompt library and a ranked list of automation opportunities. If you want those built, Bizgenix AI can scope and build them as a separate project.' },
   ],
   related: [
+    { label: 'Corporate AI training in Gujarat', href: '/corporate-ai-training-gujarat' },
     { label: 'Scale With AI events and programme', href: '/scale-with-ai' },
     { label: 'How to plan corporate AI training', href: '/guides/corporate-ai-training-plan' },
     { label: 'One-day AI workshop for business owners', href: '/guides/one-day-ai-workshop-for-business-owners' },

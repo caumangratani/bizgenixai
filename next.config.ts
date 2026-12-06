@@ -56,6 +56,8 @@ const nextConfig: NextConfig = {
       { source: '/products/whatsapp-automation', destination: '/products/bizchat', permanent: true },
       { source: '/ai-consulting-ahmedabad', destination: '/ai-consultant-ahmedabad', permanent: true },
       { source: '/industries', destination: '/#industries', permanent: false },
+      // Shareable proof hub (6 Dec 2026): Umang's first working name was "proof of work".
+      { source: '/proof-of-work', destination: '/proof', permanent: true },
     ];
   },
   async headers() {

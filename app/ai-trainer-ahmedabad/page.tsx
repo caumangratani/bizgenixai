@@ -26,7 +26,7 @@ const content: ServiceContent = {
     { title: 'Corporate AI training at your office', text: 'A full day or several sessions for leadership and departments, built on the work your team does every day. A full-day session is ₹1,40,000 plus GST.' },
     { title: 'Scale With AI one-day workshops', text: 'Open workshops for business owners. The fifth edition was held at Hyatt Ahmedabad on 31 October 2026; earlier editions ran in Surat, Mumbai and Vadodara.' },
     { title: 'The 12-week recorded course', text: 'The same teaching in recorded lessons you can follow at your own pace, with twelve months of access.' },
-    { title: 'Sessions for associations and chapters', text: 'Talks and workshops for trade bodies and business communities, including sessions for 600+ apparel professionals at CMAI and 300 at JITO.' },
+    { title: 'Sessions for associations and chapters', text: 'Talks and workshops for trade bodies and business communities, including sessions for 700+ apparel professionals at CMAI and 300 at JITO.' },
     { title: 'Training in Gujarati and Hindi', text: 'Most owners and their staff learn faster in their own language. Sessions switch between Gujarati, Hindi and English as the room needs.' },
     { title: 'Free lessons before you decide', text: 'Watch the teaching first. The video library has his lessons on prompting, ChatGPT, Claude and Gemini, each with a written summary.' },
   ],
@@ -69,6 +69,7 @@ const content: ServiceContent = {
   related: [
     { label: 'AI trainer in India: training for teams in any city', href: '/ai-trainer-india' },
     { label: 'Corporate AI training', href: '/corporate-ai-training' },
+    { label: 'Corporate AI training in Gujarat', href: '/corporate-ai-training-gujarat' },
     { label: 'Scale With AI workshops and course', href: '/scale-with-ai' },
     { label: 'AI training in Gujarati for small businesses', href: '/guides/ai-training-in-gujarati-for-small-businesses' },
     { label: 'AI consultant in Ahmedabad', href: '/ai-consultant-ahmedabad' },

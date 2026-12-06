@@ -4,6 +4,65 @@
 - This is the one page allowed to name competitors (Umang, 6 Dec 2026, 9:06 PM IST: "you decide... full permission"). The rule stays for every other page.
 - Guides can now carry a founder byline (`byFounder`), which also sets the Article author to the founder Person.
 - `llms.txt` lists the guide.
+# 6 December 2026 (Grok, SEO desk) — PR 4 fixes: `/proof` replaces `/proof-of-work`
+
+Review: Obsidian `Grok/SEO-AEO/REVIEW-PR4-2026-12-06.md`. Facts: `PROOF-LIBRARY.md` (Instagram metadata read 6 Dec 2026).
+
+- Canonical slug `/proof` (Umang, 6 Dec); `/proof-of-work` 308-redirects to it. Sitemap 0.8, footer, `/about`, `/corporate-ai-training`, `/scale-with-ai` and `llms.txt` point to `/proof`.
+- Attendance from captions with the source shown: Surat 210+, Mumbai 350+, Vadodara nearly 150, Ahmedabad 31 Oct 300+, first Ahmedabad more than 100, Precihole 100+, Kalamandir 150, CMAI 600+ (press). JITO 300 removed (not in the caption). Lialac Insight spelling.
+- Label-to-link pairs checked against each post: DdOo6GFoU4I is a learn-AI story reel (now under most-watched reels, not events); Dew7qj7IA1x is the 31 Oct invite, not an all-events reel; the five "event reels" are AI-tools explainers (views shown as reach, as of 6 Dec 2026).
+- Added: SJ Sangath Group on-site Level 2 training at its GIFT City office, BNI Ahmedabad (Vinci chapter), Growth Intelligence launch (100+ per Umang), and full-day AI workshops delivered for ICAI members in Surat, Gandhinagar and Jamnagar in 2026 (plain text and reel links only; no logo, badge or partner wording).
+- Real photos as WebP cards (`public/proof/`, 8–45 KB each), no Instagram embed scripts. "What participants say" section and a "Review us on Google" link to the company profile.
+- Schema: CollectionPage with an ItemList of the five dated Scale With AI editions as Event, FAQPage, BreadcrumbList. No Review or AggregateRating. FAQ answer no longer quotes a price.
+
+# 6 December 2026 (Claude) — new `/proof-of-work` page
+
+Why: Umang, 6 Dec 2026: one shareable page that links the reels, posts and events, for corporate training and AI solution enquiries.
+
+- New `/proof-of-work` (`app/proof-of-work/page.tsx`, link data in `content.ts`): numbers, corporate training and industry sessions, Scale With AI events, participant testimonials, event reels, the Growth Intelligence launch, published implementations, FAQ. CollectionPage, FAQPage and BreadcrumbList schema. All Instagram links open the post; nothing is embedded, so no third-party script loads.
+- Sitemap, footer link and `llms.txt` line.
+- To check before merge: the label-to-link mapping (Instagram cannot be read by the build agent) and the event head-counts Umang gave on 6 Dec (first event 120+, Surat 200+, Mumbai 250+, Vadodara 250+, Ahmedabad 350+, GI launch 100+) against the hub.
+- Held back: three ICAI AICA workshop reels (Surat, Gandhinagar, Jamnagar), because of the no-ICAI rule. Waiting for Umang's decision.
+# 6 December 2026 (Claude, SEO manager thread) — release 11: India, Gujarat and Ahmedabad pages, and a third free tool
+
+Why: Umang, 6 Dec 2026: build pages for India, Ahmedabad and Gujarat, and more tools like the ones that brought enquiries. Each page has its own content (no city-swapped copies), and no client is claimed in a city unless a published case study or the training page already says so.
+
+- Local proof added after a research note on Google's scaled-content policy (6 Dec): each place page now carries proof from that place. Gujarat training: Scale With AI in Ahmedabad, Vadodara and Surat. Ahmedabad automation: the 31 Oct Ahmedabad workshop and the Ahmedabad consultant page. India: CMAI Mumbai (600+) and the four-city workshops.
+- New `/ai-solutions-company-india`: hub for "AI solutions company in India" with the three routes (products, custom, training) and the published product prices.
+- New `/ai-solutions-company-gujarat`: Gujarati, Hindi and English; example workflows by industry, labelled as examples and not client results.
+- New `/corporate-ai-training-gujarat`: in-house training at the client's unit; full day ₹1,40,000 + GST (half-day fees are still not ruled, so not published).
+- New `/ai-automation-ahmedabad`: automation focus, distinct from `/ai-consultant-ahmedabad` (consulting) and `/ai-automation` (India).
+- New free tool `/tools/ai-readiness-score` (eight checks, 0 to 2 each, out of 16; runs in the browser, nothing sent). WebApplication and FAQPage schema.
+- Sitemap (5 URLs), footer (2 links), `llms.txt` (5 lines) and related links on six existing pages.
+- After deploy: `node scripts/indexnow.mjs` and request indexing for the 5 new URLs.
+# 6 December 2026 (Claude) — named workshops section on /corporate-ai-training (part 1 of the named-client proof)
+
+Why: Umang, 6 Dec 2026 via the SEO desk: name every workshop and client we have proof of.
+
+- `ServicePage`: new optional `workshops` block (organisation, place, date, format, audience, real photo, optional link to a post or reel).
+- `/corporate-ai-training`: "Rooms we have trained in" becomes "Workshops delivered" with six named cards: CMAI Mumbai (3 June 2026, 600+), AI Summit with RAI and CMAI Gurugram (7 Sep 2026), SJ Sangath GIFT City, Lilac Insights, Kalamandir Jewellers Surat (150), JITO (300). Photos are the four already in `public/corporate-training/`. No new figures.
+- Still to add, waiting on Umang: reel links (mapping to confirm), photos for Kalamandir and JITO, Precihole and RAI ReTechCon cards (need date, city and audience from the hub), the home page "Trusted by" strip and logos.
+# 6 December 2026 (Claude, SEO manager thread) — proof sub-pages: /proof/training and /proof/solutions
+
+Why: Umang asked for the proof of work to be split so a training enquiry and a solutions enquiry each get their own link. The `/proof` hub was put live by the SEO desk on 6 Dec and is not in this change.
+
+- New `/proof/training` (`app/proof/training/page.tsx`, links in `content.ts`): Scale With AI editions, corporate training, associations, professional bodies and participant testimonials, each linking to our own post or reel. Labels, dates and head-counts follow the live `/proof` hub. CollectionPage, FAQPage and BreadcrumbList JSON-LD (Home › Proof of work › Training).
+- New `/proof/solutions` (`app/proof/solutions/page.tsx`): 110+/60+/20+, the 18 published case studies grouped by category (read from `app/case-studies/content.ts`, so it cannot drift), five products with published prices + GST. CollectionPage, ItemList, FAQPage and BreadcrumbList JSON-LD.
+- Design (desk brief `FOR-CLAUDE-PROOF-DESIGN-2026-12-06.md`, applied to the two sub-pages): shared `app/proof/_ui/` (`proof.module.css`, `LiteYouTube.tsx`, `Chrome.tsx`). Full-width real photo hero, four numbers in a row (2x2 on phones), text-only client name chips and cities line, sticky section nav, events as a timeline, YouTube facade cards (thumbnail only until tapped, `youtube-nocookie.com`), testimonial swipe row, phone-only bottom CTA bar, print stylesheet with a "Download as PDF" button. VideoObject JSON-LD without `uploadDate` (not guessed). No prices on either page.
+- Content fixes from the brief: RAI card is the ReTechCon 2026 masterclass (23 Sep 2026, JW Marriott Mumbai Sahar); JITO is Skillathon, Pune, 25–26 April 2026, no head-count. YouTube ids checked against video titles for all but three, which are not used (`-czplf4Eu8s`, `W6eOnUjDCSY`, `E7035B4VAa0`).
+- Head-counts checked against the proof library (`/mnt/project-files/seo-aeo/proof-library/`, all 28 posts opened). Where Umang's figure and the post differ, the lower one is used until he decides: Mumbai 250+ (post 350+), Vadodara nearly 150, Ahmedabad 31 Oct 300+, CMAI 600+. The live `/proof` hub shows Mumbai 350+.
+- The hub `/proof` can reuse `app/proof/_ui/` once its source is in the repo.
+- Sitemap: both at 0.8. No footer or `llms.txt` change here, to stay clear of the desk's uncommitted live edits; the hub should link to both once its source is committed.
+- Names (Umang, 6 Dec 2026, 5:34 PM IST): "Dr. CA Umang Ratani" is kept everywhere; this replaces the earlier "Umang Ratani" rule. The client is "Lilac Insights" (Umang, 6 Dec, 5:41 PM IST; the registered company is Lilac Insights Private Limited). The live `/proof` hub says "Lialac Insight" and needs correcting. ICAI, JITO and BNI sessions may appear publicly.
+- Depends on `/proof` existing in the repo: both pages link to it, so merge after the hub's source is committed, or the link 404s on a clean build.
+# 6 December 2026 (Claude, SEO manager thread) — /tools index page
+
+- New `/tools` (`app/tools/page.tsx`): `/tools` returned 404 while two tool pages sit under it (toolkit review, 6 Dec). Lists the 5-Leak Score and Where Is My Money Stuck. CollectionPage, ItemList and BreadcrumbList JSON-LD. Sitemap 0.7.
+- Features the 4 PM AI Owner Toolkit, linked to `https://4pmaiowner.bizgenix.ai/` for now. The subdomain stays as it is (Umang, 6 Dec, 6:07 PM IST); the toolkit's tools will be rebuilt under `/tools` in a follow-up PR by the toolkit thread, and this page will link to them then.
+- Footer (Free resources): new link "Free AI Tools & 4 PM AI Owner Toolkit" to `/tools`, which features the toolkit.
+- "Pick by problem" block: six owner problems linked to the matching product or service page, no prices (toolkit review suggestion). Not added: a page for the new "AI-Ready Business Owner" PDF, which is not in this repo yet.
+- The tool list is in `app/tools/catalog.ts`, grouped to match the URL map for the toolkit pages that will be built under `/tools` (`4pm-change-list-2026-12-06.md`, "Plan change"). Adding a tool is one entry there; empty groups are hidden.
+- When PR 2 merges, add `/tools/ai-readiness-score` to the `start-here` group.
 
 # 6 December 2026 (Claude, SEO manager thread) — release 10: answer-first openings for the questions AI engines lose
 
@@ -47,6 +106,9 @@ Rules that apply to every entry:
 - Deploy by staging a copy of the live folder, building there, testing on a spare port, then swapping folders. Keep the previous folder for rollback. Do not touch the Growth Intelligence apps on the same server.
 
 ---
+
+## 2026-12-06: Release 12 (combined)
+One branch that contains the live state (desk commit 3cce5f9), the desk's proof fixes (8d5dc50), and PRs 2, 3, 5 and 7. Extra edits in this branch: /proof hub says "Lilac Insights" and "Dr. CA Umang Ratani" (Umang's rulings, 6 Dec 5:34 PM and 5:41 PM IST), llms.txt proof line says "Lilac Insights", and the AI Readiness Score is listed on /tools.
 
 ## 28 Nov 2026 (late night) — Keyword-map fixes, quotable answers, GI cash handoff, R038 playbook, global cost guide (Gemini)
 

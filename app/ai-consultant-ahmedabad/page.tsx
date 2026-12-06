@@ -62,6 +62,8 @@ const content: ServiceContent = {
   ],
   related: [
     { label: 'AI trainer in Ahmedabad', href: '/ai-trainer-ahmedabad' },
+    { label: 'AI automation in Ahmedabad', href: '/ai-automation-ahmedabad' },
+    { label: 'AI solutions company in Gujarat', href: '/ai-solutions-company-gujarat' },
     { label: 'Compare products and custom development', href: '/blog/custom-ai-vs-ready-made-software' },
     { label: 'AI consulting', href: '/ai-consulting' },
     { label: 'AI automation', href: '/ai-automation' },

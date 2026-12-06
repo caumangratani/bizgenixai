@@ -63,6 +63,8 @@ const content: ServiceContent = {
     { q: 'Who maintains the automation after it goes live?', a: 'Either we do, under a support plan, or your team after a handover. Both are agreed before the build starts.' },
   ],
   related: [
+    { label: 'AI automation in Ahmedabad', href: '/ai-automation-ahmedabad' },
+    { label: 'Free tool: AI readiness score', href: '/tools/ai-readiness-score' },
     { label: 'AI agent development', href: '/ai-agent-development' },
     { label: 'AI consulting', href: '/ai-consulting' },
     { label: 'Custom AI solutions', href: '/custom-solutions' },

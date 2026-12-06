@@ -30,7 +30,7 @@ const content: ServiceContent = {
     { title: 'People leave with something working', text: 'Laptops are open from the first hour. Each participant leaves with prompts for their own role and a plan for the next 30 days.' },
     { title: 'In the language of the room', text: 'Sessions move between English, Hindi and Gujarati as the audience needs.' },
     { title: '2,100+ people trained on AI physically', text: 'In the last two years, through company training and the Scale With AI workshops. Across his career he has trained 20,000+ people.' },
-    { title: 'On stage for industry bodies', text: 'An AI session for 600+ apparel professionals at CMAI in Mumbai on 3 June 2026, the AI Summit in Gurugram on 7 September 2026, and a session for 300 business leaders at JITO. The first two were covered in the press. He is also a TEDx speaker.' },
+    { title: 'On stage for industry bodies', text: 'An AI session for 700+ apparel professionals at CMAI in Mumbai on 3 June 2026, the AI Summit in Gurugram on 7 September 2026, and a session for 300 business leaders at JITO. The first two were covered in the press. He is also a TEDx speaker.' },
   ],
   extra: {
     title: 'Formats.',
