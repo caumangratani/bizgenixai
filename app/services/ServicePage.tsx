@@ -160,7 +160,7 @@ export default function ServicePage({ content }: { content: ServiceContent }) {
           <div className={styles.related}>
             <Link href="/videos/traditional-business-to-ai-powered-business-cmai-talk">Watch the CMAI talk <span aria-hidden="true">↗</span></Link>
             {content.path !== '/corporate-ai-training' && <Link href="/corporate-ai-training">Book corporate AI training <span aria-hidden="true">↗</span></Link>}
-            {content.path !== '/about/umang-ratani' && <Link href="/about/umang-ratani">About Dr. CA Umang Ratani <span aria-hidden="true">↗</span></Link>}
+            {content.path !== '/about/umang-ratani' && <Link href="/about/umang-ratani">About Umang Ratani <span aria-hidden="true">↗</span></Link>}
           </div>
         </div>
       </section>}

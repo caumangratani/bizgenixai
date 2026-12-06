@@ -30,7 +30,7 @@ const linkGroups: readonly { heading: string; links: readonly (readonly [string,
     ['Scale With AI Events', '/scale-with-ai'],
     ['AI Trainer in India', '/ai-trainer-india'],
     ['AI Trainer in Ahmedabad', '/ai-trainer-ahmedabad'],
-    ['Dr. CA Umang Ratani', '/about/umang-ratani'],
+    ['Umang Ratani', '/about/umang-ratani'],
   ] },
   { heading: 'Free Resources', links: [
     ['Business Guides', '/guides'],

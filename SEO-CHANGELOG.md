@@ -1,3 +1,7 @@
+# 6 December 2026 (Claude, SEO manager thread) — founder link label
+
+- Footer link and the shared ServicePage "About" link now read "Umang Ratani" (desk naming rule; flagged by the toolkit review, 6 Dec). Body copy, titles and alt text on about 30 other files still say "Dr. CA" and are not changed here.
+
 # 6 December 2026 (Claude, SEO manager thread) — release 10: answer-first openings for the questions AI engines lose
 
 Why: Grok's AI answer test of 6 Dec 2026 (10 buyer questions in ChatGPT, Gemini and Perplexity) named Bizgenix AI in 3 of 30 answers, only on Ahmedabad questions. The national pages exist but open with mood lines, so engines quote other firms. Umang, 6 Dec: Claude is SEO manager with full permission.
