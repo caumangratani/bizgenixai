@@ -119,7 +119,7 @@ export default function ProofTrainingPage() {
                 {e.page ? <Link href={e.page}>Event page</Link> : null}
                 <a href={`https://www.youtube.com/watch?v=${e.youtube}`} target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
               </div>
-              <p className={p.meta}>Attendance as posted on <a href={e.instagram} target="_blank" rel="noopener noreferrer">Instagram @umangratani.ai</a></p>
+              <p className={p.meta}>Source: <a href={e.instagram} target="_blank" rel="noopener noreferrer">the post on Instagram @umangratani.ai</a></p>
             </div>
             <LiteYouTube id={e.youtube} title={e.videoTitle} />
           </li>)}</ol>
