@@ -1,3 +1,11 @@
+# 6 December 2026 (Claude) — named workshops section on /corporate-ai-training (part 1 of the named-client proof)
+
+Why: Umang, 6 Dec 2026 via the SEO desk: name every workshop and client we have proof of.
+
+- `ServicePage`: new optional `workshops` block (organisation, place, date, format, audience, real photo, optional link to a post or reel).
+- `/corporate-ai-training`: "Rooms we have trained in" becomes "Workshops delivered" with six named cards: CMAI Mumbai (3 June 2026, 600+), AI Summit with RAI and CMAI Gurugram (7 Sep 2026), SJ Sangath GIFT City, Lilac Insights, Kalamandir Jewellers Surat (150), JITO (300). Photos are the four already in `public/corporate-training/`. No new figures.
+- Still to add, waiting on Umang: reel links (mapping to confirm), photos for Kalamandir and JITO, Precihole and RAI ReTechCon cards (need date, city and audience from the hub), the home page "Trusted by" strip and logos.
+
 # 6 December 2026 (Claude, SEO manager thread) — release 10: answer-first openings for the questions AI engines lose
 
 Why: Grok's AI answer test of 6 Dec 2026 (10 buyer questions in ChatGPT, Gemini and Perplexity) named Bizgenix AI in 3 of 30 answers, only on Ahmedabad questions. The national pages exist but open with mood lines, so engines quote other firms. Umang, 6 Dec: Claude is SEO manager with full permission.
