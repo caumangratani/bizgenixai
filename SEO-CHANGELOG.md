@@ -1,3 +1,23 @@
+# 6 December 2026 (Grok, SEO desk) — PR 4 fixes: `/proof` replaces `/proof-of-work`
+
+Review: Obsidian `Grok/SEO-AEO/REVIEW-PR4-2026-12-06.md`. Facts: `PROOF-LIBRARY.md` (Instagram metadata read 6 Dec 2026).
+
+- Canonical slug `/proof` (Umang, 6 Dec); `/proof-of-work` 308-redirects to it. Sitemap 0.8, footer, `/about`, `/corporate-ai-training`, `/scale-with-ai` and `llms.txt` point to `/proof`.
+- Attendance from captions with the source shown: Surat 210+, Mumbai 350+, Vadodara nearly 150, Ahmedabad 31 Oct 300+, first Ahmedabad more than 100, Precihole 100+, Kalamandir 150, CMAI 600+ (press). JITO 300 removed (not in the caption). Lialac Insight spelling.
+- Label-to-link pairs checked against each post: DdOo6GFoU4I is a learn-AI story reel (now under most-watched reels, not events); Dew7qj7IA1x is the 31 Oct invite, not an all-events reel; the five "event reels" are AI-tools explainers (views shown as reach, as of 6 Dec 2026).
+- Added: SJ Sangath Group on-site Level 2 training at its GIFT City office, BNI Ahmedabad (Vinci chapter), Growth Intelligence launch (100+ per Umang), and full-day AI workshops delivered for ICAI members in Surat, Gandhinagar and Jamnagar in 2026 (plain text and reel links only; no logo, badge or partner wording).
+- Real photos as WebP cards (`public/proof/`, 8–45 KB each), no Instagram embed scripts. "What participants say" section and a "Review us on Google" link to the company profile.
+- Schema: CollectionPage with an ItemList of the five dated Scale With AI editions as Event, FAQPage, BreadcrumbList. No Review or AggregateRating. FAQ answer no longer quotes a price.
+
+# 6 December 2026 (Claude) — new `/proof-of-work` page
+
+Why: Umang, 6 Dec 2026: one shareable page that links the reels, posts and events, for corporate training and AI solution enquiries.
+
+- New `/proof-of-work` (`app/proof-of-work/page.tsx`, link data in `content.ts`): numbers, corporate training and industry sessions, Scale With AI events, participant testimonials, event reels, the Growth Intelligence launch, published implementations, FAQ. CollectionPage, FAQPage and BreadcrumbList schema. All Instagram links open the post; nothing is embedded, so no third-party script loads.
+- Sitemap, footer link and `llms.txt` line.
+- To check before merge: the label-to-link mapping (Instagram cannot be read by the build agent) and the event head-counts Umang gave on 6 Dec (first event 120+, Surat 200+, Mumbai 250+, Vadodara 250+, Ahmedabad 350+, GI launch 100+) against the hub.
+- Held back: three ICAI AICA workshop reels (Surat, Gandhinagar, Jamnagar), because of the no-ICAI rule. Waiting for Umang's decision.
+
 # 6 December 2026 (Claude, SEO manager thread) — release 10: answer-first openings for the questions AI engines lose
 
 Why: Grok's AI answer test of 6 Dec 2026 (10 buyer questions in ChatGPT, Gemini and Perplexity) named Bizgenix AI in 3 of 30 answers, only on Ahmedabad questions. The national pages exist but open with mood lines, so engines quote other firms. Umang, 6 Dec: Claude is SEO manager with full permission.

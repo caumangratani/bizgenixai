@@ -30,6 +30,16 @@ export default function WhatIsBizgenixAI() {
           systems.
         </p>
 
+        <p className={styles.description}>
+          The team has built 110+ AI solutions for 60+
+          organisations across 20+ industries. Founder
+          Umang Ratani has trained 2,100+ people on AI in the
+          last two years, and over 13+ years has worked with
+          350+ companies as a business consultant and
+          Virtual CEO, handling a client portfolio of
+          ₹1,000+ Cr.
+        </p>
+
         <a href="/products" className={styles.link}>
           Explore Our AI Solutions
           <span aria-hidden="true">→</span>
