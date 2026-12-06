@@ -1,3 +1,13 @@
+# 6 December 2026 (Claude, SEO manager thread) — proof sub-pages: /proof/training and /proof/solutions
+
+Why: Umang asked for the proof of work to be split so a training enquiry and a solutions enquiry each get their own link. The `/proof` hub was put live by the SEO desk on 6 Dec and is not in this change.
+
+- New `/proof/training` (`app/proof/training/page.tsx`, links in `content.ts`): Scale With AI editions, corporate training, associations, professional bodies and participant testimonials, each linking to our own post or reel. Labels, dates and head-counts follow the live `/proof` hub. CollectionPage, FAQPage and BreadcrumbList JSON-LD (Home › Proof of work › Training).
+- New `/proof/solutions` (`app/proof/solutions/page.tsx`): 110+/60+/20+, the 18 published case studies grouped by category (read from `app/case-studies/content.ts`, so it cannot drift), five products with published prices + GST. CollectionPage, ItemList, FAQPage and BreadcrumbList JSON-LD.
+- Sitemap: both at 0.8. No footer or `llms.txt` change here, to stay clear of the desk's uncommitted live edits; the hub should link to both once its source is committed.
+- Uses "Lilac Insights" (as on the home page and `/corporate-ai-training`); the live hub says "Lialac Insight". One of the two needs to change.
+- Depends on `/proof` existing in the repo: both pages link to it, so merge after the hub's source is committed, or the link 404s on a clean build.
+
 # 6 December 2026 (Claude, SEO manager thread) — release 10: answer-first openings for the questions AI engines lose
 
 Why: Grok's AI answer test of 6 Dec 2026 (10 buyer questions in ChatGPT, Gemini and Perplexity) named Bizgenix AI in 3 of 30 answers, only on Ahmedabad questions. The national pages exist but open with mood lines, so engines quote other firms. Umang, 6 Dec: Claude is SEO manager with full permission.

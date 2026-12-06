@@ -33,6 +33,8 @@ const routes: { path: string; priority: number }[] = [
   { path: '/tally', priority: 0.8 },
   { path: '/global', priority: 0.8 },
   { path: '/corporate-ai-training', priority: 0.9 },
+  { path: '/proof/training', priority: 0.8 },
+  { path: '/proof/solutions', priority: 0.8 },
   { path: '/scale-with-ai', priority: 0.9 },
   { path: '/resources', priority: 0.8 },
   { path: '/videos', priority: 0.8 },
