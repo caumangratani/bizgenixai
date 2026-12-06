@@ -18,6 +18,8 @@ export type ServiceContent = {
   items: { title: string; text: string }[];
   /** Second card grid, e.g. example workflows by industry. */
   extra?: { title: string; intro: string; items: { title: string; text: string }[] };
+  /** Named workshops delivered: organisation, place, format, audience, a real photo and a link to the post or reel. Real ones only. */
+  workshops?: { title: string; intro: string; items: { org: string; place?: string; date?: string; format: string; audience?: string; photo?: { src: string; alt: string; width: number; height: number }; link?: { label: string; href: string } }[] };
   proofTitle?: string;
   proofIntro?: string;
   /** Links to proof: a case-study slug, or any href. */
@@ -137,6 +139,19 @@ export default function ServicePage({ content }: { content: ServiceContent }) {
             <span className={styles.cardIndex}>{String(index + 1).padStart(2, '0')}</span>
             <h3>{item.title}</h3>
             <p>{item.text}</p>
+          </article>)}</div>
+        </div>
+      </section>}
+
+      {content.workshops && <section className={`${styles.section} ${styles.ruled}`} id="workshops" aria-labelledby="workshops-title">
+        <div className={styles.container}>
+          <div className={styles.sectionHead}><h2 id="workshops-title">{content.workshops.title}</h2><p>{content.workshops.intro}</p></div>
+          <div className={styles.grid}>{content.workshops.items.map(item => <article className={`${styles.card} ${styles.workshop}`} key={item.org}>
+            {item.photo && <Image src={item.photo.src} alt={item.photo.alt} width={item.photo.width} height={item.photo.height} sizes="(max-width: 700px) 92vw, 380px" />}
+            <h3>{item.org}</h3>
+            <p className={styles.workshopMeta}>{[item.place, item.date].filter(Boolean).join(' · ')}</p>
+            <p>{item.format}{item.audience ? ` ${item.audience}` : ''}</p>
+            {item.link && <p><a href={item.link.href} target="_blank" rel="noopener noreferrer">{item.link.label} <span aria-hidden="true">↗</span></a></p>}
           </article>)}</div>
         </div>
       </section>}
