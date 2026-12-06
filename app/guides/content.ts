@@ -20,6 +20,8 @@ export type Guide = {
   updated: string;
   tags: string[];
   minutes: number;
+  // Set only when a named person wrote the guide: shown in the byline and used as the Article author.
+  byFounder?: boolean;
   html: string;
   photo?: { src: string; alt: string; caption: string };
   faqs: [string, string][];

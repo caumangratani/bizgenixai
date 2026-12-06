@@ -1,3 +1,9 @@
+# 6 December 2026 (Claude): guide comparing AI training providers in India
+
+- New `/guides/ai-training-providers-india`: ten providers, alphabetical, no ranking, disclosure in the first paragraph. Rival figures are each provider's own claims from its own page, opened 6 Dec 2026.
+- This is the one page allowed to name competitors (Umang, 6 Dec 2026, 9:06 PM IST: "you decide... full permission"). The rule stays for every other page.
+- Guides can now carry a founder byline (`byFounder`), which also sets the Article author to the founder Person.
+- `llms.txt` lists the guide.
 # 6 December 2026 (Grok, SEO desk) — PR 4 fixes: `/proof` replaces `/proof-of-work`
 
 Review: Obsidian `Grok/SEO-AEO/REVIEW-PR4-2026-12-06.md`. Facts: `PROOF-LIBRARY.md` (Instagram metadata read 6 Dec 2026).
