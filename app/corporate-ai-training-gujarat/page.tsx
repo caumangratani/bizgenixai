@@ -7,7 +7,7 @@ import ServicePage, { type ServiceContent } from '../services/ServicePage';
 // Half-day fees are not ruled: do not publish them.
 
 const title = 'Corporate AI Training in Gujarat, in Gujarati, Hindi or English | Bizgenix AI';
-const description = 'In-house corporate AI training for company teams in Ahmedabad, Surat, Vadodara, Rajkot and across Gujarat, led by Umang Ratani. Full day ₹1,40,000 + GST.';
+const description = 'In-house corporate AI training for company teams in Ahmedabad, Surat, Vadodara, Rajkot and across Gujarat, led by Dr. CA Umang Ratani. Full day ₹1,40,000 + GST.';
 
 export const metadata: Metadata = pageMeta({ title, description, path: '/corporate-ai-training-gujarat' });
 
@@ -19,7 +19,7 @@ const content: ServiceContent = {
   contactHref: '/contact?intent=training#contact-form',
   secondaryCta: { label: 'See the full training page', href: '/corporate-ai-training' },
   h1: 'Corporate AI training in Gujarat, at your office, in the language your team works in.',
-  lead: 'Bizgenix AI runs in-house corporate AI training for company teams across Gujarat, led by founder Umang Ratani, who has trained 2,100+ people on AI physically in the last two years. Sessions are delivered in Gujarati, Hindi or English at your office or factory, and each team practises on its own sales, accounts, HR and operations work. A full-day workshop is ₹1,40,000 + GST.',
+  lead: 'Bizgenix AI runs in-house corporate AI training for company teams across Gujarat, led by founder Dr. CA Umang Ratani, who has trained 2,100+ people on AI physically in the last two years. Sessions are delivered in Gujarati, Hindi or English at your office or factory, and each team practises on its own sales, accounts, HR and operations work. A full-day workshop is ₹1,40,000 + GST.',
   primaryCta: 'Plan training for your team',
   whatTitle: 'What your team does in the room.',
   whatIntro: 'No theory day. People work on their own tasks with their own documents.',
