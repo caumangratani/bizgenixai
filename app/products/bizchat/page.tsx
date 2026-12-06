@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import { pageMeta } from '../../seo';
 import ServicePage, { type ServiceContent } from '../../services/ServicePage';
 
-const title = 'BizChat | WhatsApp Automation and Chatbot for Business';
-const description = 'BizChat automates WhatsApp lead replies, follow-ups, payment reminders, support and broadcasts, and connects every conversation to your CRM or sheets.';
+const title = 'WhatsApp AI Chatbot for Indian SMEs | BizChat by Bizgenix AI';
+const description = 'BizChat is a WhatsApp AI chatbot for Indian SMEs: lead replies, follow-ups, payment reminders and support, linked to your CRM. ₹50,000 a year + GST.';
 
 export const metadata: Metadata = pageMeta({ title, description, path: '/products/bizchat' });
 
@@ -16,8 +16,8 @@ const content: ServiceContent = {
     name: 'Products',
     href: '/products',
   },
-  h1: 'WhatsApp automation that turns every conversation into a tracked action.',
-  lead: 'BizChat helps organisations automate customer communication, lead follow-ups, reminders, support conversations and internal notifications through WhatsApp. It connects messaging with business workflows, so a conversation leads to an owner, a status and a next step.',
+  h1: 'WhatsApp AI chatbot for Indian SMEs that turns chats into tracked actions.',
+  lead: 'BizChat by Bizgenix AI is a WhatsApp AI chatbot for Indian SMEs that replies to leads, follows up, sends payment reminders and handles routine support. The software is ₹50,000 a year + GST; WhatsApp messaging charges are billed separately. It connects messaging with business workflows, so a conversation leads to an owner, a status and a next step.',
   primaryCta: 'Discuss your WhatsApp workflow',
   secondaryCta: {
     label: 'See WhatsApp automation case studies',

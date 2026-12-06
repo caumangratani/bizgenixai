@@ -1,3 +1,15 @@
+# 6 December 2026 (Claude, SEO manager thread) — release 10: answer-first openings for the questions AI engines lose
+
+Why: Grok's AI answer test of 6 Dec 2026 (10 buyer questions in ChatGPT, Gemini and Perplexity) named Bizgenix AI in 3 of 30 answers, only on Ahmedabad questions. The national pages exist but open with mood lines, so engines quote other firms. Umang, 6 Dec: Claude is SEO manager with full permission.
+
+- Title, meta description, H1 and first sentences now answer the buyer question on `/ai-consulting` ("AI consulting company for SMEs in India"), `/corporate-ai-training`, `/ai-trainer-india` ("corporate AI trainer in India"), `/custom-solutions` ("custom AI solutions company in India"), `/products/ai-crm` ("AI CRM for Indian businesses"), `/products/bizchat` ("WhatsApp AI chatbot for Indian SMEs") and `/products/voice-ai` ("voice AI agent in Gujarati, Hindi and English"). Numbers and prices only from FACTS.md and the existing page FAQs (110+ / 60+ / 20+, 2,100+ trained in two years, ₹1,40,000, ₹1,700 / ₹1,300, ₹50,000, ₹1,20,000, all + GST).
+- `/custom-solutions`: visible FAQ (6 questions) plus Service and FAQPage JSON-LD; the page had only the site-wide Organization schema.
+- Home page: the H1 text appeared twice in the HTML (screen-reader copy plus typed copy). Now once, with `aria-label`.
+- Redirects (301) to `/products/voice-ai` from `/products/voice` (404 in Grok's audit), `/products/ai-voice`, `/products/voice-agent`, `/voice`, `/voice-ai`.
+- New guide `/guides/gujarati-voice-ai-agent` (`app/guides/voice.ts`): no engine named us for "Gujarati voice AI agent". Linked from `/products/voice-ai`; added to `llms.txt`. Sitemap `SITE_UPDATED` 2026-12-06.
+- Not added on purpose: new "how to choose an AI consultant" and "how to choose corporate AI training" guides, because `/guides/how-to-choose-an-ai-consultant-india` and `/guides/evaluate-corporate-ai-training` already exist (no duplicate pages).
+- After deploy: run `node scripts/indexnow.mjs`, request indexing for the 8 pages in Search Console, and rerun the same 10-question AI test in 2 to 3 weeks.
+
 # 23 November 2026 (Claude) — audit fixes and new pages
 
 - Removed `app/loading.tsx` (+ css): the root loading fallback wrapped every page body in a hidden `S:0` block with "Preparing your next view" in raw HTML. Do not re-add a root loading file.

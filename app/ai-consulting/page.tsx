@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import { pageMeta } from '../seo';
 import ServicePage, { type ServiceContent } from '../services/ServicePage';
 
-const title = 'AI Consulting Services for Business Owners | Bizgenix AI';
-const description = 'AI consulting in Ahmedabad and across India with Dr CA Umang Ratani and Bizgenix AI: assess use cases, compare products and custom builds, and plan implementation.';
+const title = 'AI Consulting Company for SMEs in India | Bizgenix AI';
+const description = 'Bizgenix AI is an AI consulting and build company for Indian SMEs. 110+ AI solutions built for 60+ organisations in 20+ industries. Plan, pilot and build.';
 
 export const metadata: Metadata = pageMeta({ title, description, path: '/ai-consulting' });
 
@@ -11,8 +11,8 @@ const content: ServiceContent = {
   path: '/ai-consulting',
   eyebrow: 'AI Consulting',
   serviceType: 'AI consulting services',
-  h1: 'AI consulting for business owners, led by Dr CA Umang Ratani.',
-  lead: 'Bizgenix AI provides AI consulting, custom AI solutions and team training for businesses in India. Founder Dr CA Umang Ratani and the Bizgenix AI team help you define a useful workflow, assess data and integration requirements, and choose a product, a custom build or a focused pilot.',
+  h1: 'AI consulting company for Indian SMEs and owner-led businesses.',
+  lead: 'Bizgenix AI is an Ahmedabad AI consulting company that helps Indian SMEs pick the right AI use case, then builds and runs it. The team has built 110+ AI solutions and automations for 60+ organisations across 20+ industries. Founder Dr. CA Umang Ratani and the Bizgenix AI team help you define a useful workflow, check the data it needs, and choose a product, a custom build or a focused pilot.',
   primaryCta: 'Book a first conversation',
   whatTitle: 'What the engagement covers.',
   whatIntro: 'AI strategy and AI implementation for owner-led Indian businesses, led by Dr. CA Umang Ratani and delivered by the Bizgenix AI team.',

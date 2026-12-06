@@ -47,6 +47,12 @@ const nextConfig: NextConfig = {
       { source: '/blog/post/:path*', destination: '/blog', permanent: true },
       // Short names people type for products and local pages.
       { source: '/products/crm', destination: '/products/ai-crm', permanent: true },
+      // Guessed voice URLs (Search Console / Grok audit, 6 Dec 2026: /products/voice returned 404).
+      { source: '/products/voice', destination: '/products/voice-ai', permanent: true },
+      { source: '/products/ai-voice', destination: '/products/voice-ai', permanent: true },
+      { source: '/products/voice-agent', destination: '/products/voice-ai', permanent: true },
+      { source: '/voice', destination: '/products/voice-ai', permanent: true },
+      { source: '/voice-ai', destination: '/products/voice-ai', permanent: true },
       { source: '/products/whatsapp-automation', destination: '/products/bizchat', permanent: true },
       { source: '/ai-consulting-ahmedabad', destination: '/ai-consultant-ahmedabad', permanent: true },
       { source: '/industries', destination: '/#industries', permanent: false },

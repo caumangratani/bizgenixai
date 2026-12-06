@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import { pageMeta } from '../../seo';
 import ServicePage, { type ServiceContent } from '../../services/ServicePage';
 
-const title = 'AI CRM Software for Indian Sales Teams | Bizgenix AI CRM';
-const description = 'Evaluate Bizgenix AI CRM for lead ownership, sales stages and follow-up. Confirm supported lead sources, WhatsApp setup and pilot requirements in a demo.';
+const title = 'AI CRM for Indian Businesses | Bizgenix AI CRM';
+const description = 'Bizgenix AI CRM captures IndiaMART, Justdial, WhatsApp and ad leads, assigns an owner and drives follow-up. From ₹1,300 per user a month + GST.';
 
 export const metadata: Metadata = pageMeta({ title, description, path: '/products/ai-crm' });
 
@@ -13,8 +13,8 @@ const content: ServiceContent = {
   serviceType: 'Bizgenix AI CRM',
   schemaType: 'SoftwareApplication',
   parent: { name: 'Products', href: '/products' },
-  h1: 'AI CRM for lead ownership, sales stages and follow-up.',
-  lead: 'Leads arrive from ads, IndiaMART, Justdial, WhatsApp and email. Bizgenix AI CRM brings them into one workspace, scores them, assigns an owner and keeps the next action visible, so enquiries stop slipping between people and spreadsheets.',
+  h1: 'AI CRM for Indian businesses that sell through calls and WhatsApp.',
+  lead: 'Bizgenix AI CRM is an AI CRM for Indian businesses: leads from ads, IndiaMART, Justdial, WhatsApp and email come into one workspace, are scored and get an owner, and the next action stays visible. CRM-only plans are ₹1,700 per user a month + GST, or ₹1,300 on an annual term.',
   primaryCta: 'Book a free CRM demo',
   secondaryCta: { label: 'Download the brochure', href: '/resources/bizgenix-ai-crm-brochure' },
   whatTitle: 'What the CRM does.',

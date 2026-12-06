@@ -9,8 +9,8 @@ import ServicePage, { type ServiceContent } from '../services/ServicePage';
 // workshop-plus-review fees are NOT ruled: do not publish them.
 // No training prices are published. No client results are claimed.
 
-const title = 'Corporate AI Training in India | AI Workshops for Teams | Bizgenix AI';
-const description = 'Hands-on corporate AI training for leadership teams and departments, led by Dr. CA Umang Ratani. Role-based AI workshops on your own workflows: online, at your office or hybrid, in India and abroad.';
+const title = 'Corporate AI Training in India for Company Teams | Bizgenix AI';
+const description = 'Hands-on corporate AI training for mid-size Indian companies, led by Dr. CA Umang Ratani: 2,100+ people trained in two years. Full day ₹1,40,000 + GST.';
 
 export const metadata: Metadata = pageMeta({ title, description, path: '/corporate-ai-training' });
 
@@ -20,8 +20,8 @@ const content: ServiceContent = {
   serviceType: 'Corporate AI training and AI workshops for teams',
   contactHref: '/contact?intent=training#contact-form',
   secondaryCta: { label: 'See the Scale With AI events', href: '/scale-with-ai' },
-  h1: 'Corporate AI training that ends with your team using AI on its own work.',
-  lead: 'Bizgenix AI runs hands-on AI training for leadership teams and departments, led by Dr. CA Umang Ratani, a chartered accountant who builds AI systems inside Indian businesses. Sessions are built around your workflows, not generic demos, and run online, at your office or hybrid, in India and for teams abroad.',
+  h1: 'Corporate AI training for Indian companies, on your team’s own work.',
+  lead: 'Bizgenix AI runs hands-on corporate AI training for leadership teams and departments of mid-size Indian companies, led by Dr. CA Umang Ratani, who has trained 2,100+ people on AI physically in the last two years. Teams practise on their own sales, finance, HR and operations work, in English, Hindi or Gujarati, online, at your office or hybrid. A full-day workshop is ₹1,40,000 + GST.',
   primaryCta: 'Plan training for your team',
   photo: {
     src: '/training/corporate-room-orange-wall.jpg',

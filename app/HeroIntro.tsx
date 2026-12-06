@@ -60,9 +60,8 @@ export default function HeroIntro() {
   return (
     <div className={styles.root}>
       <noscript><style>{`.${styles.untyped}{visibility:visible!important}.${styles.caret}{display:none!important}`}</style></noscript>
-      <h1>
-        <span className={styles.srOnly}>{headline.join(' ')}</span>
-        <span aria-hidden="true">
+      <h1 aria-label={headline.join(' ').trim()}>
+        <span>
           <TypedText text={headline[0]} count={visibleCharacters} cursor={typingHeading && visibleCharacters < headline[0].length} /><br />
           <TypedText text={headline[1]} count={visibleCharacters - headline[0].length} cursor={typingHeading && visibleCharacters >= headline[0].length} />
         </span>
