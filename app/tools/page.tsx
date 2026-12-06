@@ -9,9 +9,12 @@ import styles from '../services/service.module.css';
 // Add a tool here when its page ships.
 const path = '/tools';
 const title = 'Free Business Tools for Owners: Scorecards and Calculators | Bizgenix AI';
-const description = 'Free tools for business owners from Bizgenix AI: the 5-Leak Score and a working capital calculator for Tally users. No sign-up. We do not store your answers.';
+const description = 'Free tools for business owners from Bizgenix AI: the 4 PM AI Owner Toolkit, the 5-Leak Score and a working capital calculator. No sign-up. We do not store your answers.';
 
 export const metadata: Metadata = pageMeta({ title, description, path });
+
+// The toolkit lives on its own subdomain today. Switch this to /4pm/ once that copy is live (Umang, 6 Dec 2026).
+const toolkit = { name: 'The 4 PM AI Owner Toolkit', text: 'Free tools and ready AI jobs for the work that eats an owner\'s week: payment follow-ups, customer replies, SOPs and hiring. No sign-up. Each result shows what a person still needs to check.', href: 'https://4pmaiowner.bizgenix.ai/' };
 
 const tools = [
   { name: 'The 5-Leak Score', time: '10 minutes', text: 'Score five leaks from 0 to 2: after-hours enquiries, follow-ups, cash collection, visibility of numbers and owner approvals. See which one to fix first.', href: '/tools/five-leak-score' },
@@ -22,7 +25,7 @@ const jsonLd = {
   '@context': 'https://schema.org',
   '@graph': [
     { '@type': 'CollectionPage', name: title, description, url: `${SITE_URL}${path}`, about: { '@id': `${SITE_URL}/#organization` } },
-    { '@type': 'ItemList', itemListElement: tools.map((tool, index) => ({ '@type': 'ListItem', position: index + 1, name: tool.name, url: `${SITE_URL}${tool.href}` })) },
+    { '@type': 'ItemList', itemListElement: [toolkit, ...tools].map((tool, index) => ({ '@type': 'ListItem', position: index + 1, name: tool.name, url: tool.href.startsWith('http') ? tool.href : `${SITE_URL}${tool.href}` })) },
     { '@type': 'BreadcrumbList', itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
       { '@type': 'ListItem', position: 2, name: 'Free tools', item: `${SITE_URL}${path}` },
@@ -44,6 +47,12 @@ export default function ToolsPage() {
       </header>
       <section className={styles.section} aria-label="Tools">
         <div className={styles.container}>
+          <article className={styles.card} style={{ marginBottom: 22 }}>
+            <span className={styles.cardIndex}>Start here</span>
+            <h2 style={{ fontSize: 26, lineHeight: 1.2, fontWeight: 500, marginBottom: 12 }}>{toolkit.name}</h2>
+            <p style={{ maxWidth: 720 }}>{toolkit.text}</p>
+            <p style={{ marginTop: 16 }}><a href={toolkit.href} style={{ fontWeight: 600, textDecoration: 'underline' }}>Open the toolkit <span aria-hidden="true">→</span></a></p>
+          </article>
           <div className={styles.grid}>{tools.map(tool => <article className={styles.card} key={tool.href}>
             <span className={styles.cardIndex}>{tool.time}</span>
             <h2 style={{ fontSize: 22, lineHeight: 1.25, fontWeight: 500, marginBottom: 12 }}>{tool.name}</h2>
