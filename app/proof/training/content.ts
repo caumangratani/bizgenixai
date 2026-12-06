@@ -17,7 +17,7 @@ export const events: EventItem[] = [
 
 export const corporate: Session[] = [
   { tag: 'Leadership team', org: 'SJ Sangath Group', place: 'GIFT City · 18 February 2026', text: 'Level 2 session with the MD and the leadership team.', youtube: 'gWMdvgxzlRo', videoTitle: 'Corporate AI Training for Leadership Team, SJ Sangath Group, GIFT City, February 2026', instagram: ig('reel/DU5bej9iIg_') },
-  { tag: 'Management', org: 'Lilac Insights', place: 'Navi Mumbai · 2 June 2026', text: 'Management training on using AI in day-to-day work.', photo: { src: '/corporate-training/lialac-insight-group.png', alt: 'Team at Lilac Insights after the AI training in Navi Mumbai, 2 June 2026', pos: 'center 30%' }, instagram: ig('reel/DZAmbCuyyzV') },
+  { tag: 'Management', org: 'Lialac Insight', place: 'Navi Mumbai · 2 June 2026', text: 'Management training on using AI in day-to-day work.', photo: { src: '/corporate-training/lialac-insight-group.png', alt: 'Team at Lialac Insight after the AI training in Navi Mumbai, 2 June 2026', pos: 'center 30%' }, instagram: ig('reel/DZAmbCuyyzV') },
   { tag: 'Company-wide', org: 'Precihole Group', place: 'Posted 18 October 2026', text: 'AI training for 100+ people across the group.', instagram: ig('reel/Den_74aN1S5') },
   { tag: 'Retail team', org: 'Kalamandir Jewellers', place: 'Surat · 19 September 2026', text: 'AI training for 150 people.', instagram: ig('p/DdeJ5YnFAu9') },
 ];
@@ -27,7 +27,7 @@ export const associations: Session[] = [
   { tag: 'Retail', org: 'RAI with CMAI', place: 'JW Marriott Mumbai Sahar · 23 September 2026', text: 'ReTechCon 2026 masterclass on AI for MSMEs, Retailers Association of India with CMAI.', youtube: 'Z85WdZrzRRA', videoTitle: 'MSME AI Training at ReTechCon 2026, Mumbai', instagram: ig('p/Ddx4gjpkzu3') },
   { tag: 'Business community', org: 'JITO Pune', place: 'Pune · 25–26 April 2026', text: 'Skillathon: a three-hour session for business leaders.', youtube: 'm68_ZVoNhD4', videoTitle: 'AI Training for Business Leaders, JITO Pune, April 2026', instagram: ig('reel/DXl81oxCDp9') },
   { tag: 'Business network', org: 'BNI Ahmedabad, Vinci chapter', place: 'Ahmedabad · 26 February 2026', text: 'AI for business talk to the chapter.', youtube: '1FexSCTJxVY', videoTitle: 'AI for Business Talk at BNI Vinci, Ahmedabad, February 2026', instagram: ig('reel/DVNXbtGCKtG') },
-  { tag: 'Trade body', org: 'AI Summit, Gurugram', place: 'Gurugram · 7 September 2026', text: 'With RAI and CMAI, hosted by Gurgaon Vyapar Mandal.', photo: { src: '/corporate-training/amog-group.png', alt: 'Umang Ratani on stage at the AI Summit in Gurugram, 7 September 2026', pos: 'center 88%' }, instagram: ig('p/DdeJ5YnFAu9') },
+  { tag: 'Trade body', org: 'AI Summit, Gurugram', place: 'Gurugram · 7 September 2026', text: 'With RAI and CMAI, hosted by Gurgaon Vyapar Mandal.', photo: { src: '/corporate-training/amog-group.png', alt: 'Dr. CA Umang Ratani on stage at the AI Summit in Gurugram, 7 September 2026', pos: 'center 88%' }, instagram: ig('p/DdeJ5YnFAu9') },
 ];
 
 // Past sessions, stated plainly. No logo, no partner wording.
@@ -48,5 +48,5 @@ export const voiceReels = [
   { title: 'Ahmedabad participants', place: 'Ahmedabad · 10 January 2026', href: ig('reel/DT9_qntD97D') },
 ];
 
-export const clientNames = ['CMAI', 'RAI (ReTechCon)', 'Precihole', 'Kalamandir Jewellers', 'SJ Sangath Group', 'Lilac Insights', 'JITO Pune', 'Amog Group', 'BNI Ahmedabad', 'Gurgaon Vyapar Mandal'];
+export const clientNames = ['CMAI', 'RAI (ReTechCon)', 'Precihole', 'Kalamandir Jewellers', 'SJ Sangath Group', 'Lialac Insight', 'JITO Pune', 'Amog Group', 'BNI Ahmedabad', 'Gurgaon Vyapar Mandal'];
 export const cities = 'Ahmedabad · Surat · Mumbai · Vadodara · Pune · Gurugram · GIFT City · Navi Mumbai';

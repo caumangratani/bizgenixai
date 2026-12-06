@@ -69,7 +69,7 @@ export default function ProofSolutionsPage() {
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img className={`${p.container} ${p.printOnly}`} src="/bizgenixlogo.webp" alt="Bizgenix AI" style={{ width: 150, margin: '0 0 12px' }} loading="lazy" />
       <header className={p.hero} id="proof-hero">
-        <Image src="/people/umang-ratani-teaching-ahmedabad-2026.jpg" alt="Umang Ratani, founder of Bizgenix AI, presenting on stage in Ahmedabad in 2026" width={1600} height={1066} sizes="100vw" priority style={{ objectPosition: 'center 25%' }} />
+        <Image src="/people/umang-ratani-teaching-ahmedabad-2026.jpg" alt="Dr. CA Umang Ratani, founder of Bizgenix AI, presenting on stage in Ahmedabad in 2026" width={1600} height={1066} sizes="100vw" priority style={{ objectPosition: 'center 25%' }} />
         <div className={`${p.container} ${p.heroInner}`}>
           <p className={p.crumb}><Link href="/proof">Proof of work</Link> · Solutions</p>
           <h1>The AI we have built, running inside real businesses.</h1>

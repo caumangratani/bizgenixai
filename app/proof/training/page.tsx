@@ -19,8 +19,8 @@ const description = 'AI workshops Bizgenix AI has delivered, with the video from
 export const metadata: Metadata = pageMeta({ title, description, path });
 
 const faqs = [
-  { q: 'How many people has Bizgenix AI trained on AI?', a: 'Our founder, Umang Ratani, has trained 2,100+ people on AI physically in the last two years, in corporate sessions, industry forums and our own Scale With AI events.' },
-  { q: 'Which companies and associations has Bizgenix AI trained?', a: 'Corporate sessions include SJ Sangath Group at GIFT City, Lilac Insights in Navi Mumbai, Precihole Group and Kalamandir Jewellers in Surat. Association sessions include CMAI in Mumbai for 600+ apparel professionals, the ReTechCon 2026 masterclass with the Retailers Association of India and CMAI, the AI Summit in Gurugram, JITO Pune and BNI Ahmedabad.' },
+  { q: 'How many people has Bizgenix AI trained on AI?', a: 'Our founder, Dr. CA Umang Ratani, has trained 2,100+ people on AI physically in the last two years, in corporate sessions, industry forums and our own Scale With AI events.' },
+  { q: 'Which companies and associations has Bizgenix AI trained?', a: 'Corporate sessions include SJ Sangath Group at GIFT City, Lialac Insight in Navi Mumbai, Precihole Group and Kalamandir Jewellers in Surat. Association sessions include CMAI in Mumbai for 600+ apparel professionals, the ReTechCon 2026 masterclass with the Retailers Association of India and CMAI, the AI Summit in Gurugram, JITO Pune and BNI Ahmedabad.' },
   { q: 'Where have the Scale With AI events been held?', a: 'In Ahmedabad (10 January and 31 October 2026), Surat (28 February 2026), Mumbai (2 May 2026) and Vadodara (22 August 2026).' },
   { q: 'Can I see what participants said?', a: 'Yes. The page has videos of participants speaking on camera after the workshops in Ahmedabad, Surat, Mumbai and Vadodara.' },
   { q: 'Can the training be run at our office?', a: 'Yes. Corporate workshops are run at your office, on your team\'s own work, in English, Hindi or Gujarati.' },
@@ -86,7 +86,7 @@ export default function ProofTrainingPage() {
         <div className={`${p.container} ${p.heroInner}`}>
           <p className={p.crumb}><Link href="/proof">Proof of work</Link> · Training</p>
           <h1>Real rooms. Named teams. Every session on video.</h1>
-          <p className={p.sub}>2,100+ people trained on AI in person in two years, led by Umang Ratani, founder of Bizgenix AI.</p>
+          <p className={p.sub}>2,100+ people trained on AI in person in two years, led by Dr. CA Umang Ratani, founder of Bizgenix AI.</p>
           <div className={p.actions}>
             <Link className={p.btn} href="/contact?intent=training#contact-form">Plan training for your team <span aria-hidden="true">→</span></Link>
             <a className={p.btnGhost} href="https://wa.me/918780671906" target="_blank" rel="noopener noreferrer">WhatsApp us</a>
