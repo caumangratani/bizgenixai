@@ -2,6 +2,7 @@
 
 - New `/tools` (`app/tools/page.tsx`): `/tools` returned 404 while two tool pages sit under it (toolkit review, 6 Dec). Lists the 5-Leak Score and Where Is My Money Stuck. CollectionPage, ItemList and BreadcrumbList JSON-LD. Sitemap 0.7.
 - Features the 4 PM AI Owner Toolkit, linked to `https://4pmaiowner.bizgenix.ai/` for now. Switch the link to `/4pm/` once that copy is live, and then add the grouped tool lists from `4pm-change-list-2026-12-06.md` part 4.
+- Footer (Free resources): new link "Free AI Tools & 4 PM AI Owner Toolkit" to `/tools`, which features the toolkit. Point it at `/4pm/` once that copy is live.
 - When PR 2 merges, add `/tools/ai-readiness-score` to the `tools` array.
 
 # 6 December 2026 (Claude, SEO manager thread) — release 10: answer-first openings for the questions AI engines lose
