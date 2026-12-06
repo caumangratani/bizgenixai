@@ -8,6 +8,7 @@ import { tallyFinanceGuides } from './tally-finance';
 import { globalGuides } from './global';
 import { trainingGuides } from './training';
 import { misGuides } from './mis';
+import { voiceGuides } from './voice';
 
 export type Guide = {
   slug: string;
@@ -727,3 +728,5 @@ guides.push(...globalGuides);
 guides.push(...trainingGuides);
 // MIS reporting cluster (Claude). Generated from markdown: see the note at the top of ./mis.ts.
 guides.push(...misGuides);
+// Voice AI guides (Claude, 6 Dec 2026).
+guides.push(...voiceGuides);

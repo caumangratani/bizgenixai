@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { pageMeta } from '../seo';
+import { pageMeta, SITE_URL } from '../seo';
 import Hero from './Hero';
 import WhyCustomSolutions from './WhyCustomSolutions';
 import ContactSection from '../ContactSection';
@@ -9,8 +9,8 @@ import CapabilityReveal from './CapabilityReveal';
 import ProductDifference from '../products/ProductDifference';
 import styles from './page.module.css';
 
-const title = 'Custom AI Development Company in India | Bizgenix AI';
-const description = 'Bizgenix AI builds custom AI applications, CRM, ERP, enterprise web and mobile platforms, business intelligence, integrations and workflow automation around your business.';
+const title = 'Custom AI Solutions Company in India | Bizgenix AI';
+const description = 'Bizgenix AI builds custom AI agents, CRM, ERP, dashboards and workflow automation for Indian businesses. 110+ AI solutions built for 60+ organisations.';
 
 export const metadata: Metadata = pageMeta({ title, description, path: '/custom-solutions' });
 
@@ -24,6 +24,36 @@ const capabilities = [
   { title: 'System Integrations', tag: 'CONNECTED SYSTEMS', build: 'CRM, ERP, Tally, WhatsApp, APIs and internal tools', outcome: 'Connected workflows and reduced duplication', symbol: '⇄' },
   { title: 'Automation Solutions', tag: 'EVERYDAY EFFICIENCY', build: 'Workflow, approval, reminder and data-processing automation', outcome: 'Lower manual effort and faster execution', symbol: '↗' },
 ];
+
+const faqs = [
+  { q: 'How much does a custom AI solution cost?', a: 'Every custom build is quoted after a scoping call, because cost depends on the workflows, the systems we connect to and the number of users. The proposal separates the build from recurring usage costs such as AI model or WhatsApp charges, and from maintenance.' },
+  { q: 'How long does it take to see something working?', a: 'A working prototype is usually ready in 7 to 10 working days once the workflow, data and access are agreed. The full rollout is planned in the written scope.' },
+  { q: 'Do you work with businesses outside Ahmedabad?', a: 'Yes. Our office is in Ahmedabad and we work with businesses across India, and with overseas clients remotely.' },
+  { q: 'What kinds of businesses do you build for?', a: 'Bizgenix AI has built 110+ AI solutions for 60+ organisations across 20+ industries, including textile, manufacturing, real estate and construction, distribution and professional services.' },
+  { q: 'Should we buy a ready-made product or build custom?', a: 'Start with a product when your process matches it. Build custom when your process is your edge, or when several systems must work together. Bizgenix AI offers both, so we can tell you which fits.' },
+  { q: 'What should we bring to the first call?', a: 'The one process that costs you the most time or money today, who does it, the software it touches, and anonymised examples of the inputs and expected outputs.' },
+];
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Service',
+      '@id': `${SITE_URL}/custom-solutions#service`,
+      name: 'Custom AI solutions',
+      serviceType: 'Custom AI development',
+      provider: { '@id': `${SITE_URL}/#organization` },
+      areaServed: { '@type': 'Country', name: 'India' },
+      url: `${SITE_URL}/custom-solutions`,
+      description: description,
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': `${SITE_URL}/custom-solutions#faq`,
+      mainEntity: faqs.map(({ q, a }) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+    },
+  ],
+};
 
 export default function CustomSolutionsPage() {
   return <div className={styles.page} id="top">
@@ -53,8 +83,17 @@ export default function CustomSolutionsPage() {
           </div>
         </div>
       </section>
+      <section className={styles.capabilities} id="faq" aria-labelledby="custom-faq-title">
+        <div className={styles.container}>
+          <div className={styles.capabilitiesHeader}><div><p className={styles.eyebrow}>QUESTIONS OWNERS ASK</p><h2 id="custom-faq-title">Custom AI solutions:<br /><em>common questions.</em></h2></div></div>
+          <div className={styles.capabilityGrid}>
+            {faqs.map(({ q, a }) => <article className={styles.capability} key={q}><h3>{q}</h3><p className={styles.build}>{a}</p></article>)}
+          </div>
+        </div>
+      </section>
       <ProductDifference />
       <ContactSection homeHref="/" />
     </main>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
   </div>;
 }

@@ -91,6 +91,7 @@ Answer-first guides by the Bizgenix AI team. Each opens with a short answer.
 - [MIS report in Tally: format, reports to use and what to read](https://bizgenix.ai/guides/mis-report-in-tally)
 - [Virtual CFO: what it is, what it does and when software helps](https://bizgenix.ai/guides/virtual-cfo)
 - [WhatsApp automation for business: what you can automate and what it takes](https://bizgenix.ai/guides/whatsapp-automation-for-business)
+- [Gujarati voice AI agent: what it can do, what it costs and how to test one](https://bizgenix.ai/guides/gujarati-voice-ai-agent)
 - [All guides](https://bizgenix.ai/guides)
 
 ## Clients outside India

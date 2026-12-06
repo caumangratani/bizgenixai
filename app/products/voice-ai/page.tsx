@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { pageMeta } from '../../seo';
 import ServicePage, { type ServiceContent } from '../../services/ServicePage';
 
-const title = 'Voice AI for Business | AI Voice Bot for Sales and Support Calls';
+const title = 'Voice AI Agent in Gujarati, Hindi and English | Bizgenix AI';
 const description = 'Bizgenix AI Voice Agent answers and makes customer calls in Hindi, Gujarati and English, qualifies leads, books visits and updates your CRM. Schedule a live demo.';
 
 export const metadata: Metadata = pageMeta({ title, description, path: '/products/voice-ai' });
@@ -16,8 +16,8 @@ const content: ServiceContent = {
     name: 'Products',
     href: '/products',
   },
-  h1: 'Voice AI that talks to your customers and records what happens next.',
-  lead: 'Voice AI helps a business handle large volumes of inbound and outbound calls without depending entirely on a manual calling team. It speaks with customers, understands the response, captures the information you need and triggers the next business action.',
+  h1: 'Voice AI agent in Gujarati, Hindi and English for Indian businesses.',
+  lead: 'The Bizgenix AI Voice Agent answers and makes customer calls in Gujarati, Hindi and English, for customer support, lead follow-up and payment reminders. The annual subscription is ₹1,20,000 + GST, with talk time and number rental billed separately. It handles large volumes of inbound and outbound calls without depending entirely on a manual calling team. It speaks with customers, understands the response, captures the information you need and triggers the next business action.',
   primaryCta: 'Schedule a live demo',
   secondaryCta: { label: 'Download the brochure', href: '/resources/ai-voice-agent-brochure' },
   whatTitle: 'What Voice AI does.',
@@ -61,6 +61,7 @@ const content: ServiceContent = {
   ],
   related: [
     { label: 'Open Voice AI', href: 'https://voice.bizgenix.ai/' },
+    { label: 'Guide: Gujarati voice AI agent, cost and a 50-call test', href: '/guides/gujarati-voice-ai-agent' },
     { label: 'Compare CRM, WhatsApp and voice automation costs', href: '/guides/compare-ai-sales-automation-costs' },
     { label: 'All products', href: '/products' },
     { label: 'Bizgenix AI CRM', href: '/products/ai-crm' },

@@ -7,7 +7,7 @@ import ServicePage, { type ServiceContent } from '../services/ServicePage';
 // Rules: national brand, no city in the title or H1 (House Rules 26). No "best", "top" or "number 1".
 // Only engagements listed in FACTS.md are named. No client quotes until Umang supplies permitted ones.
 
-const title = 'AI Trainer in India: Dr. CA Umang Ratani | Bizgenix AI';
+const title = 'Corporate AI Trainer in India: Dr. CA Umang Ratani | Bizgenix AI';
 const description = 'Dr. CA Umang Ratani has trained 2,100+ people on AI physically in the last two years. Hands-on AI training for owners and teams across India.';
 
 export const metadata: Metadata = pageMeta({ title, description, path: '/ai-trainer-india' });
@@ -16,8 +16,8 @@ const content: ServiceContent = {
   path: '/ai-trainer-india',
   eyebrow: 'AI Trainer in India',
   serviceType: 'AI training for business owners and company teams',
-  h1: 'AI trainer in India for business owners and company teams.',
-  lead: 'Dr. CA Umang Ratani is an AI trainer and business consultant who works with companies across India, and the founder and CEO of Bizgenix AI. He has trained 2,100+ people on AI physically in the last two years, in company training rooms, at industry associations and through the Scale With AI workshops. Sessions are hands-on, built on the participants’ own work, and run in English, Hindi or Gujarati.',
+  h1: 'Corporate AI trainer in India for business owners and company teams.',
+  lead: 'Dr. CA Umang Ratani is a corporate AI trainer in India and the founder and CEO of Bizgenix AI, the AI company that builds the systems he teaches. He has trained 2,100+ people on AI physically in the last two years, in company training rooms, at industry associations and through the Scale With AI workshops. Sessions are hands-on, built on the participants’ own work, and run in English, Hindi or Gujarati.',
   primaryCta: 'Plan training for your team',
   contactHref: '/contact?intent=training#contact-form',
   secondaryCta: { label: 'Watch him teach', href: '/videos' },
