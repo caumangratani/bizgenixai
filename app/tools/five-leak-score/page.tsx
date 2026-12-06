@@ -48,6 +48,7 @@ const content: ServiceContent = {
     { q: 'Do I need AI to fix a leak?', a: 'Not at first. Write down the process and the rule, and make one person the owner of it. AI then takes over the repeat work, such as first replies, reminders and checks against the rule.' },
   ],
   related: [
+    { label: 'AI readiness score (free tool)', href: '/tools/ai-readiness-score' },
     { label: 'Where is my money stuck? (free calculator)', href: '/tools/where-is-my-money-stuck' },
     { label: 'AI automation', href: '/ai-automation' },
     { label: 'Growth Intelligence for Tally', href: '/products/growth-intelligence' },

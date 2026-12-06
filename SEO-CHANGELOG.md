@@ -1,3 +1,15 @@
+# 6 December 2026 (Claude, SEO manager thread) — release 11: India, Gujarat and Ahmedabad pages, and a third free tool
+
+Why: Umang, 6 Dec 2026: build pages for India, Ahmedabad and Gujarat, and more tools like the ones that brought enquiries. Each page has its own content (no city-swapped copies), and no client is claimed in a city unless a published case study or the training page already says so.
+
+- New `/ai-solutions-company-india`: hub for "AI solutions company in India" with the three routes (products, custom, training) and the published product prices.
+- New `/ai-solutions-company-gujarat`: Gujarati, Hindi and English; example workflows by industry, labelled as examples and not client results.
+- New `/corporate-ai-training-gujarat`: in-house training at the client's unit; full day ₹1,40,000 + GST (half-day fees are still not ruled, so not published).
+- New `/ai-automation-ahmedabad`: automation focus, distinct from `/ai-consultant-ahmedabad` (consulting) and `/ai-automation` (India).
+- New free tool `/tools/ai-readiness-score` (eight checks, 0 to 2 each, out of 16; runs in the browser, nothing sent). WebApplication and FAQPage schema.
+- Sitemap (5 URLs), footer (2 links), `llms.txt` (5 lines) and related links on six existing pages.
+- After deploy: `node scripts/indexnow.mjs` and request indexing for the 5 new URLs.
+
 # 6 December 2026 (Claude, SEO manager thread) — release 10: answer-first openings for the questions AI engines lose
 
 Why: Grok's AI answer test of 6 Dec 2026 (10 buyer questions in ChatGPT, Gemini and Perplexity) named Bizgenix AI in 3 of 30 answers, only on Ahmedabad questions. The national pages exist but open with mood lines, so engines quote other firms. Umang, 6 Dec: Claude is SEO manager with full permission.

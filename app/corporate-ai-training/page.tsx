@@ -83,6 +83,7 @@ const content: ServiceContent = {
     { q: 'What happens after the training?', a: 'Each team keeps its prompt library and a ranked list of automation opportunities. If you want those built, Bizgenix AI can scope and build them as a separate project.' },
   ],
   related: [
+    { label: 'Corporate AI training in Gujarat', href: '/corporate-ai-training-gujarat' },
     { label: 'Scale With AI events and programme', href: '/scale-with-ai' },
     { label: 'How to plan corporate AI training', href: '/guides/corporate-ai-training-plan' },
     { label: 'One-day AI workshop for business owners', href: '/guides/one-day-ai-workshop-for-business-owners' },

@@ -1,0 +1,27 @@
+.tool{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:40px;align-items:start}
+.leaks{display:flex;flex-direction:column;gap:18px}
+.leak{border:1px solid #d7e9db;border-radius:16px;padding:22px 24px;background:#fbfdfb;margin:0;min-width:0}
+.leak legend{font-size:20px;font-weight:600;padding:0 8px}
+.leak legend span{display:block;font:700 12px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#25663F;margin-bottom:2px}
+.leak p{font-size:15px;line-height:1.6;margin:6px 0}
+.test{color:#222}
+.options{display:grid;gap:8px;margin-top:12px}
+.options label{display:flex;align-items:center;gap:12px;border:1px solid #b9d9c0;border-radius:10px;padding:10px 14px;background:#fff;cursor:pointer;font-size:14px;line-height:1.4}
+.options label.on{border-color:#25663F;background:#f3faf4;box-shadow:inset 0 0 0 1px #25663F}
+.options input{accent-color:#25663F;width:18px;height:18px;flex:none}
+.options b{font-size:18px;min-width:14px}
+.results{position:sticky;top:96px;border:1px solid #5AAA6C;border-radius:16px;padding:26px;background:#f3faf4;min-height:200px}
+.results h2{font-size:24px;font-weight:500;margin:0 0 16px}
+.empty{font-size:16px;line-height:1.6}
+.big,.first{display:flex;flex-direction:column;gap:6px;padding:18px;border-radius:12px;background:#fff;margin-bottom:16px}
+.big span,.first span{font-size:13px;color:#333}
+.big strong{font-size:clamp(32px,5vw,46px);font-weight:600;letter-spacing:-.02em}
+.big small{font-size:15px;line-height:1.5;color:#222}
+.first strong{font-size:20px;font-weight:600}
+.first p{font-size:15px;line-height:1.6;margin:0}
+.first ul{margin:6px 0 0;padding-left:20px;line-height:1.8;font-size:15px}
+.cta{border-top:1px solid #b9d9c0;padding-top:16px}
+.cta p{font-size:15px;line-height:1.6;margin:0 0 12px}
+.button{display:inline-flex;align-items:center;min-height:48px;border-radius:99px;padding:12px 22px;background:#5AAA6C;color:#000;font:700 14px Arial,sans-serif;text-decoration:none}
+.button:hover{background:#000;color:#fff}
+@media (max-width:900px){.tool{grid-template-columns:1fr}.results{position:static}}
