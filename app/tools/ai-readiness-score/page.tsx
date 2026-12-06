@@ -42,7 +42,7 @@ const content: ServiceContent = {
   faqs: [
     { q: 'How do I know if my business is ready for AI?', a: 'You are ready when you can name one costly problem, the process for it is written down, the data is in one place, and one person will own the project. This score checks those four, plus team skills, data rules, measurement and budget.' },
     { q: 'What is an AI readiness assessment?', a: 'It is a short check of whether a business has what an AI project needs before money is spent: a clear problem, a process, usable data, an owner, a trained team, rules for data and approvals, a way to measure and a budget.' },
-    { q: 'Is my score saved or sent anywhere?', a: 'No. The score runs in your browser. Nothing you choose leaves your device.' },
+    { q: 'Is my score saved or sent anywhere?', a: 'No. The score is worked out in your browser. We do not store or send your answers.' },
     { q: 'What is a good score?', a: '12 or more out of 16 means you can scope a build. 7 to 11 means start with a pilot or a ready product. 6 or less means fix the basics first.' },
     { q: 'We scored low. Should we wait?', a: 'Do not wait, but do not buy software yet either. Most low scores come from an unclear problem or scattered data, and both can be fixed in a few weeks without any AI.' },
     { q: 'Who made this tool?', a: 'Bizgenix AI, an AI solutions company in Ahmedabad that has built 110+ AI solutions and automations for 60+ organisations across 20+ industries. The eight checks are the ones the team applies before scoping a project.' },

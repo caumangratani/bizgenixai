@@ -3,7 +3,7 @@ import { useState } from 'react';
 import styles from './score.module.css';
 
 // AI readiness score (Claude, release 11, 6 Dec 2026). Eight checks, 0/1/2 each, total out of 16.
-// The checks are the same ones we apply before scoping a project. Runs in the browser. Nothing is stored or sent.
+// The checks are the same ones we apply before scoping a project. Runs in the browser. We do not store or send the answers; the container is masked from Clarity (data-clarity-mask).
 const CHECKS: { key: string; name: string; looks: string; fix: string; links: { label: string; href: string }[] }[] = [
   { key: 'problem', name: 'A clear problem', looks: 'Can you name one task where time, cash or customers are being lost, and roughly how much?', fix: 'Pick one workflow and put a number on it: hours a week, rupees overdue or enquiries missed. AI projects that start from “we should use AI” rarely finish.', links: [{ label: 'The 5-leak score', href: '/tools/five-leak-score' }, { label: 'AI consulting', href: '/ai-consulting' }] },
   { key: 'process', name: 'A written process', looks: 'Is the way this task is done written down, or does it live in one person’s head?', fix: 'Write the steps and the rules for the task on one page. AI makes a clear process faster. It does not repair an unclear one.', links: [{ label: 'AI automation', href: '/ai-automation' }] },
@@ -29,7 +29,7 @@ export default function Scorecard() {
     : total <= 11 ? 'Ready for a pilot. Start with one workflow or a ready product, and close your weakest gap alongside it.'
     : 'Ready to build. You have the problem, the data and the people. Scope the first project.';
   return (
-    <div className={styles.tool}>
+    <div className={styles.tool} data-clarity-mask="True">
       <div className={styles.leaks}>
         {CHECKS.map((c, i) => (
           <fieldset key={c.key} className={styles.leak}>
@@ -48,7 +48,7 @@ export default function Scorecard() {
       </div>
       <div className={styles.results} aria-live="polite">
         <h2>Your AI readiness score</h2>
-        {!done ? <p className={styles.empty}>Answer all eight checks to see your total out of 16 and the gap to close first. Nothing you choose is stored or sent.</p> : (
+        {!done ? <p className={styles.empty}>Answer all eight checks to see your total out of 16 and the gap to close first. We do not store or send your answers.</p> : (
           <>
             <div className={styles.big}><span>Total</span><strong>{total} / 16</strong><small>{band}</small></div>
             <div className={styles.first}>
