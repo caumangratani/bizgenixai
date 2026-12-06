@@ -43,6 +43,8 @@ const content: ServiceContent = {
     { label: 'Bhaskar Silk Mills, Surat: textile operations and reporting', slug: 'bhaskar-silk-mills' },
     { label: 'Una Homes: AI-powered RA bill verification', slug: 'una-homes' },
     { label: 'Spectrum Dyes & Chemicals: a knowledge copilot with source-backed answers', slug: 'spectrum-dyes' },
+    { label: 'CMAI, Mumbai, 3 June 2026: AI session for 600+ apparel professionals', href: '/corporate-ai-training' },
+    { label: 'Scale With AI workshops in Ahmedabad, Surat, Mumbai and Vadodara', href: '/scale-with-ai' },
     { label: 'All 18 implementations', href: '/case-studies' },
   ],
   processTitle: 'How a project runs.',

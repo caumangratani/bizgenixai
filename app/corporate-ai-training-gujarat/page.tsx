@@ -42,8 +42,11 @@ const content: ServiceContent = {
   },
   press: true,
   proofTitle: 'Sessions our founder has led.',
-  proofIntro: 'A few of the rooms, from company days to industry forums.',
+  proofIntro: 'Rooms in Gujarat first: our workshops in Ahmedabad, Vadodara and Surat, then company days and industry forums.',
   proof: [
+    { label: 'Scale With AI, Ahmedabad, 31 October 2026, Hyatt Ahmedabad', href: '/scale-with-ai/ahmedabad-october-2026' },
+    { label: 'Scale With AI, Vadodara, 22 August 2026, Hyatt Place Vadodara', href: '/scale-with-ai/vadodara-august-2026' },
+    { label: 'Scale With AI, Surat, 28 February 2026', href: '/scale-with-ai/surat-february-2026' },
     { label: 'Corporate AI training: rooms we have trained in', href: '/corporate-ai-training' },
     { label: 'AI trainer in Ahmedabad', href: '/ai-trainer-ahmedabad' },
     { label: 'AI trainer in India: Dr. CA Umang Ratani', href: '/ai-trainer-india' },
