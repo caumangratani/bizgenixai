@@ -36,7 +36,7 @@ const content: ServiceContent = {
     { title: 'Creator of Scale With AI', text: 'Full-day AI workshops and a 12-module programme where owners and professionals build with AI on their own business. Held in Ahmedabad, Surat, Mumbai and Vadodara. He has trained 2,100+ people on AI physically in the last two years.' },
     { title: 'Growth Intelligence', text: 'The company’s flagship product: a Chief Value Officer for businesses on Tally that reads the books and tells the owner what needs attention this week.' },
     { title: 'Virtual CEO', text: 'The model he introduced: a CEO’s thinking for a company that cannot yet hire one. Used in 350+ companies since 2019, with 1,000+ businesses guided.' },
-    { title: 'Corporate trainer and speaker', text: 'TEDx speaker and trainer to 20,000+ people across his career, including 600+ apparel professionals at CMAI in Mumbai (June 2026) and the AI Summit in Gurugram (September 2026). Both sessions were covered in the press.' },
+    { title: 'Corporate trainer and speaker', text: 'TEDx speaker and trainer to 20,000+ people across his career, including 700+ apparel professionals at CMAI in Mumbai (June 2026) and the AI Summit in Gurugram (September 2026). Both sessions were covered in the press.' },
     { title: 'Author and mentor', text: 'Author of “Choose Success Today”, startup mentor, and creator of BCAP, a programme that trains other consultants in his method. Bizgenix AI is now his only company; his former firm, Biz Bridge Consulting Group, is closed.' },
   ],
   extra: {
