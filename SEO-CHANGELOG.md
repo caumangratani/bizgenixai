@@ -36,6 +36,19 @@ Why: Umang, 6 Dec 2026 via the SEO desk: name every workshop and client we have 
 - `ServicePage`: new optional `workshops` block (organisation, place, date, format, audience, real photo, optional link to a post or reel).
 - `/corporate-ai-training`: "Rooms we have trained in" becomes "Workshops delivered" with six named cards: CMAI Mumbai (3 June 2026, 600+), AI Summit with RAI and CMAI Gurugram (7 Sep 2026), SJ Sangath GIFT City, Lilac Insights, Kalamandir Jewellers Surat (150), JITO (300). Photos are the four already in `public/corporate-training/`. No new figures.
 - Still to add, waiting on Umang: reel links (mapping to confirm), photos for Kalamandir and JITO, Precihole and RAI ReTechCon cards (need date, city and audience from the hub), the home page "Trusted by" strip and logos.
+# 6 December 2026 (Claude, SEO manager thread) — proof sub-pages: /proof/training and /proof/solutions
+
+Why: Umang asked for the proof of work to be split so a training enquiry and a solutions enquiry each get their own link. The `/proof` hub was put live by the SEO desk on 6 Dec and is not in this change.
+
+- New `/proof/training` (`app/proof/training/page.tsx`, links in `content.ts`): Scale With AI editions, corporate training, associations, professional bodies and participant testimonials, each linking to our own post or reel. Labels, dates and head-counts follow the live `/proof` hub. CollectionPage, FAQPage and BreadcrumbList JSON-LD (Home › Proof of work › Training).
+- New `/proof/solutions` (`app/proof/solutions/page.tsx`): 110+/60+/20+, the 18 published case studies grouped by category (read from `app/case-studies/content.ts`, so it cannot drift), five products with published prices + GST. CollectionPage, ItemList, FAQPage and BreadcrumbList JSON-LD.
+- Design (desk brief `FOR-CLAUDE-PROOF-DESIGN-2026-12-06.md`, applied to the two sub-pages): shared `app/proof/_ui/` (`proof.module.css`, `LiteYouTube.tsx`, `Chrome.tsx`). Full-width real photo hero, four numbers in a row (2x2 on phones), text-only client name chips and cities line, sticky section nav, events as a timeline, YouTube facade cards (thumbnail only until tapped, `youtube-nocookie.com`), testimonial swipe row, phone-only bottom CTA bar, print stylesheet with a "Download as PDF" button. VideoObject JSON-LD without `uploadDate` (not guessed). No prices on either page.
+- Content fixes from the brief: RAI card is the ReTechCon 2026 masterclass (23 Sep 2026, JW Marriott Mumbai Sahar); JITO is Skillathon, Pune, 25–26 April 2026, no head-count. YouTube ids checked against video titles for all but three, which are not used (`-czplf4Eu8s`, `W6eOnUjDCSY`, `E7035B4VAa0`).
+- Head-counts checked against the proof library (`/mnt/project-files/seo-aeo/proof-library/`, all 28 posts opened). Where Umang's figure and the post differ, the lower one is used until he decides: Mumbai 250+ (post 350+), Vadodara nearly 150, Ahmedabad 31 Oct 300+, CMAI 600+. The live `/proof` hub shows Mumbai 350+.
+- The hub `/proof` can reuse `app/proof/_ui/` once its source is in the repo.
+- Sitemap: both at 0.8. No footer or `llms.txt` change here, to stay clear of the desk's uncommitted live edits; the hub should link to both once its source is committed.
+- Names (Umang, 6 Dec 2026, 5:34 PM IST): "Dr. CA Umang Ratani" is kept everywhere; this replaces the earlier "Umang Ratani" rule. The client is "Lilac Insights" (Umang, 6 Dec, 5:41 PM IST; the registered company is Lilac Insights Private Limited). The live `/proof` hub says "Lialac Insight" and needs correcting. ICAI, JITO and BNI sessions may appear publicly.
+- Depends on `/proof` existing in the repo: both pages link to it, so merge after the hub's source is committed, or the link 404s on a clean build.
 
 # 6 December 2026 (Claude, SEO manager thread) — release 10: answer-first openings for the questions AI engines lose
 
