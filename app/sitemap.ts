@@ -6,6 +6,8 @@ import { resources } from './resources/content';
 import { videos, thumb } from './videos/content';
 import { playbooks } from './playbooks/content';
 import { editions } from './scale-with-ai/editions';
+import { KIT_PAGES } from './tools/_kit/pages';
+import { JOBS } from './tools/_kit/lib/jobs';
 
 const BASE = 'https://bizgenix.ai';
 // Last substantive update of the page group. Change it when those pages change.
@@ -55,6 +57,9 @@ const routes: { path: string; priority: number }[] = [
   { path: '/corporate-ai-training-gujarat', priority: 0.6 },
   { path: '/ai-automation-ahmedabad', priority: 0.6 },
   { path: '/tools/ai-readiness-score', priority: 0.9 },
+  ...KIT_PAGES.map(page => ({ path: `/tools/${page.slug}`, priority: 0.8 })),
+  { path: '/tools/ai-jobs', priority: 0.8 },
+  ...JOBS.map(job => ({ path: `/tools/ai-jobs/${job.slug}`, priority: 0.5 })),
   ...editions.map(e => ({ path: `/scale-with-ai/${e.slug}`, priority: 0.7 })),
   ...resources.map(r => ({ path: `/resources/${r.slug}`, priority: 0.6 })),
   { path: '/about', priority: 0.6 },
