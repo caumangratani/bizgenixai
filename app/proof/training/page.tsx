@@ -4,30 +4,56 @@ import Link from '../../InternalLink';
 import Navigation from '../../custom-solutions/Navigation';
 import ContactSection from '../../ContactSection';
 import { pageMeta, SITE_URL } from '../../seo';
-import styles from '../../services/service.module.css';
-import { trainingGroups } from './content';
+import p from '../_ui/proof.module.css';
+import LiteYouTube from '../_ui/LiteYouTube';
+import { SectionNav, StickyCta, PrintButton } from '../_ui/Chrome';
+import { events, corporate, associations, professionalBodies, voiceVideos, voiceReels, clientNames, cities, type Session } from './content';
 
 // Sub-page of the /proof hub (Umang, 6 Dec 2026): the training side of our proof, to send for corporate training
-// enquiries. Every item links to our own public post or reel. Figures match the hub, which took them from the captions.
+// enquiries. Design follows the SEO desk's brief of 6 Dec 2026: a real room first, names second, video on tap.
 
 const path = '/proof/training';
 const title = 'AI Training Proof: Workshops, Events and Testimonials | Bizgenix AI';
-const description = 'Every AI workshop Bizgenix AI has delivered, with the post or reel from the room: Scale With AI events in four cities, corporate training, industry bodies and participant testimonials.';
+const description = 'AI workshops Bizgenix AI has delivered, with the video from each room: Scale With AI in four cities, corporate training, industry bodies and participant testimonials.';
 
 export const metadata: Metadata = pageMeta({ title, description, path });
 
 const faqs = [
   { q: 'How many people has Bizgenix AI trained on AI?', a: 'Our founder, Umang Ratani, has trained 2,100+ people on AI physically in the last two years, in corporate sessions, industry forums and our own Scale With AI events.' },
-  { q: 'Which companies and associations has Bizgenix AI trained?', a: 'Corporate sessions include Precihole Group, Kalamandir Jewellers in Surat, Lilac Insights in Navi Mumbai and SJ Sangath Group at GIFT City. Association sessions include CMAI in Mumbai for 600+ apparel professionals, the AI for MSMEs masterclass with RAI and CMAI, the AI Summit in Gurugram, JITO Pune and BNI Ahmedabad.' },
+  { q: 'Which companies and associations has Bizgenix AI trained?', a: 'Corporate sessions include SJ Sangath Group at GIFT City, Lilac Insights in Navi Mumbai, Precihole Group and Kalamandir Jewellers in Surat. Association sessions include CMAI in Mumbai for 600+ apparel professionals, the ReTechCon 2026 masterclass with the Retailers Association of India and CMAI, the AI Summit in Gurugram, JITO Pune and BNI Ahmedabad.' },
   { q: 'Where have the Scale With AI events been held?', a: 'In Ahmedabad (10 January and 31 October 2026), Surat (28 February 2026), Mumbai (2 May 2026) and Vadodara (22 August 2026).' },
-  { q: 'Can I see what participants said?', a: 'Yes. The page links to five reels of participants speaking on camera in Ahmedabad, Surat, Mumbai and Vadodara.' },
-  { q: 'What does a corporate AI workshop cost?', a: 'A full-day workshop for a company team is ₹1,40,000 + GST, at your office, in English, Hindi or Gujarati.' },
+  { q: 'Can I see what participants said?', a: 'Yes. The page has videos of participants speaking on camera after the workshops in Ahmedabad, Surat, Mumbai and Vadodara.' },
+  { q: 'Can the training be run at our office?', a: 'Yes. Corporate workshops are run at your office, on your team\'s own work, in English, Hindi or Gujarati.' },
+];
+
+const numbers = [
+  { value: '2,100+', label: 'people trained on AI in person, in two years' },
+  { value: '5', label: 'Scale With AI editions in 2026' },
+  { value: '8', label: 'cities' },
+  { value: '600+', label: 'in one room, at CMAI Mumbai' },
+];
+
+const sections = [
+  { id: 'events', label: 'Events' },
+  { id: 'corporate', label: 'Corporate training' },
+  { id: 'associations', label: 'Associations' },
+  { id: 'voices', label: 'What participants say' },
+  { id: 'professional-bodies', label: 'Professional bodies' },
+  { id: 'faq', label: 'FAQ' },
+];
+
+const videos = [
+  ...events.map(e => ({ id: e.youtube, name: e.videoTitle, description: `Scale With AI, ${[e.city, e.date, e.venue].filter(Boolean).join(", ")}. ${e.count}.` })),
+  ...[...corporate, ...associations].filter(s => s.youtube).map(s => ({ id: s.youtube!, name: s.videoTitle!, description: `${s.org}. ${s.text}` })),
+  ...voiceVideos.map(v => ({ id: v.youtube, name: `AI training testimonials: ${v.title}`, description: `Participants on camera after a Bizgenix AI workshop. ${v.place}.` })),
 ];
 
 const jsonLd = {
   '@context': 'https://schema.org',
   '@graph': [
     { '@type': 'CollectionPage', name: title, description, url: `${SITE_URL}${path}`, about: { '@id': `${SITE_URL}/#organization` }, isPartOf: { '@type': 'WebPage', url: `${SITE_URL}/proof` } },
+    // uploadDate is left out on purpose: we do not guess dates.
+    ...videos.map(v => ({ '@type': 'VideoObject', name: v.name, description: v.description, thumbnailUrl: `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`, embedUrl: `https://www.youtube-nocookie.com/embed/${v.id}`, contentUrl: `https://www.youtube.com/watch?v=${v.id}` })),
     { '@type': 'FAQPage', mainEntity: faqs.map(({ q, a }) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
     { '@type': 'BreadcrumbList', itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
@@ -37,69 +63,125 @@ const jsonLd = {
   ],
 };
 
-const numbers = [
-  { value: '2,100+', label: 'people trained on AI physically in the last two years' },
-  { value: '5', label: 'Scale With AI editions in four cities in 2026' },
-  { value: '600+', label: 'apparel professionals at the CMAI session in Mumbai' },
-];
+function SessionCard({ s }: { s: Session }) {
+  return <article className={p.card}>
+    {s.youtube ? <LiteYouTube id={s.youtube} title={s.videoTitle!} /> : s.photo ? <Image className={p.photo} src={s.photo.src} alt={s.photo.alt} width={640} height={360} sizes="(max-width: 900px) 90vw, 400px" style={{ objectPosition: s.photo.pos }} /> : null}
+    <div className={p.cardBody}>
+      <span className={p.tag}>{s.tag}</span>
+      <h3>{s.org}</h3>
+      <p>{s.text}</p>
+      <p className={p.meta}>{s.place} · <a href={s.instagram} target="_blank" rel="noopener noreferrer">{s.youtube ? 'Also on Instagram' : 'See the post on Instagram'}</a></p>
+    </div>
+  </article>;
+}
 
 export default function ProofTrainingPage() {
-  return <div className={styles.page} id="top">
-    <a className={styles.skipLink} href="#main-content">Skip to content</a>
-    <Navigation activePath={path} theme="light" />
+  return <div className={p.wrap} id="top">
+    <div className={p.noPrint}><Navigation activePath={path} theme="light" /></div>
     <main id="main-content">
-      <header className={styles.hero}>
-        <div className={styles.container}>
-          <p className={styles.eyebrow}><Link href="/proof">Proof of work</Link> · Training</p>
-          <h1>Every room we have trained, with the post from the day.</h1>
-          <p className={styles.lead}>Bizgenix AI has trained 2,100+ people on AI in person in the last two years, led by founder Umang Ratani. This page lists the events, corporate workshops and association sessions, each with a link to the post or reel from that room, and what participants said afterwards.</p>
-          <div className={styles.actions}>
-            <Link className={styles.primary} href="/contact?intent=training#contact-form">Plan training for your team <span aria-hidden="true">→</span></Link>
-            <Link className={styles.secondary} href="/proof/solutions">See the AI we have built</Link>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img className={`${p.container} ${p.printOnly}`} src="/bizgenixlogo.webp" alt="Bizgenix AI" style={{ width: 150, margin: '0 0 12px' }} loading="lazy" />
+      <header className={p.hero} id="proof-hero">
+        <Image src="/training/hall-crowd-mumbai.jpg" alt="A full hall of business owners at a Bizgenix AI training event in Mumbai" width={1600} height={1066} sizes="100vw" priority />
+        <div className={`${p.container} ${p.heroInner}`}>
+          <p className={p.crumb}><Link href="/proof">Proof of work</Link> · Training</p>
+          <h1>Real rooms. Named teams. Every session on video.</h1>
+          <p className={p.sub}>2,100+ people trained on AI in person in two years, led by Umang Ratani, founder of Bizgenix AI.</p>
+          <div className={p.actions}>
+            <Link className={p.btn} href="/contact?intent=training#contact-form">Plan training for your team <span aria-hidden="true">→</span></Link>
+            <a className={p.btnGhost} href="https://wa.me/918780671906" target="_blank" rel="noopener noreferrer">WhatsApp us</a>
+            <PrintButton className={p.btnGhost} />
           </div>
         </div>
       </header>
 
-      <figure className={`${styles.container} ${styles.heroPhoto}`}>
-        <Image src="/training/scale-with-ai-ahmedabad-hall.jpg" alt="Business owners at a Scale With AI event in Ahmedabad" width={1800} height={1200} sizes="(max-width: 900px) 92vw, 1400px" priority />
-        <figcaption>A Scale With AI event in Ahmedabad.</figcaption>
-      </figure>
+      <div className={p.container}>
+        <div className={p.numbers}>{numbers.map(n => <div className={p.number} key={n.label}><strong>{n.value}</strong><span>{n.label}</span></div>)}</div>
+        <section className={p.names} aria-labelledby="names-title">
+          <h2 className={p.label} id="names-title">Rooms we have trained in</h2>
+          <ul className={p.chips}>{clientNames.map(n => <li key={n}>{n}</li>)}</ul>
+          <p className={p.cities}>{cities}</p>
+        </section>
+      </div>
 
-      <section className={styles.section} aria-labelledby="numbers-title">
-        <div className={styles.container}>
-          <div className={styles.sectionHead}><h2 id="numbers-title">The numbers.</h2><p>Counted from our own records and the captions of the posts linked below.</p></div>
-          <div className={styles.grid}>{numbers.map(item => <article className={styles.card} key={item.label}><h3>{item.value}</h3><p>{item.label}</p></article>)}</div>
+      <SectionNav items={sections} />
+
+      <section className={p.section} id="events" aria-labelledby="events-title">
+        <div className={p.container}>
+          <div className={p.head}><h2 id="events-title">Scale With AI: our own events for business owners.</h2><p>One-day, in-person AI workshops, run by Bizgenix AI. Five editions in four cities in 2026.</p></div>
+          <ol className={p.timeline}>{events.map(e => <li className={p.event} key={e.date}>
+            <div>
+              <span className={p.badge}>{e.date}</span>
+              <h3>{e.city}</h3>
+              {e.venue ? <p className={p.venue}>{e.venue}</p> : null}
+              <p className={p.count}>{e.count}</p>
+              <div className={p.links}>
+                {e.page ? <Link href={e.page}>Event page</Link> : null}
+                <a href={`https://www.youtube.com/watch?v=${e.youtube}`} target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+              </div>
+              <p className={p.meta}>Attendance as posted on <a href={e.instagram} target="_blank" rel="noopener noreferrer">Instagram @umangratani.ai</a></p>
+            </div>
+            <LiteYouTube id={e.youtube} title={e.videoTitle} />
+          </li>)}</ol>
         </div>
       </section>
 
-      {trainingGroups.map(group => <section className={`${styles.section} ${styles.ruled}`} id={group.id} key={group.id} aria-labelledby={`${group.id}-title`}>
-        <div className={styles.container}>
-          <div className={styles.sectionHead}><h2 id={`${group.id}-title`}>{group.title}</h2><p>{group.intro}</p></div>
-          <ul className={styles.proofList}>{group.items.map(item => <li key={item.label}>
-            <a href={item.href} target="_blank" rel="noopener noreferrer"><span><strong>{item.label}</strong>{item.note ? <><br />{item.note}</> : null}</span><span aria-hidden="true">↗</span></a>
-          </li>)}</ul>
-        </div>
-      </section>)}
-
-      <section className={`${styles.section} ${styles.ruled}`} aria-labelledby="faq-title">
-        <div className={`${styles.container} ${styles.faqLayout}`}>
-          <h2 id="faq-title">Questions people ask</h2>
-          <div className={styles.faqList}>{faqs.map(({ q, a }) => <details key={q}><summary>{q}</summary><p>{a}</p></details>)}</div>
+      <section className={`${p.section} ${p.alt}`} id="corporate" aria-labelledby="corporate-title">
+        <div className={p.container}>
+          <div className={p.head}><h2 id="corporate-title">Corporate AI training delivered.</h2><p>In-house sessions for company teams, on their own work.</p></div>
+          <div className={`${p.cards} ${p.cards2}`}>{corporate.map(s => <SessionCard s={s} key={s.org} />)}</div>
         </div>
       </section>
 
-      <section className={styles.section} aria-label="Related pages">
-        <div className={`${styles.container} ${styles.related}`}>
-          <Link href="/proof">All proof of work <span aria-hidden="true">↗</span></Link>
-          <Link href="/proof/solutions">AI solutions we have built <span aria-hidden="true">↗</span></Link>
-          <Link href="/corporate-ai-training">Corporate AI training <span aria-hidden="true">↗</span></Link>
-          <Link href="/scale-with-ai">Scale With AI events <span aria-hidden="true">↗</span></Link>
-          <Link href="/videos">Watch Umang teach <span aria-hidden="true">↗</span></Link>
+      <section className={p.section} id="associations" aria-labelledby="associations-title">
+        <div className={p.container}>
+          <div className={p.head}><h2 id="associations-title">Associations and business networks.</h2><p>Sessions for industry bodies and business communities.</p></div>
+          <div className={p.cards}>{associations.map(s => <SessionCard s={s} key={s.org} />)}</div>
         </div>
       </section>
 
-      <ContactSection homeHref="/" />
+      <section className={`${p.section} ${p.dark}`} id="voices" aria-labelledby="voices-title">
+        <div className={p.container}>
+          <div className={p.head}><h2 id="voices-title">What participants say.</h2><p>Participants on camera, at the end of the day.</p></div>
+          <div className={`${p.cards} ${p.cards2}`}>{voiceVideos.map(v => <article className={p.card} key={v.youtube}>
+            <LiteYouTube id={v.youtube} title={v.title} />
+            <div className={p.cardBody}><h3>{v.title}</h3><p className={p.meta}>{v.place}</p></div>
+          </article>)}</div>
+          <div className={p.swipe} style={{ marginTop: 22, gridTemplateColumns: 'repeat(4,minmax(0,1fr))' }}>{voiceReels.map(r => <a className={p.reel} href={r.href} target="_blank" rel="noopener noreferrer" key={r.title}>
+            <span><strong>{r.title}</strong><span>{r.place} · Watch on Instagram ↗</span></span>
+          </a>)}</div>
+        </div>
+      </section>
+
+      <section className={p.section} id="professional-bodies" aria-labelledby="bodies-title">
+        <div className={p.container}>
+          <div className={p.head}><h2 id="bodies-title">Professional bodies.</h2><p>Full-day AI workshops delivered for members in 2026.</p></div>
+          <ul className={p.plain}>{professionalBodies.map(b => <li key={b.place}><strong>{b.place}</strong><span>{b.text} <a href={b.href} target="_blank" rel="noopener noreferrer" className={p.noPrint} style={{ textDecoration: 'underline' }}>See the post</a></span></li>)}</ul>
+        </div>
+      </section>
+
+      <section className={`${p.section} ${p.alt} ${p.noPrint}`} id="faq" aria-labelledby="faq-title">
+        <div className={p.container}>
+          <div className={p.head}><h2 id="faq-title">Questions people ask</h2></div>
+          <div className={p.faq}>{faqs.map(({ q, a }) => <details key={q}><summary>{q}</summary><p>{a}</p></details>)}</div>
+          <div className={p.related}>
+            <Link href="/proof">All proof of work</Link>
+            <Link href="/proof/solutions">AI solutions we have built</Link>
+            <Link href="/corporate-ai-training">Corporate AI training</Link>
+            <Link href="/scale-with-ai">Scale With AI events</Link>
+          </div>
+        </div>
+      </section>
+
+      <div className={`${p.container} ${p.printOnly} ${p.printContact}`}>
+        <strong>Bizgenix AI</strong> · bizgenix.ai/proof/training<br />
+        Phone and WhatsApp: +91 87806 71906 · Email: info@bizgenix.ai<br />
+        G-13, Silver Radiance-2, Science City Road, Sola, Ahmedabad, Gujarat 380060
+      </div>
+
+      <div className={p.noPrint}><ContactSection homeHref="/" /></div>
     </main>
+    <StickyCta />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
   </div>;
 }
