@@ -38,7 +38,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         image: `${SITE_URL}${guide.photo?.src || "/custom-solutions-hero.webp"}`,
         datePublished: `${guide.date}T09:00:00+05:30`,
         dateModified: `${guide.updated}T09:00:00+05:30`,
-        author: { '@id': `${SITE_URL}/#organization` },
+        author: { '@id': guide.byFounder ? `${SITE_URL}/#founder` : `${SITE_URL}/#organization` },
         publisher: { '@id': `${SITE_URL}/#organization` },
         mainEntityOfPage: url,
         inLanguage: 'en-IN',
@@ -68,7 +68,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         <article className={styles.previewArticle}>
           <p className={styles.eyebrow}>{guide.tags.join(' · ')}</p>
           <h1>{guide.h1}</h1>
-          <p className={styles.byline}>By the Bizgenix AI team <span>•</span> Updated <time dateTime={guide.updated}>{formatPublishDate(guide.updated)}</time> <span>•</span> {guide.minutes} min read</p>
+          <p className={styles.byline}>{guide.byFounder ? 'By Dr. CA Umang Ratani, Founder and CEO, Bizgenix AI' : 'By the Bizgenix AI team'} <span>•</span> Updated <time dateTime={guide.updated}>{formatPublishDate(guide.updated)}</time> <span>•</span> {guide.minutes} min read</p>
           <div className={body.body}>
             <blockquote><strong>Short answer.</strong> {guide.answer}</blockquote>
             {guide.photo && <figure><Image src={guide.photo.src} alt={guide.photo.alt} width={971} height={509} sizes="(max-width: 900px) 100vw, 850px" style={{ width: "100%", height: "auto" }} /><figcaption>{guide.photo.caption}</figcaption></figure>}

@@ -1,3 +1,10 @@
+# 6 December 2026 (Claude): guide comparing AI training providers in India
+
+- New `/guides/ai-training-providers-india`: ten providers, alphabetical, no ranking, disclosure in the first paragraph. Rival figures are each provider's own claims from its own page, opened 6 Dec 2026.
+- This is the one page allowed to name competitors (Umang, 6 Dec 2026, 9:06 PM IST: "you decide... full permission"). The rule stays for every other page.
+- Guides can now carry a founder byline (`byFounder`), which also sets the Article author to the founder Person.
+- `llms.txt` lists the guide.
+
 # 6 December 2026 (Claude, SEO manager thread) — release 10: answer-first openings for the questions AI engines lose
 
 Why: Grok's AI answer test of 6 Dec 2026 (10 buyer questions in ChatGPT, Gemini and Perplexity) named Bizgenix AI in 3 of 30 answers, only on Ahmedabad questions. The national pages exist but open with mood lines, so engines quote other firms. Umang, 6 Dec: Claude is SEO manager with full permission.
