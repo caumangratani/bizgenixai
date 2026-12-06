@@ -13,7 +13,7 @@ const description = 'Free tools for business owners from Bizgenix AI: the 4 PM A
 
 export const metadata: Metadata = pageMeta({ title, description, path });
 
-// The toolkit lives on its own subdomain today. Switch this to /4pm/ once that copy is live (Umang, 6 Dec 2026).
+// The toolkit stays on its own subdomain (Umang, 6 Dec 2026). Its tools will also be rebuilt under /tools in a follow-up PR.
 const toolkit = { name: 'The 4 PM AI Owner Toolkit', text: 'Free tools and ready AI jobs for the work that eats an owner\'s week: payment follow-ups, customer replies, SOPs and hiring. No sign-up. Each result shows what a person still needs to check.', href: 'https://4pmaiowner.bizgenix.ai/' };
 
 const tools = [

@@ -1,8 +1,8 @@
 # 6 December 2026 (Claude, SEO manager thread) — /tools index page
 
 - New `/tools` (`app/tools/page.tsx`): `/tools` returned 404 while two tool pages sit under it (toolkit review, 6 Dec). Lists the 5-Leak Score and Where Is My Money Stuck. CollectionPage, ItemList and BreadcrumbList JSON-LD. Sitemap 0.7.
-- Features the 4 PM AI Owner Toolkit, linked to `https://4pmaiowner.bizgenix.ai/` for now. Switch the link to `/4pm/` once that copy is live, and then add the grouped tool lists from `4pm-change-list-2026-12-06.md` part 4.
-- Footer (Free resources): new link "Free AI Tools & 4 PM AI Owner Toolkit" to `/tools`, which features the toolkit. Point it at `/4pm/` once that copy is live.
+- Features the 4 PM AI Owner Toolkit, linked to `https://4pmaiowner.bizgenix.ai/` for now. The subdomain stays as it is (Umang, 6 Dec, 6:07 PM IST); the toolkit's tools will be rebuilt under `/tools` in a follow-up PR by the toolkit thread, and this page will link to them then.
+- Footer (Free resources): new link "Free AI Tools & 4 PM AI Owner Toolkit" to `/tools`, which features the toolkit.
 - "Pick by problem" block: six owner problems linked to the matching product or service page, no prices (toolkit review suggestion). Not added: a page for the new "AI-Ready Business Owner" PDF, which is not in this repo yet.
 - When PR 2 merges, add `/tools/ai-readiness-score` to the `tools` array.
 
