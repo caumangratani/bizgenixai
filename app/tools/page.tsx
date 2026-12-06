@@ -21,6 +21,16 @@ const tools = [
   { name: 'Where Is My Money Stuck?', time: 'Five numbers from Tally', text: 'See your debtor days, stock days, creditor days and cash cycle, the money locked in your business, and what collecting 15 days faster would free.', href: '/tools/where-is-my-money-stuck' },
 ];
 
+// Mirrors the toolkit's "connect" cards (toolkit review, 6 Dec 2026). Links go to our own pages. No prices here.
+const byProblem = [
+  { problem: 'Overdue payments and cash you cannot see', answer: 'Growth Intelligence', href: '/products/growth-intelligence' },
+  { problem: 'WhatsApp replies and reminders taking your day', answer: 'BizChat', href: '/products/bizchat' },
+  { problem: 'Enquiries answered late or not at all', answer: 'Bizgenix AI CRM and the AI Voice Agent', href: '/products/ai-crm' },
+  { problem: 'A process only you know how to run', answer: 'ScaleOS', href: '/products/scaleos' },
+  { problem: 'A job no ready tool fits', answer: 'Custom AI solutions', href: '/custom-solutions' },
+  { problem: 'A team that is not using AI well yet', answer: 'Corporate AI training', href: '/corporate-ai-training' },
+];
+
 const jsonLd = {
   '@context': 'https://schema.org',
   '@graph': [
@@ -61,9 +71,17 @@ export default function ToolsPage() {
           </article>)}</div>
         </div>
       </section>
+      <section className={`${styles.section} ${styles.ruled}`} aria-labelledby="problem-title">
+        <div className={styles.container}>
+          <div className={styles.sectionHead}><h2 id="problem-title">Want it to run by itself? Pick by problem.</h2><p>The free tools show you the leak. These are what we build and run to close it.</p></div>
+          <ul className={styles.proofList}>{byProblem.map(item => <li key={item.href + item.problem}>
+            <Link href={item.href}><span><strong>{item.problem}</strong><br />{item.answer}</span><span aria-hidden="true">↗</span></Link>
+          </li>)}</ul>
+        </div>
+      </section>
       <section className={styles.section} aria-label="Related pages">
         <div className={`${styles.container} ${styles.related}`}>
-          <Link href="/resources">Free guides and templates <span aria-hidden="true">↗</span></Link>
+          <Link href="/resources">Free downloads: guides and templates <span aria-hidden="true">↗</span></Link>
           <Link href="/playbooks">AI playbooks <span aria-hidden="true">↗</span></Link>
           <Link href="/ai-consulting">AI consulting <span aria-hidden="true">↗</span></Link>
         </div>
