@@ -1,0 +1,17 @@
+import { SALES } from './sales';
+import { MARKETING } from './marketing';
+import { SERVICE } from './service';
+import { FINANCE } from './finance';
+import { PEOPLE } from './people';
+import { OPERATIONS } from './operations';
+import { OWNER } from './owner';
+import { buildLeakMap, LEAKS, STARTERS, type Leak } from './leaks';
+export * from './types';
+export * from './leaks';
+export const JOBS = [...SALES, ...MARKETING, ...SERVICE, ...FINANCE, ...PEOPLE, ...OPERATIONS, ...OWNER];
+export const jobBySlug = (s: string) => JOBS.find((x) => x.slug === s);
+const LEAK_MAP = buildLeakMap(JOBS);
+export const leakOf = (slug: string): Leak => LEAK_MAP[slug] ?? 'hours';
+export const leakInfo = (slug: string) => LEAKS.find((l) => l.id === leakOf(slug))!;
+export const leakCount = (id: Leak) => JOBS.filter((j) => LEAK_MAP[j.slug] === id).length;
+export const STARTER_JOBS = STARTERS.map((s) => jobBySlug(s)).filter((x): x is NonNullable<typeof x> => !!x);

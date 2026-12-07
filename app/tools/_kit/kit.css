@@ -1,0 +1,34 @@
+/* Styles for the 4 PM AI Owner Toolkit pieces used under /tools (app/tools/_kit).
+   Scoped to .kit so nothing leaks into the rest of the site. Component classes sit in the components layer,
+   so Tailwind utilities still win. The site's global h1-h3 and link rules are unlayered and would beat every
+   utility, so inside .kit they are rolled back with revert-layer. Theme colours are in app/globals.css. */
+.kit :is(h1,h2,h3,h4){font-size:revert-layer;line-height:revert-layer;margin:revert-layer;letter-spacing:revert-layer;font-weight:revert-layer}
+.kit{color:#1F2A24;font-size:16px;line-height:1.5}
+@layer components{
+.kit .card{border-radius:1rem;border:1px solid #E4E2D8;background:rgba(255,255,255,.7);padding:1rem}
+@media(min-width:640px){.kit .card{padding:1.25rem}}
+.kit :is(.btn,.btn-primary,.btn-ghost,.btn-sample){display:inline-flex;align-items:center;justify-content:center;gap:.5rem;border-radius:.75rem;padding:.625rem 1rem;font-size:.875rem;line-height:1.25rem;font-weight:600;transition:all .15s;cursor:pointer;text-decoration:none}
+.kit :is(.btn,.btn-primary,.btn-ghost,.btn-sample):active{transform:scale(.98)}
+.kit :is(.btn,.btn-primary,.btn-ghost,.btn-sample):disabled{opacity:.5;cursor:not-allowed}
+.kit .btn-primary{background:#3A8A62;color:#fff}
+.kit .btn-primary:hover{background:#2C6B4B}
+.kit .btn-ghost{border:1px solid #E4E2D8;background:#fff;color:#1F2A24}
+.kit .btn-ghost:hover{border-color:#3A8A62;color:#3A8A62}
+.kit .btn-sample{border:1px dashed #C9A227;background:#FFF9E6;color:#7A5E00}
+.kit .btn-sample:hover{background:#FFF3CC}
+.kit .input{width:100%;border-radius:.75rem;border:1px solid #E4E2D8;background:#fff;padding:.625rem .75rem;font-size:1rem;color:#1F2A24;outline:none}
+.kit .input:focus{border-color:#3A8A62;box-shadow:0 0 0 2px #DCEDE3}
+.kit .label{margin-bottom:.25rem;display:block;font-size:.875rem;font-weight:500;color:#1F2A24}
+.kit .hint{font-size:.75rem;line-height:1rem;color:#5B6B62}
+.kit .tbl{width:100%;border-collapse:collapse;font-size:.875rem}
+.kit .tbl th{border-bottom:1px solid #E4E2D8;background:#EEF6F1;padding:.5rem;text-align:left;font-weight:600;white-space:nowrap}
+.kit .tbl td{border-bottom:1px solid #E4E2D8;padding:.5rem;vertical-align:top}
+.kit .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.kit .kicker{font-size:11px;font-weight:700;letter-spacing:.14em;color:#3A8A62;text-transform:uppercase}
+}
+/* The site's unlayered a{color:inherit} beats the layered button colours above, so links styled as buttons get them here. */
+.kit a.btn-primary{color:#fff}
+.kit a.btn-ghost{color:#1F2A24}
+.kit a.btn-ghost:hover{color:#3A8A62}
+.kit a.btn-sample{color:#7A5E00}
+.kit a.text-sangam{color:#3A8A62}

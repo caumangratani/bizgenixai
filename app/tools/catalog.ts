@@ -13,6 +13,8 @@
 //                 manual-hours-cost-calculator
 //   library     : ai-jobs, ai-templates, ai-for-business-owners-workbook, owner-prompt-library
 // A group with no tools is not shown.
+import { KIT_PAGES } from './_kit/pages';
+
 export type Tool = { name: string; time: string; text: string; href: string };
 export type ToolGroup = { id: string; title: string; tools: Tool[] };
 
@@ -29,5 +31,11 @@ const groups: ToolGroup[] = [
   { id: 'decide', title: 'Decide before you spend', tools: [] },
   { id: 'library', title: 'AI jobs, templates and prompts', tools: [] },
 ];
+
+// Tools from the 4 PM AI Owner Toolkit (page copy in ./_kit/pages.ts) join their group after the tools above.
+for (const page of KIT_PAGES) {
+  groups.find(group => group.id === page.group)?.tools.push({ name: page.name, time: page.time, text: page.card, href: `/tools/${page.slug}` });
+}
+groups.find(group => group.id === 'library')?.tools.push({ name: '101 AI jobs for business owners', time: 'Pick one job a week', text: 'Ready prompts for 101 weekly jobs, grouped by leak: leads, cash, hours, control, visibility and knowledge. Each says what a person still checks.', href: '/tools/ai-jobs' });
 
 export const toolGroups = groups.filter(group => group.tools.length > 0);
