@@ -27,7 +27,9 @@ const groups: ToolGroup[] = [
   { id: 'money', title: 'Money and collections', tools: [
     { name: 'Where Is My Money Stuck?', time: 'Five numbers from Tally', text: 'See your debtor days, stock days, creditor days and cash cycle, the money locked in your business, and what collecting 15 days faster would free.', href: '/tools/where-is-my-money-stuck' },
   ] },
-  { id: 'gst', title: 'GST tools', tools: [] },
+  { id: 'gst', title: 'GST tools', tools: [
+    { name: 'GST Reconciliation Tool', time: 'Two files, two minutes', text: 'Match your GSTR-2B with your Tally purchase register. See what matches, what is missing on either side, wrong GSTINs, duplicates and the ITC at risk, then download an Excel report.', href: '/tools/gst-reconciliation' },
+  ] },
   { id: 'decide', title: 'Decide before you spend', tools: [] },
   { id: 'library', title: 'AI jobs, templates and prompts', tools: [] },
 ];

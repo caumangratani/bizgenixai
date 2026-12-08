@@ -9,6 +9,7 @@ import { globalGuides } from './global';
 import { trainingGuides } from './training';
 import { misGuides } from './mis';
 import { voiceGuides } from './voice';
+import { gstGuides } from './gst';
 
 export type Guide = {
   slug: string;
@@ -732,3 +733,4 @@ guides.push(...trainingGuides);
 guides.push(...misGuides);
 // Voice AI guides (Claude, 6 Dec 2026).
 guides.push(...voiceGuides);
+guides.push(...gstGuides);
