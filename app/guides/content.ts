@@ -10,6 +10,9 @@ import { trainingGuides } from './training';
 import { misGuides } from './mis';
 import { voiceGuides } from './voice';
 import { gstGuides } from './gst';
+import { aiGuides } from './ai';
+import { industryGuides } from './industry';
+import { scaleGuides } from './scale';
 import { tools2026Guides } from './tools-2026-12';
 import { toolsBatchCGuides } from './tools-batch-c';
 
@@ -26,6 +29,12 @@ export type Guide = {
   // Set only when a named person wrote the guide: shown in the byline and used as the Article author.
   byFounder?: boolean;
   html: string;
+  /** Question shown in bold before the answer. Used by the AI how-to guides. */
+  question?: string;
+  /** Playbook-style byline: Dr. CA Umang Ratani and the Bizgenix AI team, with a checked date. */
+  byline?: 'founder-team';
+  /** Plain-text prompt pack, served from /public. Shown as the copy-ready download. */
+  file?: string;
   photo?: { src: string; alt: string; caption: string };
   faqs: [string, string][];
   next: { eyebrow: string; title: string; text: string; primary: { label: string; href: string }; secondary: { label: string; href: string } };
@@ -745,5 +754,8 @@ guides.push(...misGuides);
 // Voice AI guides (Claude, 6 Dec 2026).
 guides.push(...voiceGuides);
 guides.push(...gstGuides);
+guides.push(...aiGuides);
+guides.push(...industryGuides);
+guides.push(...scaleGuides);
 guides.push(...tools2026Guides);
 guides.push(...toolsBatchCGuides);

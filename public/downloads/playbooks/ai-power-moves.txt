@@ -1,0 +1,90 @@
+12 AI power moves for business owners, and the lunch-break tricks
+What are the 12 AI power moves?
+These are not hidden commands. Each power move is one line you add to a prompt: interview me, use only these files, show the gaps, prove the work is done. The lunch-break tricks are two-minute jobs from the same workshops. The model follows the line only when you paste it or save it.
+
+Prompt 1
+Ask me one question at a time until you have enough context. Then show your assumptions before answering.
+
+Prompt 2
+Use only the attached files. Cite the page or row for every claim. If it is not in the files, say so.
+
+Prompt 3
+List what information is missing, what conflicts, and what decisions cannot be made yet.
+
+Prompt 4
+Give me a safe, a balanced and a bold option, with the effort, the upside and the risk of each. The decision stays with me.
+
+Prompt 5
+Score this draft against a 5-point checklist for this reader. Rewrite only the parts that fail. Show the scores.
+
+Prompt 6
+Explain this in plain Hinglish a shop supervisor can follow, then give one example from a [garment / retail / wholesale] business. Do not add a fact I did not give you.
+
+Prompt 7
+Look at this screenshot of my [poster / website / message]. Name the exact defect and the smallest fix. Do not redesign the whole thing.
+
+Prompt 8
+Turn this rough voice note into decisions, open questions, owners and a clean brief. If a name or a date is unclear, mark it unclear.
+
+Prompt 9
+Check this sheet's calculations, flag anomalies, and give me the 5 questions I should ask my accountant. Do not propose a journal entry.
+
+Prompt 10
+Convert this approved answer into a template, an SOP, a checklist and a form for the inputs I will have next time.
+
+Prompt 11
+Act as my typical customer. Try to buy from this message. Tell me where you get confused or stop. Do not rewrite it until I ask.
+
+Prompt 12
+Before the final output, define how we will know it worked, what evidence, who owns it and when we review.
+
+Prompt 13
+Interview me one question at a time. Stop when you can state the customer, the pain, the current process and a measurable finish line. Then stop and wait.
+
+Prompt 14
+First create a 5-point quality checklist for this audience. Score my draft, show the 3 biggest gaps, and rewrite only the failed parts.
+
+Prompt 15
+Give three routes, safe, balanced and bold, with effort, upside, downside and the decision that stays with me. Do not pick for me.
+
+Prompt 16
+Turn the approved output into a reusable template, an input form, an SOP and an owner checklist. Leave blanks where I must fill a fact.
+
+Prompt 17
+What do you see in this screenshot of [a price list / an invoice / a page] that I should act on? Quote the line. If a number is unclear, say so.
+
+Prompt 18
+Be a practical adviser for my business. Ask me 5 sharp questions about this idea, one at a time. Do not give advice until I have answered.
+
+Prompt 19
+Draft a firm but polite reply that keeps the relationship. Do not make a legal promise. Keep my facts: [paste the email].
+
+Prompt 20
+These are rough meeting notes in the photo. Write minutes with action items, owners and dates, plus a short email to the team. Mark anything you cannot read.
+
+Prompt 21
+Flag clauses in this agreement that are unfavourable to me, and suggest questions for my lawyer. Do not tell me to sign. Cover any account number before you answer if one is visible.
+
+Prompt 22
+Rewrite this for a Gujarati-speaking customer. Same tone, simple words. Do not add an offer that is not in the original.
+
+Prompt 23
+Using my Business Context File, write 30 posts, each under 80 words, with a hook and a question. Do not invent a price or a festival date.
+
+Prompt 24
+From this requirement, draft a proposal in our format: problem, solution, scope, timeline, terms. Leave the price blank for me to fill from the rate card.
+
+Prompt 25
+I have removed phone numbers and ID numbers. Rank these resumes against this job description and shortlist 5 with reasons tied to the job. Do not infer age, family or anything not on the page. A person will decide who is called.
+
+Prompt 26
+From these bill photos, make a table: date, vendor, category, amount, GST. If a figure is unreadable, write "unreadable". Do not guess a total.
+
+Prompt 27
+I am about to [decision]. Argue against it the way a tough board member would: 5 risks, 3 blind spots, 2 alternatives. Do not soften it.
+
+Prompt 28
+Flag duplicates, missing GST, unusual amounts against the history in this file, and the same vendor on close dates. Table with severity. Cite the row. I will verify every flag.
+
+Prompt 29
+When I start a message with one of these names, follow the instruction and nothing extra: Interview me. Use only these. Show the gaps. Three routes. Critique first. Teach it back. Screenshot fix. Voice to brief. Sheet to questions. Make it reusable. Simulate the customer. Prove done. If I do not use a name, answer the message normally. Never invent a price, a date or a customer.

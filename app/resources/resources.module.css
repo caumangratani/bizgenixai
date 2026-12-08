@@ -8,6 +8,14 @@
 .hero{padding:70px 0 56px;border-bottom:1px solid #5AAA6C}
 .hero h1{max-width:1000px;font-size:clamp(34px,4.6vw,64px);line-height:1.05;font-weight:500}
 .lead{max-width:780px;margin:24px 0 0;font-size:18px;line-height:1.7}
+.byline{max-width:780px;margin:18px 0 0;font-size:14px;line-height:1.6;color:#222}
+.guideBody h2{font-size:26px;font-weight:500;margin:36px 0 16px}
+.guideBody h3{font-size:18px;font-weight:600;margin:22px 0 8px}
+.guideBody p,.guideBody li{font-size:16px;line-height:1.7}
+.guideBody ul,.guideBody ol{margin:0 0 18px;padding-left:22px}
+.guideBody a{color:#000}
+.guideBody pre{white-space:pre-wrap;word-break:break-word;background:#f3f6f4;border:1px solid rgba(0,0,0,.08);border-radius:12px;padding:18px 20px;font-size:15px;line-height:1.55;margin:12px 0 20px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#14201b}
+.guideBody blockquote{margin:16px 0;padding:14px 18px;border-left:3px solid #5AAA6C;background:#f3faf4}
 .breadcrumbs{display:flex;gap:8px;margin-bottom:28px;font-size:13px;color:#4a4a4a}
 .breadcrumbs a{color:inherit}
 .section{padding:56px 0}

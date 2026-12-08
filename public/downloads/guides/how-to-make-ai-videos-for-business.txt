@@ -1,0 +1,80 @@
+How to make AI videos for your business, step by step
+Bizgenix AI · checked 2026-12-08 · https://bizgenix.ai/guides/how-to-make-ai-videos-for-business
+
+One product shot
+Slow push-in close-up of a [product] on a [surface]. A thin ribbon of light crosses the label. Soft studio light, shallow depth of field, vertical 9:16. The product's shape, colour and label stay as described: [one sentence].
+
+From your photo
+Animate this photo. Keep the product exactly as in the image. Camera: slow push-in. Motion: [a soft sweep of light]. Background unchanged. Short clip, vertical 9:16.
+
+The five-part formula
+Google DeepMind's Veo prompt guide, checked on 8 December 2026, asks you to cover the shot framing and camera motion, the subject, the action, the location, the style and the light, and dialogue or sound when the tool makes audio. The five parts below are a practical order for that list. Other text-to-video tools respond to the same kind of description.
+
+PartWhat to writeExample
+
+CameraShot size, angle, movementslow push-in close-up
+SubjectWho or what is in the frame, with detaila matte black steel water bottle
+ActionWhat happensa ribbon of light sweeps across the label
+SettingWhere and whenon a dark slate surface, in a studio
+Style and lightThe look and moodsoft studio light, shallow depth of field, premium commercial
+Sound (only if your tool makes audio)Dialogue, effects, musica soft click, quiet ambient music
+
+Four rules
+
+One shot per clip. Need more than one scene? Make several clips.
+Concrete beats clever. Name colours, materials, ages and the time of day.
+Say what you want, not what you do not want. Write "an empty street", not "no cars".
+Start with the camera and the subject. DeepMind's own examples put the shot size first.
+
+12 prompts for business videos
+Replace anything in [square brackets]. Add your logo, text and voice in a normal video editor afterwards, because text generated inside video is unreliable.
+1. Product reveal
+Slow push-in close-up of a [matte black stainless-steel water bottle] standing on a [dark slate surface]. A thin ribbon of light sweeps across the bottle, revealing its texture and logo. Soft studio lighting, deep shadows, shallow depth of field, premium commercial style. Vertical 9:16.
+
+2. Food
+Overhead shot slowly pushing in on a [steaming plate of paneer butter masala] with naan on a [rustic wooden table]. Steam rises and a hand sprinkles fresh coriander. Warm restaurant lighting, rich colour, shallow focus.
+
+3. Shop opening
+Wide eye-level shot of a [neat clothing store] in the morning. A staff member turns the sign to "open" and straightens a display. Bright natural light through the front windows, clean modern look, gentle handheld movement.
+
+4. Clinic reception (no patients)
+Medium shot of an empty, bright [clinic reception desk] with a tidy waiting area, a receptionist's hands arranging a notebook, soft daylight, calm blue-and-white colours, slow dolly in.
+
+5. Factory floor
+Tracking shot at waist height along a clean [packaging line]. Boxes move steadily along the conveyor and a worker in a safety vest and helmet checks one. Bright overhead industrial light, realistic documentary style.
+
+6. Property exterior
+Slow aerial shot rising in front of a [modern three-storey apartment building] at golden hour, balconies lit warmly, landscaped entrance, clear sky, realistic.
+
+7. D2C unboxing
+Top-down shot of hands opening a [kraft-paper box] on a [white table] and lifting out a [skincare bottle]. Tissue paper rustles. Soft daylight, clean minimal style.
+
+8. Finance office
+Medium over-the-shoulder shot of an accountant at a tidy desk reviewing a [spreadsheet on a laptop] beside a notepad and a cup of tea. Soft window light, calm professional mood, slow pan right.
+
+9. New-joiner welcome
+Medium two-shot of a manager shaking hands with a new employee at an office entrance, both smiling, a welcome board behind them with no readable text. Bright warm office light, friendly corporate style.
+
+10. Festive greeting
+Close-up of a hand lighting a [brass diya] among marigold flowers on a [rangoli-decorated floor]. The flame flickers in warm golden light, shallow depth of field. Slow pull-back to reveal the decorated entrance of a home, peaceful and festive. Leave empty space at the top of the frame for text.
+
+11. Founder's desk b-roll
+Slow orbit around a [founder's desk] with a laptop, notebook and coffee, and a window showing a city skyline at dusk. Warm desk-lamp light, shallow depth of field, cinematic.
+
+12. Delivery
+Tracking shot following a [delivery rider] on a scooter along a [busy lane], then handing a parcel to a smiling customer at a doorstep. Bright afternoon light, realistic, handheld energy.
+
+Turn your product photo into a video (image to video)
+13. Image to video
+Animate this photo. Keep the product exactly as in the image: its shape, colour, label and logo must not change. Camera: slow push-in. Motion: [a soft sweep of light across the surface]. The background stays the same. Short clip, vertical 9:16.
+
+Ask ChatGPT or Claude to write the prompt
+14. Meta-prompt
+I run a [type of business] in [city]. I want a short video prompt for [name of AI video tool] for [purpose, for example an Instagram reel for our festive offer]. Write three prompts, each for one shot only, in this order: camera, subject, action, setting, style and light. Name colours, materials and the time of day. Describe what is in the frame, not what is missing. Keep each under 80 words. Then tell me which one to try first and why.
+
+Plan a four-clip ad
+15. Storyboard
+Plan a four-shot video ad for [product]. For each shot give: the shot number, camera, subject, action, setting, and style and light. Also give one fixed sentence that describes the product exactly, which I will paste into every shot so it looks the same each time. Shots: 1 a wide opening that shows the setting, 2 a hero close-up of the product, 3 the product being used in real life, 4 an ending frame with empty space for my logo and offer text. Each shot has one camera move and one or two actions.
+
+Prompt 1
+Look at this product photo. Write one image-to-video prompt for a 9:16 clip. Camera: slow push-in. Motion: a soft sweep of light. Say that the shape, colour, label and logo must not change. Under 60 words. Do not invent a feature the photo does not show.

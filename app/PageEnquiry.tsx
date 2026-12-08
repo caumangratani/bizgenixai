@@ -118,8 +118,9 @@ export default function PageEnquiry({ pageName, path, id = 'enquiry', title, pit
     }
   }
 
+  const tool = path.startsWith('/tools');
   return (
-    <aside className={styles.block} id={id} aria-labelledby={`${base}-title`}>
+    <aside className={`${styles.block} ${tool ? styles.tool : ''}`} id={id} aria-labelledby={`${base}-title`}>
       <p className={styles.eyebrow}>Optional</p>
       <h2 id={`${base}-title`} className={styles.blockTitle}>{title || 'Want help with this in your business?'}</h2>
       <p className={styles.pitch}>{pitch || 'Send a short note about the job you want done, and we will reply about a fit for your business.'}</p>

@@ -14,8 +14,8 @@
 }
 .eyebrow{
   margin:0 0 8px;
-  color:#5AAA6C;
-  font:700 11px/1.4 Arial,sans-serif;
+  color:#306E48;
+  font:700 12px/1.4 Arial,sans-serif;
   letter-spacing:.14em;
   text-transform:uppercase;
 }
@@ -34,7 +34,7 @@
 }
 .about{margin-bottom:16px}
 .about strong{font-weight:700}
-.help{margin:0 0 12px;font-size:13px;line-height:1.55;color:#1a1a1a}
+.help{margin:0 0 12px;font-size:14px;line-height:1.55;color:#1a1a1a}
 .help a,.error a{color:#000000;text-decoration:underline;text-decoration-color:#5AAA6C;text-underline-offset:3px}
 .open,.submit{
   display:inline-flex;
@@ -85,3 +85,14 @@
   .grid{grid-template-columns:1fr}
   .open,.submit{width:100%}
 }
+.tool{font-family:var(--font-inter),Inter,Arial,sans-serif;border-color:#769E85}
+.tool .eyebrow{color:#306E48;font-family:var(--font-inter),Inter,Arial,sans-serif;font-size:16px;font-weight:700;line-height:1.4}
+.tool h2.blockTitle{font-family:var(--font-fraunces),Fraunces,Georgia,serif;font-weight:600;color:#1E6138;font-size:28px}
+.tool .pitch,.tool .about,.tool .help,.tool .status,.tool .error{font-size:16px;line-height:1.6}
+.tool .form label{font-family:var(--font-inter),Inter,Arial,sans-serif;font-size:14px;font-weight:600}
+.tool .labelText b{color:#1E6138}
+.tool .form input,.tool .form textarea{font-family:var(--font-inter),Inter,Arial,sans-serif;min-height:44px;border-color:#769E85}
+.tool .open,.tool .submit{background:#1E6138;color:#FFFFFF;font-family:var(--font-inter),Inter,Arial,sans-serif;font-size:16px;font-weight:600;min-height:44px}
+.tool .open:hover,.tool .submit:hover{background:#154427;color:#FFFFFF}
+.tool .help a,.tool .error a{text-decoration-color:#1E6138}
+.tool .open:focus-visible,.tool .submit:focus-visible,.tool .form input:focus-visible,.tool .form textarea:focus-visible{outline-color:#1E6138}

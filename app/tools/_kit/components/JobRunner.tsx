@@ -56,7 +56,7 @@ export default function JobRunner({ title, prompt, slug }: { title: string; prom
 
       <details className="mt-4">
         <summary className="cursor-pointer text-sm font-semibold">See the full prompt</summary>
-        <pre className="mt-2 whitespace-pre-wrap rounded-xl border border-line bg-white p-3 text-[13px] leading-relaxed" data-testid="job-prompt">{final}</pre>
+        <pre className="mt-2 whitespace-pre-wrap rounded-xl border border-line bg-white p-3 text-base leading-relaxed" data-testid="job-prompt">{final}</pre>
       </details>
 
       <div className="mt-4 rounded-xl border border-line bg-white p-3" data-testid="second-check">

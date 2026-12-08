@@ -60,6 +60,9 @@ export const HAND_META: Record<string, { title?: string; description?: string }>
   '/ai-agent-development': {
     description: 'Bizgenix AI builds custom AI agents for Indian businesses: WhatsApp, voice, sales and document agents, plus knowledge copilots a person still approves.',
   },
+  '/tools/ratio-analysis-calculator': {
+    description: 'Enter your balance sheet and profit and loss once. Get every key ratio, from current ratio to DSCR and ROCE, with formulas and plain meaning.',
+  },
   '/tools/where-is-my-money-stuck': {
     description: 'Free working-capital calculator. Enter five Tally figures to see debtor days, stock days, creditor days, the cash cycle and what faster collection frees.',
   },

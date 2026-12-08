@@ -1,0 +1,297 @@
+ChatGPT photo editing prompts, Gemini photo prompts and AI image prompts
+Bizgenix AI · checked 2026-12-08 · https://bizgenix.ai/playbooks/chatgpt-photo-editing-prompts
+
+How to use these prompts
+
+Open a ChatGPT chat where you can create or edit images, upload your photo, then paste one prompt. ChatGPT's own help says projects can take uploaded images and can generate images. Whether a photo edit is offered depends on your plan and region. If you cannot upload an image, check what your plan currently allows. Checked 8 December 2026.
+Change one thing at a time. Ask for the next change in a follow-up message. It is easier to undo one change than five.
+Compare the result with the original at full size before you use it.
+Replace anything in [square brackets] with your own details.
+
+The formula: keep, change, finish
+Most "edit" prompts fail because they only say what to change, so the model redraws everything. Say what must stay the same first.
+Edit this photo. Keep [what must not change]. Change [one thing]. Finish with [the look or format you want].
+Example:
+Edit this photo. Keep the person, their face, clothing and pose exactly the same. Change the background to a plain light-grey studio wall. Finish with soft, even lighting and a sharp, natural look.
+Google's prompting notes for its Gemini image model give the same advice for edits: be direct about what changes and what stays.
+Clean-up and clarity (prompts 1 to 6)
+1. Sharpen a soft photo
+Edit this photo. Keep the people, composition, colours and framing exactly the same. Make it sharper and clearer: recover fine detail, reduce noise and compression marks, and keep skin and fabric looking natural, not smoothed. Do not add or remove anything.
+
+2. Fix a dark photo
+Edit this photo. Keep everything the same except the exposure. Brighten the shadows and balance the light so details are visible, without blowing out the highlights or washing out the colours.
+
+3. Remove a distraction
+Edit this photo. Remove [the signboard / the wire / the bin / the stranger] on the [left / right / background]. Fill the space so it matches the surrounding area. Keep everything else exactly the same.
+
+4. Straighten and fix perspective
+Edit this photo. Straighten the horizon and correct the perspective so vertical lines look vertical. Keep all content and colours the same and fill any edges naturally.
+
+5. Reduce glare and reflections
+Edit this photo. Reduce the glare and reflections on [the glasses / the window / the glass case]. Keep the rest of the image exactly the same.
+
+6. Restore an old photo
+Edit this old photograph. Remove scratches, dust and fold marks and repair faded areas. Keep faces, expressions, clothing and composition exactly as they are. Keep it looking like an old photograph; do not modernise it.
+
+Light, colour and background (prompts 7 to 12)
+7. Plain studio background
+Edit this photo. Keep the person, their face, clothing and pose exactly the same. Replace the background with a plain [light-grey] studio backdrop with soft, even lighting. Keep clean, natural edges around the hair and shoulders.
+
+8. Blur the background
+Edit this photo. Keep the subject exactly the same and in sharp focus. Blur the background gently, like a photo taken with a wide-aperture lens, so the subject stands out.
+
+9. Warm evening light
+Edit this photo. Keep the subject, pose and composition exactly the same. Relight the scene with warm golden-hour sunlight from the [left], with soft shadows. Keep skin tones natural.
+
+10. Black and white
+Edit this photo. Convert it to a black-and-white photograph with rich contrast and fine detail. Keep the composition exactly the same.
+
+11. Fix a colour cast
+Edit this photo. Correct the white balance so whites look white and skin tones look natural. Keep the composition and everything else the same.
+
+12. Match your brand look
+Edit this photo. Keep the subject and composition the same. Adjust the colour grading to a clean, bright look with [deep green and gold] accents in the background, without changing the real colours of the product or clothing.
+
+Crop and format (prompts 13 and 14)
+13. Square for Instagram
+Edit this photo into a 1:1 square. Keep the main subject centred with comfortable space around it. If extra background is needed, extend it naturally. Do not change the subject.
+
+14. Vertical for stories and reels
+Edit this photo into a 9:16 vertical image. Keep the subject in the upper-middle, leave clear space at the top and bottom for text, and extend the background naturally. Do not change the subject.
+
+Portraits, without changing the face (prompts 15 to 17)
+15. Natural retouch
+Edit this portrait. Keep the person's identity, face shape, expression, hair and clothing exactly the same. Make small, natural improvements only: even out the lighting and reduce shine. Keep real skin texture with visible pores. Do not slim, smooth or reshape anything.
+
+16. Profile picture background
+Edit this portrait for a professional profile picture. Keep the face, expression, hair and clothing exactly the same. Place the person against a softly blurred office background in neutral tones, with soft, flattering light. Square crop, head and shoulders centred.
+
+17. Change one clothing colour
+Edit this photo. Change only the colour of the [shirt] to [navy blue]. Keep the person's face, pose, background and everything else exactly the same, and keep the fabric folds and shadows natural.
+
+Text and finishing (prompts 18 to 20)
+18. Add exact text
+Edit this photo. Keep the image exactly the same and add the text "[exact words]" in [white], clean sans-serif letters at the [bottom], large enough to read on a phone. Spell it exactly as written.
+
+19. Three crops for three platforms
+From this photo, make three versions: a 1:1 square, a 4:5 vertical and a 16:9 landscape. Keep the same subject and colours in each, and extend the background naturally where needed.
+
+20. Before and after
+Using this photo, create a side-by-side image: the original on the left and an improved version on the right (better light, sharper detail, same people and composition). Add the small labels "Before" and "After".
+
+Six prompts for business photos
+B1. Product on a white background (online store)
+Edit this product photo for an online store. Keep the product exactly the same: its shape, colour, label, text and logo must not change. Remove the background and place the product on a pure white background with a soft natural shadow underneath. Even, bright lighting, sharp focus, square image.
+
+B2. Product in a lifestyle scene
+Edit this product photo. Keep the product exactly the same, including shape, colour, label and logo. Place it on a [wooden kitchen counter] in soft morning window light, with [a few simple props that suit the product] out of focus behind it. Realistic photograph, shallow depth of field, 4:5 vertical.
+
+B3. Shop front in the evening
+Edit this photo of our shop front. Keep the building, signboard text, shutters and layout exactly the same. Make it look like early evening with the shop lights switched on and a clean pavement. Do not add people, vehicles or signs. Keep it realistic.
+
+B4. Team photo clean-up
+Edit this team photo. Keep every person's face, expression, clothing and position exactly the same. Clean up the background by removing clutter, wires and stray objects, and make the light even across the group. Keep it a natural group photograph.
+
+B5. Event photo for LinkedIn
+Edit this event photo for a LinkedIn post. Keep the people and any banner text exactly the same. Crop to a 1.91:1 landscape with the speaker in focus, brighten the shadows and reduce noise. Do not add anything.
+
+B6. Offer poster from a product photo
+Create a poster from this product photo. Keep the product exactly the same. Add the headline "[exact headline]" in large, bold letters at the top and the line "[exact offer line]" at the bottom. Use a [dark green] background with [gold] accents. Spell every word exactly as written. 4:5 vertical.
+
+Check before you publish
+
+Product photos: check the label, colour, size and any printed text against the real product. If the picture no longer matches what the customer will receive, do not use it.
+Faces and hands: look at the eyes, teeth and fingers first. If a face has changed, run it again or use the original.
+Text: read every word in the image. Image tools still misspell words.
+Keep the original file. Never overwrite it with the edited version.
+Do not present an edited photo as untouched where that matters: identity documents, evidence, insurance claims, or a listing that must show the real item or place.
+Only edit photos of other people when they have agreed, and check the rules of the platform where you will post.
+
+On this page: AI image prompts for business · Gemini and Nano Banana photo prompts · ChatGPT prompt shortcuts · AI prompt library for business · poster or flyer job · product descriptionsGemini and Nano Banana photo prompts
+What Nano Banana is
+Nano Banana is Google's name for the image model in the Gemini app. On 8 December 2026 Google announced Nano Banana 3 in the Gemini app, with custom styles and more precise edits. Earlier prompting notes for Nano Banana Pro (Gemini's image model) still describe the useful habit: name the subject, composition, action, location and style, and for an edit be direct about what changes. Menus and model names move, so use the image tool your Gemini app shows today and do not chase a viral look.
+Google's formula
+[Subject]. [Composition: close-up, wide, low angle]. [Action]. [Location]. [Style: photograph, illustration, flat design].
+
+Ten edit prompts
+1. Keep the face, change the background
+Edit this photo. Keep the person's identity, face shape, expression, hair, clothing and pose exactly the same. Replace only the background with a plain light-grey studio wall and soft, even light. Keep natural edges around the hair.
+
+2. Remove one distraction
+Edit this photo. Remove only [the wire / the bin / the sign] in the [background]. Fill that area so it matches what is around it. Keep every person, object and colour otherwise exactly the same.
+
+3. Brighten a dark photo
+Edit this photo. Keep the subject, colours and framing the same. Lift the shadows so detail is visible, without blowing out the highlights or changing skin tone.
+
+4. Sharpen without smoothing skin
+Edit this photo. Keep identity, face, clothing and framing exactly the same. Recover fine detail and reduce noise. Keep real skin texture and visible pores. Do not slim, smooth or reshape anything.
+
+5. Straighten a building
+Edit this photo. Straighten vertical lines so the building stands upright, and level the horizon. Keep the signboard text, colours and everything in the frame the same. Fill any new edges naturally.
+
+6. Soften the background
+Edit this photo. Keep the subject sharp and unchanged. Blur only the background, gently, so the subject stands out. Do not add or remove anything.
+
+7. Fix a colour cast
+Edit this photo. Correct the white balance so whites look white and skin or product colours look natural. Keep the composition and every object the same.
+
+8. Product on white, locked
+Edit this product photo. Keep the product's shape, colour, label, logo and printed text exactly the same. Remove the background and place the product on pure white with a soft shadow. Square crop, even light.
+
+9. Extend to a vertical story
+Edit this photo into a 9:16 vertical frame. Keep the subject unchanged and in the upper-middle. Extend the background naturally and leave clear space at the top and bottom for text.
+
+10. Change one colour only
+Edit this photo. Change only the colour of the [kurta] to [deep green]. Keep the person's face, pose, background, folds and shadows exactly the same.
+
+Six prompts that generate a new image
+11. Studio product
+Studio photograph of a [matte black steel water bottle] on a seamless light-grey background, three-quarter view, soft shadow, even softbox light, sharp focus, realistic, square 1:1.
+
+12. Lifestyle product
+A [cotton kurta] folded on a pale wooden table beside a small brass bowl, morning window light, shot from slightly above, shallow depth of field, realistic, 4:5.
+
+13. Flat lay
+Flat-lay photograph from directly above of a [three-piece spice set] on pale stone, a few curry leaves at the edge, soft diffused light, clean and realistic, square 1:1.
+
+14. Empty shop interior
+A wide photograph of an empty, tidy [clothing shop] in the morning, racks in a straight line, natural light from the front windows, no people, no readable text, 16:9.
+
+15. Office with no people
+A bright office desk with a laptop, notebook and a plant, morning light, empty chair, space on the right for text, no people, realistic, 16:9.
+
+16. Festive still life
+A square greeting image: a brass diya and a short marigold garland on a deep green background, calm and uncluttered, empty space in the centre for a message. No text.
+
+Four business prompts
+17. Product on a seamless background
+Product photograph of a [stainless-steel tiffin] on a seamless [off-white] background, three-quarter angle, soft natural shadow, even light, sharp label, realistic, square. The label text must read exactly "[paste the real label]".
+
+18. Poster with exact text
+A 4:5 poster. Subject: a tray of [mithai] in warm lamp light, framed from slightly above. Headline in bold white letters at the top, spelled exactly: "[exact headline]". Smaller line at the bottom, spelled exactly: "[exact offer line]". Deep red and gold, clean layout, empty of any other words.
+
+19. Localise text, keep the picture
+Edit this image. Translate only the headline into [Hindi], spelled correctly, and keep the same font style, size and position. Keep the product, colours, layout and every other word exactly the same.
+
+20. A four-image set of one product
+Create four photographs of the same [ceramic mug]: 1 front, 2 three-quarter, 3 top-down, 4 in a hand on a wooden table. Same mug colour, same logo, same soft daylight, same realistic style. Label none of them. Square 1:1 each.
+
+Check before you publish
+
+Read every word. Google's prompting notes say text rendering and spelling can still fail, including in translation.
+Compare faces, hands, labels and logos with the original or the real product.
+Keep the original file. Do not overwrite it.
+Do not present an edit as an untouched photo where that matters: identity, evidence, or a listing of a real item or place.
+Only edit another person's photo with their agreement.
+Label an illustration of a building, plant or result that is not a real photograph.
+
+On this page: ChatGPT photo editing prompts · AI image prompts for business · Claude, ChatGPT and Gemini for businessAI image prompts for business
+The formula
+Google's prompting notes for its Gemini image model, checked on 8 December 2026, suggest naming the subject, the composition, the action, the location and the style. Add two things for business work: the use and the size.
+[Subject] + [Action] + [Setting] + [Framing] + [Style], for [use], [size or ratio].
+Weak: "tea stall poster". Better:
+A poster for a neighbourhood tea stall: a steaming glass of masala chai on a worn wooden counter at dawn, framed from slightly above, warm illustration style, deep green and gold colours. Leave empty space at the top for a headline. 4:5 vertical.
+Three habits that help:
+
+Write sentences, not keyword lists.
+Describe what you want, not what you do not want ("an empty street", not "no cars").
+Put any words that must appear in quotation marks and ask the tool to spell them exactly. Then check them. Google's own notes say spelling in images can still fail.
+
+Edit by saying what stays
+When you already have an image, say what changes and what stays. Ask for one change at a time.
+Keep the product and layout exactly the same. Change only the background to pale green.
+Product photos (prompts 1 to 4)
+1. White-background product shot
+Studio product photograph of a [stainless-steel tiffin box] on a seamless white background, shot from a three-quarter angle with a soft shadow, even softbox lighting, sharp focus, realistic, square 1:1.
+
+2. Lifestyle product shot
+A [handmade cotton kurta] folded on a [light wooden table] beside a [small brass plant pot] in soft window light, shot from slightly above, warm natural look, shallow depth of field, 4:5 vertical.
+
+3. Flat lay
+Flat-lay photograph from directly above of a [skincare set of three bottles and a jar] arranged on a [pale stone surface] with [a few green leaves], soft diffused light, clean minimal style, square 1:1.
+
+4. Packaging concept
+A clean concept render of a [kraft-paper box] for [dry fruits] standing on a white surface, with a blank area on the front for a logo, soft studio light, realistic, three-quarter view.
+
+Posters and offers (prompts 5 to 7)
+5. Offer poster with exact text
+A poster for [a sweet shop's Diwali offer]. A tray of [assorted mithai] in warm lamp light, framed from slightly above. Headline in bold white letters at the top: "[exact headline]". Smaller line at the bottom: "[exact offer line]". Deep red and gold colours, clean layout, 4:5 vertical. Spell every word exactly as written.
+
+6. Event invitation
+An invitation graphic for a [business owners' AI workshop]. Clean modern layout, navy background with fine gold lines and a subtle abstract network pattern. Text: title "[exact title]", date "[date]", place "[venue]". Leave space at the bottom for a QR code. 4:5 vertical.
+
+7. Menu card
+A one-page menu card design for a [cafe] with three sections: Coffee, Snacks, Desserts. Warm cream background, dark green headings, simple line illustrations. Use these items exactly as written: [paste your items]. A4 portrait.
+
+Social posts and stories (prompts 8 to 10)
+8. Instagram post cover
+A square Instagram post cover for a [chartered accountancy firm] about "[topic]". Clean flat design in navy and gold with a simple icon of [a document and a rupee symbol]. Headline text: "[exact headline]". Leave a small area at the bottom right for the logo. 1:1.
+
+9. Story background
+A vertical 9:16 story background with a soft gradient from [green to cream] and a subtle paper texture. Keep the centre empty for text and stickers, and the top and bottom 15 percent free of detail. No text.
+
+10. Quote card
+A quote card for LinkedIn: the quote "[exact quote]" in elegant serif letters on a [deep green] background with a thin gold border, and the name "[name]" in small capitals underneath. 1:1.
+
+Website and LinkedIn banners (prompts 11 and 12)
+11. Website hero image
+A wide website hero image for a [logistics company]: a row of [delivery trucks] on a highway at sunrise, framed wide with empty sky on the left for headline text, realistic photograph, 16:9.
+
+12. LinkedIn banner
+A wide LinkedIn profile banner, about four times as wide as it is tall, for a [chartered accountant]: abstract navy background with fine gold lines forming a subtle rising chart, calm and professional, empty space on the left third. No text.
+
+Industry visuals (prompts 13 to 16)
+13. Restaurant
+A photograph of a [thali] served on a [steel plate] at a [family restaurant table] in warm evening light, framed from slightly above, appetising and realistic, with natural steam.
+
+14. Property
+A realistic exterior illustration of a [low-rise residential building] with [balconies and a small garden] at golden hour, in the style of an architect's impression.
+
+15. Clinic
+A calm, abstract image for a [dental clinic] website: soft blue and white shapes suggesting a smile and clean light. No people, no close-ups of teeth, no text.
+
+16. Factory
+A brochure-style illustration of a [clean modern packaging unit] with conveyor belts and workers in safety gear, bright and organised, wide shot.
+
+Hiring and festive (prompts 17 and 18)
+17. Job post banner
+A banner for a job post: a bright, welcoming [office] with an empty desk, a laptop and a small plant, morning light, space on the right for text. No people. 16:9.
+
+18. Festive greeting
+A greeting graphic for [Diwali]: a [brass diya] and [marigold garlands] on a dark green background with gold sparkles, calm and elegant, with empty space in the centre for the message "[exact message]". Square 1:1.
+
+Fix-up prompts (use as follow-ups)
+Keep everything exactly the same, but change [the headline colour to gold].
+
+Prompt 1
+Edit this photo. Keep [what must not change]. Change [one thing]. Finish with [the look or format you want].
+
+Prompt 2
+Edit this photo. Keep the person, their face, clothing and pose exactly the same. Change the background to a plain light-grey studio wall. Finish with soft, even lighting and a sharp, natural look.
+
+Prompt 3
+Edit this photo. Keep [what must not change] exactly the same. Change only [one thing].
+
+Prompt 4
+Use image A for the product, which must stay the same shape, colour and label. Use image B only for the background colour and light.
+
+Prompt 5
+[Subject] + [Action] + [Setting] + [Framing] + [Style], for [use], [size or ratio].
+
+Prompt 6
+A poster for a neighbourhood tea stall: a steaming glass of masala chai on a worn wooden counter at dawn, framed from slightly above, warm illustration style, deep green and gold colours. Leave empty space at the top for a headline. 4:5 vertical.
+
+Prompt 7
+Keep the product and layout exactly the same. Change only the background to pale green.
+
+Prompt 8
+Make the text larger and keep the layout.
+
+Prompt 9
+The headline must read exactly: "[exact headline]". Fix only the text.
+
+Prompt 10
+Make three variations with different backgrounds. Keep the [product] unchanged.
+
+Prompt 11
+Remove [the object]. Keep everything else the same.

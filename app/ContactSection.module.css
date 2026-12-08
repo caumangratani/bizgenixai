@@ -19,3 +19,9 @@
 @media(max-width:440px){.primary{font-size:13px;padding:15px 16px;gap:10px}}
 @media(prefers-reduced-motion:reduce){.primary{transition:none}.primary:hover{transform:none}}
 .primary:hover{background:var(--dark);color:#FFFFFF}
+.tool .eyebrow{font-size:16px;color:#306E48;font-family:var(--font-inter),Inter,Arial,sans-serif}
+.tool .intro h2,.tool .intro h2 em{color:#1E6138;font-family:var(--font-fraunces),Fraunces,Georgia,serif;font-weight:600}
+.tool .description{font-size:16px;font-family:var(--font-inter),Inter,Arial,sans-serif}
+.tool .primary{background:#1E6138;color:#FFFFFF;font-family:var(--font-inter),Inter,Arial,sans-serif;font-size:16px;font-weight:600;min-height:44px}
+.tool .primary:hover{background:#154427;color:#FFFFFF}
+@media(max-width:440px){.tool .primary{font-size:16px}}

@@ -50,7 +50,7 @@ export default function Scorecard() {
         <h2>Your AI readiness score</h2>
         {!done ? <p className={styles.empty}>Answer all eight checks to see your total out of 16 and the gap to close first. We do not store or send your answers.</p> : (
           <>
-            <div className={styles.big}><span>Total</span><strong>{total} / 16</strong><small>{band}</small></div>
+            <div className={styles.big}><span>Total</span><strong data-gold="">{total} / 16</strong><small>{band}</small></div>
             <div className={styles.first}>
               <span>Close this gap first</span>
               <strong>{first!.name}</strong>

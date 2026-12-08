@@ -22,7 +22,7 @@ function verdict(a: boolean[]): V {
 export default function ShouldAi() {
   const [a, setA] = useState<(boolean | null)[]>([null, null, null, null, null]);
   const ready = a.every((x) => x !== null); const v = ready ? verdict(a as boolean[]) : null;
-  const box = v?.tone === 'go' ? 'border-sangam bg-sangam-50' : v?.tone === 'care' ? 'border-gold bg-[#FFFBEC]' : 'border-line bg-white';
+  const box = v?.tone === 'go' ? 'border-sangam bg-sangam-50' : v?.tone === 'care' ? 'border-[#1E6138] bg-[#F4F7F5]' : 'border-line bg-white';
   return (
     <section>
       <ol className="space-y-3">

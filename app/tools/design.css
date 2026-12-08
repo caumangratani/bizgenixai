@@ -1,0 +1,19 @@
+/* Floors for every /tools page. Prefixed so the rules stay on this layout. */
+.toolsDesign{font-family:var(--font-inter),Inter,Arial,sans-serif;color:#1F2A24}
+.toolsDesign header nav a{font-size:14px;min-height:44px;display:inline-flex;align-items:center}
+.toolsDesign header :is(a,summary):focus-visible{outline-color:#1E6138}
+.toolsDesign .text-xs{font-size:14px;line-height:1.4}
+.toolsDesign .text-sm{font-size:16px;line-height:1.5}
+.toolsDesign .text-muted{color:#3E4A44}
+.toolsDesign .text-sangam,.toolsDesign .text-sangam-dark{color:#1E6138}
+.toolsDesign .bg-sangam{background-color:#1E6138}
+.toolsDesign .border-sangam{border-color:#1E6138}
+.toolsDesign .bg-sangam-50{background-color:#F4F7F5}
+.toolsDesign button{min-height:44px}
+.toolsDesign label:has(> input[type="checkbox"]),
+.toolsDesign label:has(> input[type="radio"]){display:flex;flex-direction:row;align-items:center;gap:10px;min-height:44px}
+.toolsDesign input[type="checkbox"],
+.toolsDesign input[type="radio"]{width:22px;height:22px;min-width:22px;min-height:22px;margin:0;flex:0 0 auto;accent-color:#1E6138}
+.toolsDesign [data-gold]{border-bottom:4px solid #C8862A}
+.toolsDesign [data-testid="sample-note"]{background:#E8EFEB;color:#154427;font-size:14px;line-height:1.4}
+.toolsDesign a.rounded-full{min-height:44px;display:inline-flex;align-items:center}

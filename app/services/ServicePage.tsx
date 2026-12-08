@@ -105,7 +105,12 @@ export default function ServicePage({ content }: { content: ServiceContent }) {
     ],
   };
 
-  return <div className={`${styles.page}${content.tone === 'forest' ? ` ${styles.forest}` : ''}`} id="top">
+  const pageClass = [
+    styles.page,
+    content.path.startsWith('/tools') ? styles.toolPage : '',
+    content.tone === 'forest' ? styles.forest : '',
+  ].filter(Boolean).join(' ');
+  return <div className={pageClass} id="top">
     <a className={styles.skipLink} href="#main-content">Skip to content</a>
     <Navigation activePath={content.path} theme="light" />
     <main id="main-content">
@@ -217,7 +222,7 @@ export default function ServicePage({ content }: { content: ServiceContent }) {
         <div className={`${styles.container} ${styles.related}`}>{content.related.map(item => <Link key={item.href} href={item.href}>{item.label} <span aria-hidden="true">↗</span></Link>)}</div>
       </section>
 
-      <ContactSection homeHref="/" />
+      <ContactSection homeHref="/" surface={content.path.startsWith('/tools') ? 'tool' : undefined} />
     </main>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
   </div>;
