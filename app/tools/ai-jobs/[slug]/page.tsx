@@ -51,6 +51,17 @@ export default async function AiJobPage({ params }: { params: Promise<{ slug: st
       { label: copy.next.label, href: copy.next.href },
     ],
     extraJsonLd: [{
+      '@type': 'WebApplication',
+      name: job.title,
+      url: `${SITE_URL}${path}`,
+      description: copy.description,
+      applicationCategory: 'BusinessApplication',
+      operatingSystem: 'Any (web browser)',
+      isAccessibleForFree: true,
+      inLanguage: 'en-IN',
+      offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR' },
+      creator: { '@id': `${SITE_URL}/#founder` },
+    }, {
       '@type': 'HowTo',
       name: job.title,
       description: copy.description,

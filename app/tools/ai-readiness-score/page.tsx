@@ -19,7 +19,7 @@ const content: ServiceContent = {
   contactHref: '/contact?intent=custom#contact-form',
   secondaryCta: { label: 'Try the 5-leak score', href: '/tools/five-leak-score' },
   h1: 'AI readiness score: is your business ready for AI?',
-  lead: 'A business is ready for AI when it has one clear problem, a written process, data in one place and a person to own the project. This free AI readiness assessment checks those four and four more. Score each of the eight checks from 0 to 2. It takes about 5 minutes, and your total out of 16 tells you whether to fix the basics, run a pilot or start a build.',
+  lead: 'A business is ready for AI when it has one clear problem, a written process, data in one place and a person to own the project. This free AI readiness assessment, with no sign-up, checks those four and four more. Score each of the eight checks from 0 to 2. It takes about 5 minutes.',
   primaryCta: 'Talk to us about your score',
   tool: <Scorecard />,
   whatTitle: 'How to read your score.',

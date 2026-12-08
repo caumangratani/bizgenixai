@@ -1,7 +1,7 @@
 // Tally, finance and Growth Intelligence guides (owned by Claude; see seo-audit-nov-2026/COORDINATION.md).
 // Rules: general, verifiable guidance. Growth Intelligence facts only from the 20 Nov 2026 GI brochure
 // (Team-Brochure-Kit/Content-Library/04-Product-Growth-Intelligence.md). GI is an AI Chief Value Officer:
-// never "virtual CFO" or "AI CFO" for the product. No GI prices (not ruled). No client results.
+// Growth Intelligence is a virtual CVO (Chief Value Officer), never an outsourced-CFO title. No GI prices (not ruled). No client results.
 // GI MCP: read-only tools at gi.bizgenix.ai/api/mcp for Claude and ChatGPT, company-scoped, expiring, revocable;
 // answers from the latest synced snapshot, not live Tally; drafts never post (GI-Next docs/OPENAI-MCP.md, Nov 2026).
 import type { Guide } from './content';
@@ -103,18 +103,18 @@ export const tallyFinanceGuides: Guide[] = [
   },
   {
     slug: 'chief-value-officer',
-    title: 'CVO Meaning in Business: Chief Value Officer Explained',
+    title: 'CVO Meaning in Business: Full Form and Role Explained',
     h1: 'CVO meaning in business: what is a Chief Value Officer?',
-    description: 'CVO stands for Chief Value Officer, the person who finds where cash and margin are stuck each week. See the role, CVO vs CFO and other full forms of CVO.',
-    answer: 'CVO stands for Chief Value Officer: the finance leader whose job is to find where value is stuck, leaking or waiting in the business every week, and get it moving, not only to close past accounts. A June 2023 ACCA and BDO report based on 100+ CFOs and leaders documented this shift from backward reporting to weekly value decisions. Owner-led Indian businesses rarely have anyone in that seat, which is the gap an AI CVO built on Tally can fill.',
+    description: 'CVO full form and meaning: Chief Value Officer, the role that finds where cash and margin are stuck each week, plus the other full forms of CVO.',
+    answer: 'CVO stands for Chief Value Officer: the role that finds where cash and margin are stuck each week and gets that value moving. Other full forms exist. In Indian government bodies, CVO means Chief Vigilance Officer. Some companies use it for Chief Visionary Officer. This page is about the business role.',
     date: '2026-11-22',
-    updated: '2026-12-03',
+    updated: '2026-12-09',
     tags: ['Chief Value Officer', 'CVO Meaning', 'CFO', 'Finance', 'Growth Intelligence'],
     minutes: 8,
     html: `
 <h2>Why an owner-led company needs a Chief Value Officer</h2>
 <p>A business with ₹10–200 crore of sales usually has a good accountant, a CA who handles compliance, and an owner who carries everything else in their head. Nobody’s job is to read the books every week, rank what matters and follow it through. So the signals arrive late: the customer who stopped ordering in August is noticed in November; the stock that stopped moving is found at the annual count.</p>
-<p>A full-time CVO is expensive and hard to find. A part-time adviser helps but cannot watch every week. That gap is why the role is worth designing deliberately. The weekly seat is the same work as an <a href="/guides/mis-report-in-tally">MIS report in Tally</a> and a <a href="/guides/cash-flow-forecast-from-tally">13-week cash forecast from Tally</a>. Five figures from the books are enough to run the free <a href="/tools/where-is-my-money-stuck">working-capital check</a>, and the <a href="/tally">Tally and finance library</a> holds the rest of the routine.</p>
+<p>A full-time CVO is expensive and hard to find. A part-time adviser helps but cannot watch every week. That gap is why the role is worth designing deliberately. The weekly seat is the same work as an <a href="/guides/mis-report-in-tally">MIS report in Tally</a> and a <a href="/guides/cash-flow-forecast-from-tally">13-week cash forecast from Tally</a>. Five figures from the books are enough to run the free <a href="/tools/where-is-my-money-stuck">working-capital check</a>. The <a href="/tools/five-leak-score">5-leak score</a> shows which leak to open first, and the <a href="/tools/working-capital-calculator">working capital calculator</a> turns the same books into MPBF and drawing power. The <a href="/tally">Tally and finance library</a> holds the rest of the routine.</p>
 <div class="tableWrap"><table>
 <thead><tr><th>Term</th><th>Chief Value Officer (CVO)</th></tr></thead>
 <tbody>
@@ -137,16 +137,16 @@ export const tallyFinanceGuides: Guide[] = [
 <p>For decades the CFO was the person who counted value: closed the books, filed the returns, raised the money and reported to the board. The job has grown. In June 2023, ACCA and BDO published <em>Chief Value Officer: the important evolution of the CFO</em>, based on roundtables and interviews with more than 100 CFOs and business leaders. Its central point is that finance leaders are taking a value-centred approach, looking at what creates and protects value across the business rather than at the financial results alone.</p>
 <p>You do not need to agree on a job title to see the shift. The question a modern finance leader answers is no longer only “what were the numbers?” but “where is value stuck, and what do we do about it this week?”</p>
 
-<h2>CFO, virtual CFO and CVO compared</h2>
+<h2>CFO and CVO compared</h2>
 <div class="tableWrap"><table>
-<thead><tr><th></th><th>CFO</th><th>Virtual CFO</th><th>Chief Value Officer</th></tr></thead>
+<thead><tr><th></th><th>CFO</th><th>Chief Value Officer</th></tr></thead>
 <tbody>
-<tr><td>Main question</td><td>Are the numbers right, funded and compliant?</td><td>The same, part-time and outsourced</td><td>Where is value stuck or leaking, and what moves it?</td></tr>
-<tr><td>Looks at</td><td>Financial results, funding, controls</td><td>Monthly results and plans</td><td>Cash, margin, stock, customers and risk together</td></tr>
-<tr><td>Rhythm</td><td>Monthly close, quarterly board</td><td>A few days a month</td><td>Every week, as the books change</td></tr>
-<tr><td>Output</td><td>Reports, budgets, funding</td><td>MIS and reviews</td><td>Ranked decisions with the money attached, and proof of what changed</td></tr>
+<tr><td>Main question</td><td>Are the numbers right, funded and compliant?</td><td>Where is value stuck or leaking, and what moves it?</td></tr>
+<tr><td>Looks at</td><td>Financial results, funding, controls</td><td>Cash, margin, stock, customers and risk together</td></tr>
+<tr><td>Rhythm</td><td>Monthly close, quarterly board</td><td>Every week, as the books change</td></tr>
+<tr><td>Output</td><td>Reports, budgets, funding</td><td>Ranked decisions with the money attached, and proof of what changed</td></tr>
 </tbody></table></div>
-<p>A CVO does not replace the CA, the auditor or the accountant. Clean, correct books remain the foundation. The CVO uses them. For how Bizgenix AI applies the idea in software, see <a href="/guides/chief-value-officer-ai-finance">Chief Value Officer vs CFO: AI decision support</a>.</p>
+<p>A CVO does not replace the CA, the auditor or the accountant. Clean, correct books remain the foundation. The CVO uses them. Growth Intelligence is a virtual CVO: software for that weekly seat, not a person hired in their place. For how Bizgenix AI applies the idea, see <a href="/guides/chief-value-officer-ai-finance">Chief Value Officer vs CFO: AI decision support</a>.</p>
 
 <h2>What a CVO watches every week</h2>
 <ol>
@@ -178,7 +178,7 @@ export const tallyFinanceGuides: Guide[] = [
       ['What is the full form of CVO?', 'In business and finance, CVO stands for Chief Value Officer. In Indian government bodies and public sector undertakings, CVO stands for Chief Vigilance Officer, a different role that deals with anti-corruption work. Some companies also use CVO for Chief Visionary Officer.'],
       ['What does a Chief Value Officer do?', 'A CVO finds where value is stuck, leaking or waiting across cash, margin, stock, customers and risk, ranks it by money and urgency, and makes sure the right action is taken and its result checked.'],
       ['Is a CVO the same as a CFO?', 'It grows out of the CFO role. A 2023 ACCA and BDO report describes CFOs moving towards a value-focused remit. In practice, the CVO puts more weight on weekly decisions and follow-through than on reporting.'],
-      ['Is a CVO the same as a virtual CFO?', 'No. A virtual CFO is a part-time, outsourced finance professional. A CVO is defined by the job, not by how it is staffed: it can be a person, a team, or AI decision support working with the owner.'],
+      ['Is a CVO the same as an outsourced finance lead?', 'No. An outsourced finance lead is a person engaged part-time. A CVO is the job, however it is staffed: a person, a team, or software working with the owner. Growth Intelligence is a virtual CVO, which means the software side of that job. It does not replace the person or your CA.'],
       ['Can software act as a Chief Value Officer?', 'Software can do the reading, ranking and preparing every week, and keep a record of what happened. Judgement, negotiation and accountability stay with people.'],
       ['Does a CVO replace my CA?', 'No. Your CA keeps the books, audit and compliance correct. A CVO uses those books to decide what to do next.'],
     ],
@@ -196,7 +196,7 @@ export const tallyFinanceGuides: Guide[] = [
     minutes: 8,
     html: `
 <h2>Why 13 weeks</h2>
-<p>Thirteen weeks is one quarter. It is long enough to see a shortfall coming and short enough to forecast with real bills rather than guesses. Monthly forecasts hide the problem: a month can end in surplus while the third week runs the bank into overdraft because salaries and a large supplier fall due before customers pay. The same five Tally figures feed the free <a href="/tools/where-is-my-money-stuck">working-capital check</a>, and the <a href="/guides/cash-conversion-cycle-from-tally">cash conversion cycle</a> explains why the cash and the profit disagree. Put the result next to the <a href="/guides/mis-report-in-tally">monthly MIS report</a>.</p>
+<p>Thirteen weeks is one quarter. It is long enough to see a shortfall coming and short enough to forecast with real bills rather than guesses. Monthly forecasts hide the problem: a month can end in surplus while the third week runs the bank into overdraft because salaries and a large supplier fall due before customers pay. The same five Tally figures feed the free <a href="/tools/where-is-my-money-stuck">working-capital check</a> and the <a href="/tools/working-capital-calculator">working capital calculator</a>, and the <a href="/guides/cash-conversion-cycle-from-tally">cash conversion cycle</a> explains why the cash and the profit disagree. Put the result next to the <a href="/guides/mis-report-in-tally">monthly MIS report</a>.</p>
 
 <h2>What you need from Tally</h2>
 <div class="tableWrap"><table>

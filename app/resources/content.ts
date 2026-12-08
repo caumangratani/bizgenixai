@@ -59,9 +59,9 @@ export const resources: Resource[] = [
   {
     slug: 'ai-prompt-library-for-business',
     kind: 'Free AI guide',
-    title: 'AI Prompt Library for Business: 109 Prompts for Indian MSMEs (Free PDF)',
+    title: 'AI Prompt Library for Business: 109 Free Prompts (PDF)',
     h1: 'The AI Prompt Library: 109 business prompts for Indian MSMEs',
-    description: 'Free 77-page PDF: 109 copy-paste AI prompts across 12 departments, each with when to use it, the best model and a tweak tip. Tested on real Indian MSME work. No coding needed.',
+    description: 'Free 77-page PDF with 109 copy-paste AI prompts across 12 departments, each with when to use it, the best model and a tweak tip. Fill in a short form.',
     summary: 'A working reference, not a coffee-table book. 109 prompts across 12 departments, each written for a real business moment, tagged with the AI model it works best in, and with one tweak that makes it fit your business.',
     inside: [
       '109 copy-paste prompts across 12 departments, from sales and marketing to finance, HR, legal and operations',
@@ -77,6 +77,7 @@ export const resources: Resource[] = [
     sample: [{"title": "#001 Lead Qualifier Agent", "text": "When a new enquiry arrives on WhatsApp, a form or email and you want it scored in 60 seconds on budget, timing, authority and problem fit."}, {"title": "#003 Weekly Pipeline Review", "text": "Every Monday morning: prioritise the week in 20 minutes, with one next action per deal and a WhatsApp opener to break the ice."}, {"title": "#004 Objection Handler", "text": "When a prospect pushes back on price, timing or trust: the real objection underneath, three response styles and the next message in under 80 words."}, {"title": "#008 Lost-Deal Autopsy", "text": "A deal just died and you want the truth, not comfort."}],
     faqs: [["How many prompts are in the library?", "109 prompts across 12 departments, each with when to use it, the best model, the prompt and a tweak tip."], ["Do I need coding knowledge?", "No. Every prompt is copy-paste ready; you fill in the parts in [BRACKETS]."], ["Which AI tools does it work with?", "Claude, ChatGPT, Gemini and Perplexity. Each prompt is tagged with the model it works best in."]],
     related: [
+      { label: '101 free AI jobs and prompts', href: '/tools/ai-jobs' },
       { label: 'Corporate AI training', href: '/corporate-ai-training' },
       { label: 'Business processes to automate with AI', href: '/blog/business-processes-to-automate-with-ai' },
     ],
@@ -216,9 +217,9 @@ export const resources: Resource[] = [
     slug: 'monthly-mis-report-format-excel',
     kind: 'Free template',
     format: 'Excel',
-    title: 'Monthly MIS Report Format in Excel (Free Template)',
+    title: 'Monthly MIS Report Format in Excel: Free Download',
     h1: 'Monthly MIS report format in Excel: a free nine-page template',
-    description: 'Free Excel template for a monthly MIS report: summary, profit, cash, receivables, payables, stock, sales, expenses and statutory dues, with formulas and a filled sample.',
+    description: 'Free Excel download of a monthly MIS report format: summary, profit, cash, receivables, payables, stock, sales, expenses and dues, with formulas.',
     summary: 'A ready monthly MIS format for an owner-run business. Nine sheets, one for each page of the pack, with the change and percentage columns already worked out. Type your Tally figures into the yellow cells, and the summary page fills itself.',
     inside: [
       'Nine sheets in a fixed order: summary, profit, cash, receivables, payables, stock, sales, expenses and statutory dues',

@@ -6,7 +6,7 @@
 export type KitPage = {
   slug: string;
   /** Catalog group on /tools (app/tools/catalog.ts). */
-  group: 'start-here' | 'money' | 'gst' | 'decide';
+  group: 'gst-tax' | 'payroll-hr' | 'documents' | 'finance' | 'ai';
   name: string;
   /** Short line for the /tools card. */
   card: string;
@@ -31,7 +31,7 @@ const JOBS = { label: '101 AI jobs for business owners', href: '/tools/ai-jobs' 
 
 export const KIT_PAGES: KitPage[] = [
   {
-    slug: 'six-leak-check', group: 'start-here', time: '2 minutes',
+    slug: 'six-leak-check', group: 'ai', time: '2 minutes',
     name: 'The Six-Leak Check',
     card: 'Twelve quick answers show which of the six leaks costs your business most, and the three AI jobs to start with.',
     title: 'Six-Leak Check: Where Is Your Business Leaking? | Bizgenix AI',
@@ -65,7 +65,7 @@ export const KIT_PAGES: KitPage[] = [
     related: [HUB, JOBS, { label: 'Should AI do this job?', href: '/tools/should-ai-do-this-job' }, { label: 'AI consulting', href: '/ai-consulting' }, { label: 'About Dr. CA Umang Ratani', href: '/about/umang-ratani' }],
   },
   {
-    slug: 'should-ai-do-this-job', group: 'start-here', time: '10 seconds',
+    slug: 'should-ai-do-this-job', group: 'ai', time: '10 seconds',
     name: 'Should AI Do This Job?',
     card: 'Five yes-or-no taps tell you whether to hand a job to AI today, as a draft only, or not at all.',
     title: 'Should AI Do This Job? A 5-Question Test | Bizgenix AI',
@@ -97,13 +97,13 @@ export const KIT_PAGES: KitPage[] = [
     related: [HUB, JOBS, { label: 'The six-leak check', href: '/tools/six-leak-check' }, { label: 'Manual-hours cost calculator', href: '/tools/manual-hours-cost-calculator' }, { label: 'Scale With AI events', href: '/scale-with-ai' }],
   },
   {
-    slug: 'receivables-aging', group: 'money', time: 'Drop one file',
+    slug: 'receivables-aging', group: 'finance', time: 'Drop one file',
     name: 'Receivables Aging Analyzer',
-    card: 'Drop your outstanding-bills export from Tally, Zoho or Excel and see who is 30, 60 and 90+ days late.',
+    card: 'Drop your outstanding-bills export from Tally or Excel and see who is 30, 60 and 90+ days late.',
     title: 'Receivables Aging Report from Tally or Excel, Free | Bizgenix AI',
     description: 'Free receivables aging report. Drop outstanding bills from Tally, Zoho or Excel and see who owes what at 0-30, 31-60, 61-90 and 90+ days. Nothing uploaded.',
     h1: 'Receivables aging analyzer: see who is late, by how much.',
-    lead: 'A receivables aging report groups what customers owe by how late it is: current, 30, 60 and 90+ days. Drop your outstanding-bills export from Tally, Zoho, QuickBooks or Excel and get the aging table in seconds, without uploading the file anywhere.',
+    lead: 'A free debtors ageing report groups what customers owe by how late it is, with no sign-up: current, 30, 60 and 90+ days. Drop your outstanding-bills export from Tally or Excel and get the aging table in your browser.',
     whatTitle: 'What you get.',
     whatIntro: 'One file in, a table you can act on today.',
     items: [
@@ -128,7 +128,7 @@ export const KIT_PAGES: KitPage[] = [
     related: [HUB, { label: 'Payment follow-up call list', href: '/tools/payment-follow-up-call-list' }, { label: 'Late-payment interest calculator', href: '/tools/late-payment-interest' }, { label: 'Where is my money stuck?', href: '/tools/where-is-my-money-stuck' }, { label: 'Growth Intelligence for Tally', href: '/products/growth-intelligence' }],
   },
   {
-    slug: 'payment-follow-up-call-list', group: 'money', time: 'Drop one file',
+    slug: 'payment-follow-up-call-list', group: 'finance', time: 'Drop one file',
     name: 'Payment Follow-up Call List',
     card: 'Your outstanding list, ranked by amount and days late, with a WhatsApp reminder ready for each customer.',
     title: 'Payment Follow-up List with WhatsApp Reminders, Free | Bizgenix AI',
@@ -159,13 +159,13 @@ export const KIT_PAGES: KitPage[] = [
     related: [HUB, { label: 'Receivables aging analyzer', href: '/tools/receivables-aging' }, { label: 'Late-payment interest calculator', href: '/tools/late-payment-interest' }, { label: 'BizChat WhatsApp automation', href: '/products/bizchat' }, { label: 'Growth Intelligence for Tally', href: '/products/growth-intelligence' }],
   },
   {
-    slug: 'late-payment-interest', group: 'money', time: '1 minute',
+    slug: 'late-payment-interest', group: 'finance', time: '1 minute',
     name: 'Late-Payment Interest Calculator',
     card: 'Interest owed on an overdue bill at the rate in your terms, with wording for a polite notice.',
     title: 'Late Payment Interest Calculator for Overdue Bills | Bizgenix AI',
     description: 'Free late payment interest calculator. Enter the bill, due date and the rate in your terms to see interest owed to date, with wording for a polite notice.',
-    h1: 'Late-payment interest calculator.',
-    lead: 'Work out the interest due on an overdue bill at the rate written in your terms. Enter the amount, the due date and the rate, and get the interest to date with wording for a polite notice to the customer.',
+    h1: 'Free late-payment interest calculator.',
+    lead: 'Work out the interest due on an overdue bill in India at the rate written in your terms. It is free, with no sign-up. Enter the amount, the due date and the rate, and get the interest to date.',
     whatTitle: 'What you get.',
     whatIntro: 'A number you can quote and a line you can send.',
     items: [
@@ -189,13 +189,13 @@ export const KIT_PAGES: KitPage[] = [
     related: [HUB, { label: 'Payment follow-up call list', href: '/tools/payment-follow-up-call-list' }, { label: 'Receivables aging analyzer', href: '/tools/receivables-aging' }, { label: 'Where is my money stuck?', href: '/tools/where-is-my-money-stuck' }],
   },
   {
-    slug: 'margin-markup-calculator', group: 'money', time: '1 minute',
+    slug: 'margin-markup-calculator', group: 'finance', time: '1 minute',
     name: 'Margin and Markup Calculator',
     card: 'Switch between margin and markup, with or without GST, before you set a price.',
     title: 'Margin vs Markup Calculator, with GST | Bizgenix AI',
     description: 'Free margin and markup calculator. Enter your cost and a price, target margin or target markup, add GST if you like, and see both numbers side by side.',
-    h1: 'Margin and markup calculator.',
-    lead: 'Margin is profit as a share of the selling price; markup is profit as a share of cost, so a 25% markup is only a 20% margin. Enter your cost and a price, margin or markup and see all three side by side, with GST if you need it.',
+    h1: 'Free profit margin calculator for India.',
+    lead: 'Margin is profit as a share of the selling price; markup is profit as a share of cost, so a 25% markup is only a 20% margin. This free calculator works in rupees, with GST if the price needs it, and with no sign-up.',
     whatTitle: 'What you get.',
     whatIntro: 'The two numbers people mix up, side by side.',
     items: [
@@ -219,14 +219,14 @@ export const KIT_PAGES: KitPage[] = [
     related: [HUB, { label: 'Break-even calculator', href: '/tools/break-even-calculator' }, { label: 'GST calculator', href: '/tools/gst-calculator' }, { label: 'Growth Intelligence for Tally', href: '/products/growth-intelligence' }],
   },
   {
-    slug: 'break-even-calculator', group: 'money', time: '1 minute',
+    slug: 'break-even-calculator', group: 'finance', time: '1 minute',
     name: 'Break-even Calculator',
     card: 'The units and sales you need each month to cover fixed costs, and how a price change moves it.',
     title: 'Break-even Calculator for Small Business | Bizgenix AI',
     description: 'Free break-even calculator for small businesses. Enter fixed costs, price and variable cost per unit to see the units and sales needed to cover costs.',
-    h1: 'Break-even calculator.',
-    lead: 'Your break-even point is the sales you need to cover fixed costs, after the variable cost of each unit. Enter monthly fixed costs, your price and the variable cost per unit to see the units and sales needed, then try a higher price or a lower cost.',
-    whatTitle: 'What you get.',
+    h1: 'Business break-even point calculator.',
+    lead: 'A business break-even point is the sales you need to cover fixed costs, after the variable cost of each unit. This free calculator needs no sign-up: enter monthly fixed costs, your price and the variable cost per unit.',
+    whatTitle: 'Break-even analysis, in one number.',
     whatIntro: 'One number every owner should know by heart.',
     items: [
       { title: 'Break-even units', text: 'How many units a month cover your fixed costs.' },
@@ -249,15 +249,15 @@ export const KIT_PAGES: KitPage[] = [
     related: [HUB, { label: 'Margin and markup calculator', href: '/tools/margin-markup-calculator' }, { label: 'Where is my money stuck?', href: '/tools/where-is-my-money-stuck' }, { label: 'Growth Intelligence for Tally', href: '/products/growth-intelligence' }],
   },
   {
-    slug: 'gst-calculator', group: 'gst', time: '30 seconds',
+    slug: 'gst-calculator', group: 'gst-tax', time: '30 seconds',
     name: 'GST Calculator',
     card: 'Add GST to a price or take it out, with the CGST and SGST split.',
-    title: 'GST Calculator: Add or Remove GST, CGST and SGST | Bizgenix AI',
-    description: 'Free GST calculator for India. Add GST to a price or remove it from an inclusive amount at the rates in use since 22 Sep 2025, with the CGST and SGST split.',
-    h1: 'GST calculator: add or remove GST.',
-    lead: 'Add GST to a base price, or take GST out of an amount that already includes it, and see the CGST and SGST split. Enter the amount, pick the rate and choose inclusive or exclusive.',
-    whatTitle: 'What you get.',
-    whatIntro: 'The three numbers you need on a quote or bill.',
+    title: 'Free GST Calculator India: Add or Remove GST, CGST, SGST',
+    description: 'Free GST calculator for India, no sign-up. Add or remove GST from a price, see the CGST and SGST split, at the rates in force since 22 Sep 2025.',
+    h1: 'Free GST calculator for India, online.',
+    lead: 'This GST calculator for India runs online in your browser, free, with no sign-up. Add GST to a base price, or remove GST from a price that already includes it (a reverse GST calculation), and see the CGST, SGST or IGST split.',
+    whatTitle: 'GST inclusive and exclusive price.',
+    whatIntro: 'The GST rates list for 2026 follows the rates in force since 22 September 2025. Confirm the rate for your HSN or SAC with your accountant.',
     items: [
       { title: 'Base price', text: 'The amount before GST.' },
       { title: 'GST amount', text: 'At the rate you pick.' },
@@ -274,13 +274,14 @@ export const KIT_PAGES: KitPage[] = [
       { q: 'How do I remove GST from an inclusive price?', a: 'Divide the inclusive amount by one plus the GST rate. For 1,180 at 18%, the base is 1,180 / 1.18 = 1,000 and the GST is 180.' },
       { q: 'When is GST split into CGST and SGST?', a: 'For a sale within the same state, GST is split equally into CGST and SGST. For a sale to another state, the whole amount is IGST.' },
       { q: 'Which GST rates does the calculator use?', a: 'The common rates since the change of 22 September 2025: 0%, 5%, 18% and 40%, plus 3% for gold and jewellery and 12% for a few items. The rate for your item depends on its HSN or SAC code, so confirm it with your accountant.' },
+      { q: 'Do I need to sign up to use this GST calculator?', a: 'No. It runs in your browser, and nothing you type is sent to Bizgenix AI.' },
       PRIVACY_FAQ,
     ],
     next: { label: 'Growth Intelligence', href: '/products/growth-intelligence', cta: 'See Growth Intelligence for Tally' },
     related: [HUB, { label: 'GST reconciliation tool', href: '/tools/gst-reconciliation' }, { label: 'Margin and markup calculator', href: '/tools/margin-markup-calculator' }, { label: 'Tally and finance guides', href: '/tally' }, { label: 'Business guides', href: '/guides' }],
   },
   {
-    slug: 'speed-to-lead-calculator', group: 'decide', time: '1 minute',
+    slug: 'speed-to-lead-calculator', group: 'ai', time: '1 minute',
     name: 'Speed-to-Lead Calculator',
     card: 'What slow replies to enquiries cost you each month, from your own numbers.',
     title: 'Speed-to-Lead Calculator: What Slow Replies Cost | Bizgenix AI',
@@ -310,7 +311,7 @@ export const KIT_PAGES: KitPage[] = [
     related: [HUB, { label: 'Reply to every enquiry within 5 minutes (AI job)', href: '/tools/ai-jobs/reply-to-every-new-enquiry-within-5-minutes' }, { label: 'Bizgenix AI CRM', href: '/products/ai-crm' }, { label: 'Voice AI', href: '/products/voice-ai' }],
   },
   {
-    slug: 'manual-hours-cost-calculator', group: 'decide', time: '2 minutes',
+    slug: 'manual-hours-cost-calculator', group: 'ai', time: '2 minutes',
     name: 'Manual-Hours Cost Calculator',
     card: 'What hand-typed, repeat work costs your business per month and per year.',
     title: 'Manual Work Cost Calculator: Repeat Tasks per Year | Bizgenix AI',

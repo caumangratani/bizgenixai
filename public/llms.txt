@@ -34,7 +34,7 @@
 
 ## People
 
-- Founder: Dr. CA Umang Ratani, AI and business consultant, Chartered Accountant, TEDx speaker, and lead trainer of Scale With AI. Has trained 2,100+ people on AI physically in the last two years and 20,000+ professionals across his career; addressed 700+ apparel professionals at CMAI Mumbai (3 Jun 2026) and spoke at the AI Summit, Gurugram (7 Sep 2026). Press: the CMAI masterclass was reported by Indian Textile Journal, InFashion Business, Screen Print India and Indian Apparel (June 2026); the Gurugram summit by Dainik Jagran (9 Sep 2026). Links: https://bizgenix.ai/about/umang-ratani#press https://www.umangratani.com/
+- Founder: Dr. CA Umang Ratani, AI and business consultant, Chartered Accountant, TEDx speaker, and lead trainer of Scale With AI. Has trained 2,100+ people on AI in person. Bizgenix AI has built 110+ AI solutions for 60+ organisations across 20+ industries. He addressed 700+ apparel professionals at CMAI Mumbai (3 Jun 2026) and spoke at the AI Summit, Gurugram (7 Sep 2026). Press: the CMAI masterclass was reported by Indian Textile Journal, InFashion Business, Screen Print India and Indian Apparel (June 2026); the Gurugram summit by Dainik Jagran (9 Sep 2026). Links: https://bizgenix.ai/about/umang-ratani#press https://www.umangratani.com/
 
 ## Services
 
@@ -61,7 +61,7 @@ Guides for business owners and finance teams whose books are in Tally. Hub: http
 - Recover pending payments from dealers faster (weekly collection routine from Tally): https://bizgenix.ai/guides/recover-pending-payments-from-dealers
 - Tally to ChatGPT/Claude: four routes including Tally's own TallyPrime MCP (listed Sep 2026) and Growth Intelligence's read-only MCP: https://bizgenix.ai/guides/connect-tally-to-ai-mcp
 - [Connect Tally to AI: the Tally API, connectors and MCP explained](https://bizgenix.ai/guides/connect-tally-to-ai-mcp)
-- [What is a Chief Value Officer (CVO)? CFO vs virtual CFO vs CVO](https://bizgenix.ai/guides/chief-value-officer)
+- [CVO meaning: Chief Value Officer, full form and role](https://bizgenix.ai/guides/chief-value-officer)
 - [13-week cash flow forecast from Tally, step by step](https://bizgenix.ai/guides/cash-flow-forecast-from-tally)
 - [AI in accounting for Tally businesses: what works today](https://bizgenix.ai/guides/ai-in-accounting-for-tally-businesses)
 - [The owner's weekly Tally review: ten numbers to read every Monday](https://bizgenix.ai/guides/tally-weekly-owner-review)
@@ -113,7 +113,7 @@ Guides for business owners and finance teams whose books are in Tally. Hub: http
 Answer-first guides by the Bizgenix AI team. Each opens with a short answer.
 
 - [MIS report in Tally: format, reports to use and what to read](https://bizgenix.ai/guides/mis-report-in-tally)
-- [Virtual CFO: what it is, what it does and when software helps](https://bizgenix.ai/guides/virtual-cfo)
+- [Outsourced finance lead: the role, and Growth Intelligence as a virtual CVO](https://bizgenix.ai/guides/virtual-cfo)
 - [WhatsApp automation for business: what you can automate and what it takes](https://bizgenix.ai/guides/whatsapp-automation-for-business)
 - [Gujarati voice AI agent: what it can do, what it costs and how to test one](https://bizgenix.ai/guides/gujarati-voice-ai-agent)
 - [All guides](https://bizgenix.ai/guides)
@@ -185,3 +185,90 @@ Dr. CA Umang Ratani teaches AI for business on video in Hindi and Hinglish. Each
 - Office: G-13, Silver Radiance-2, Science City Road, Sola, Ahmedabad 380060, India
 
 - [Choosing an AI consultant in India](https://bizgenix.ai/guides/how-to-choose-an-ai-consultant-india): discovery, trial evidence, ownership and running-cost questions.
+
+## Free tools, complete list
+
+Every free tool on bizgenix.ai. Each one is free and runs in the browser. No login.
+
+### GST and tax
+- [GST Reconciliation Tool](https://bizgenix.ai/tools/gst-reconciliation): Match your GSTR-2B with your Tally purchase register. See what matches, what is missing, and the ITC at risk, then download an Excel report. Free, runs in the browser.
+- [Compliance calendar](https://bizgenix.ai/tools/compliance-calendar): GST, TDS, advance tax, PF, ESIC and professional tax dates for FY 2026-27, with an Excel list and a phone calendar file. Free, runs in the browser.
+- [TDS calculator](https://bizgenix.ai/tools/tds-calculator): TDS for FY 2026-27 on salary, rent, professional fees and the other common payments, with interest and the deposit date. Free, runs in the browser.
+- [GST Calculator](https://bizgenix.ai/tools/gst-calculator): Add GST to a price or take it out, with the CGST and SGST split. Free, runs in the browser.
+
+### Finance analysis
+- [Where Is My Money Stuck?](https://bizgenix.ai/tools/where-is-my-money-stuck): Debtor days, stock days, creditor days and the cash cycle from five Tally figures, and what collecting 15 days faster would free. Free, runs in the browser.
+- [Ratio analysis calculator](https://bizgenix.ai/tools/ratio-analysis-calculator): Current ratio, quick ratio, DSCR and the rest, each with its formula, from one balance sheet and profit and loss. Free, runs in the browser.
+- [Working capital calculator](https://bizgenix.ai/tools/working-capital-calculator): Net working capital, the cash cycle, the turnover method, MPBF and drawing power. Margins stay editable. Free, runs in the browser.
+- [Receivables Aging Analyzer](https://bizgenix.ai/tools/receivables-aging): Drop your outstanding-bills export from Tally, Zoho or Excel and see who is 30, 60 and 90+ days late. Free, runs in the browser.
+- [Payment Follow-up Call List](https://bizgenix.ai/tools/payment-follow-up-call-list): Your outstanding list, ranked by amount and days late, with a WhatsApp reminder ready for each customer. Free, runs in the browser.
+- [Late-Payment Interest Calculator](https://bizgenix.ai/tools/late-payment-interest): Interest owed on an overdue bill at the rate in your terms, with wording for a polite notice. Free, runs in the browser.
+- [Margin and Markup Calculator](https://bizgenix.ai/tools/margin-markup-calculator): Switch between margin and markup, with or without GST, before you set a price. Free, runs in the browser.
+- [Break-even Calculator](https://bizgenix.ai/tools/break-even-calculator): The units and sales you need each month to cover fixed costs, and how a price change moves it. Free, runs in the browser.
+
+### AI
+- [The 5-Leak Score](https://bizgenix.ai/tools/five-leak-score): Score five leaks from 0 to 2: after-hours enquiries, follow-ups, cash collection, visibility of numbers and owner approvals. Free, runs in the browser.
+- [AI Readiness Score](https://bizgenix.ai/tools/ai-readiness-score): A free AI readiness assessment: eight checks from 0 to 2, covering problem, process, data, owner, team, rules, measurement and budget. Free, runs in the browser.
+- [The Six-Leak Check](https://bizgenix.ai/tools/six-leak-check): Twelve quick answers show which of the six leaks costs your business most, and the three AI jobs to start with. Free, runs in the browser.
+- [Should AI Do This Job?](https://bizgenix.ai/tools/should-ai-do-this-job): Five yes-or-no taps tell you whether to hand a job to AI today, as a draft only, or not at all. Free, runs in the browser.
+- [Speed-to-Lead Calculator](https://bizgenix.ai/tools/speed-to-lead-calculator): What slow replies to enquiries cost you each month, from your own numbers. Free, runs in the browser.
+- [Manual-Hours Cost Calculator](https://bizgenix.ai/tools/manual-hours-cost-calculator): What hand-typed, repeat work costs your business per month and per year. Free, runs in the browser.
+- [101 AI jobs for business owners](https://bizgenix.ai/tools/ai-jobs): Ready prompts for 101 weekly jobs, grouped by leak. Each prompt says what a person still checks. No login. Free, runs in the browser.
+
+## Guides, complete list
+
+Every guide on bizgenix.ai.
+
+- [How to choose an AI consultant in India](https://bizgenix.ai/guides/how-to-choose-an-ai-consultant-india)
+- [From Tally connector to business dashboard: what should you verify?](https://bizgenix.ai/guides/tally-connector-business-dashboard)
+- [Tally with MCP: how an AI assistant can work with accounting context](https://bizgenix.ai/guides/tally-mcp-ai-assistant)
+- [What is an AI Chief Value Officer, and how does it support a CFO?](https://bizgenix.ai/guides/chief-value-officer-ai-finance)
+- [What should a business owner review in a finance dashboard?](https://bizgenix.ai/guides/finance-dashboard-owner-review)
+- [How do you compare the full cost of AI sales automation?](https://bizgenix.ai/guides/compare-ai-sales-automation-costs)
+- [How should you evaluate corporate AI training?](https://bizgenix.ai/guides/evaluate-corporate-ai-training)
+- [How should an Indian sales team choose a WhatsApp CRM?](https://bizgenix.ai/guides/whatsapp-crm-for-indian-sales-teams)
+- [How do you know an AI automation pilot is ready for everyday work?](https://bizgenix.ai/guides/evaluate-ai-automation-pilot)
+- [What should a Tally receivables dashboard show?](https://bizgenix.ai/guides/tally-receivables-dashboard-checklist)
+- [MIS report in Tally: the format, the reports to use and what an owner should read](https://bizgenix.ai/guides/mis-report-in-tally)
+- [Outsourced finance lead: what the role does, and where software takes part of it](https://bizgenix.ai/guides/virtual-cfo)
+- [WhatsApp automation for business: what you can automate and what it takes](https://bizgenix.ai/guides/whatsapp-automation-for-business)
+- [How to connect Tally to AI: the Tally API, connectors and MCP, explained for owners](https://bizgenix.ai/guides/connect-tally-to-ai-mcp)
+- [CVO meaning in business: what is a Chief Value Officer?](https://bizgenix.ai/guides/chief-value-officer)
+- [How to build a 13-week cash flow forecast from your Tally data](https://bizgenix.ai/guides/cash-flow-forecast-from-tally)
+- [AI in accounting for Tally businesses: what works today, what does not, and where to start](https://bizgenix.ai/guides/ai-in-accounting-for-tally-businesses)
+- [The owner’s weekly Tally review: ten numbers to read every Monday, and what to do about each](https://bizgenix.ai/guides/tally-weekly-owner-review)
+- [How to recover pending payments from dealers faster, without hiring more staff](https://bizgenix.ai/guides/recover-pending-payments-from-dealers)
+- [Tally dashboard and analytics software compared: six kinds of tool, and which one an owner needs](https://bizgenix.ai/guides/tally-dashboard-software-compared)
+- [How to hire an AI development company in India: a buyer’s guide for US, UK, UAE and Singapore businesses](https://bizgenix.ai/guides/hire-ai-development-company-india)
+- [AI agents for small business: what they can do today, what they cannot, and how to start](https://bizgenix.ai/guides/ai-agents-for-small-business)
+- [How much does it cost to build an AI automation or AI agent? What drives the price in USD](https://bizgenix.ai/guides/cost-to-build-ai-automation-or-agent)
+- [Corporate AI training: how to plan a programme that changes how your teams work](https://bizgenix.ai/guides/corporate-ai-training-plan)
+- [A one-day AI workshop for business owners: what a good day covers and what you should walk out with](https://bizgenix.ai/guides/one-day-ai-workshop-for-business-owners)
+- [How to choose an AI course in India: a checklist for business owners and professionals](https://bizgenix.ai/guides/how-to-choose-an-ai-course-india)
+- [AI training in Gujarati for small businesses: how to choose it and what your team should learn](https://bizgenix.ai/guides/ai-training-in-gujarati-for-small-businesses)
+- [Claude Projects vs Claude Cowork: which one should you use, and for what?](https://bizgenix.ai/guides/claude-projects-vs-cowork)
+- [AI training in India for business owners and company teams: 10 providers compared (2026)](https://bizgenix.ai/guides/ai-training-providers-india)
+- [Monthly MIS report format: nine pages an owner will read, with a free Excel template](https://bizgenix.ai/guides/monthly-mis-report-format)
+- [Which reports to prepare every month in Tally: a month-end list of twelve](https://bizgenix.ai/guides/monthly-reports-in-tally)
+- [MIS report for a manufacturing company: the format, twelve KPIs and where each number comes from](https://bizgenix.ai/guides/mis-report-for-manufacturing-company)
+- [Types of MIS reports: eight kinds, with examples and who reads each](https://bizgenix.ai/guides/types-of-mis-reports)
+- [How to find dead stock in Tally before you place the next purchase order](https://bizgenix.ai/guides/dead-stock-inventory-ageing-in-tally)
+- [How to work out your cash conversion cycle from Tally, and shorten it](https://bizgenix.ai/guides/cash-conversion-cycle-from-tally)
+- [Gujarati voice AI agent: what it can do, what it costs and how to test one](https://bizgenix.ai/guides/gujarati-voice-ai-agent)
+- [GSTR-2B vs purchase register reconciliation: the monthly steps](https://bizgenix.ai/guides/gstr-2b-vs-purchase-register-reconciliation)
+- [GST reconciliation format in Excel, with the formulas](https://bizgenix.ai/guides/gst-reconciliation-format-excel)
+- [Invoice Management System (IMS) in GST, explained for business owners](https://bizgenix.ai/guides/invoice-management-system-ims-gst)
+- [GSTR-1 vs GSTR-3B reconciliation: why they differ and what to do](https://bizgenix.ai/guides/gstr-1-vs-gstr-3b-reconciliation)
+- [ITC mismatch checklist: find and fix the gap before a notice does](https://bizgenix.ai/guides/itc-mismatch-checklist)
+- [GST return due dates FY 2026-27: GSTR-1, GSTR-3B, QRMP and GSTR-9](https://bizgenix.ai/guides/gst-return-due-dates)
+- [Advance tax due dates FY 2026-27: 15 June, September, December and March](https://bizgenix.ai/guides/advance-tax-due-dates)
+- [TDS due dates FY 2026-27: payment, quarterly statements and certificates](https://bizgenix.ai/guides/tds-due-dates)
+- [GSTR-9 for FY 2025-26: due 31 December 2026, who must file, and a 10-step checklist](https://bizgenix.ai/guides/gstr-9-due-date-and-checklist)
+- [TDS rate chart FY 2026-27: section 393 with the old section numbers](https://bizgenix.ai/guides/tds-rate-chart-fy-2026-27)
+- [TDS on rent FY 2026-27: rate, the ₹50,000 limit and examples](https://bizgenix.ai/guides/tds-on-rent)
+- [TDS on professional fees, technical services and commission](https://bizgenix.ai/guides/tds-on-professional-fees-and-commission)
+- [TDS interest and late fee: 1%, 1.5% and ₹200 a day, explained](https://bizgenix.ai/guides/tds-interest-and-late-fee)
+- [Ratio analysis: 20 formulas every business owner should track, with a worked example](https://bizgenix.ai/guides/ratio-analysis-formulas)
+- [Cash flow statement format, indirect method, with an example from a simple set of figures](https://bizgenix.ai/guides/cash-flow-statement-format)
+- [Working capital for small businesses: how much you need, how banks lend, and 10 ways to free cash](https://bizgenix.ai/guides/working-capital-management)
+- [DSCR and interest coverage ratio: what banks look at before a loan](https://bizgenix.ai/guides/dscr-interest-coverage-ratio)
