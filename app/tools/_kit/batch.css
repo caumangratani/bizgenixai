@@ -1,43 +1,44 @@
 /* Batch A tools. Forest and gold, inside the toolkit's .kit scope. Mobile first at 390px. */
 .kit .ba{color:#1F2A24;font-size:16px;line-height:1.5}
-.kit .ba-privacy{margin:0 0 8px;padding:10px 12px;border-radius:12px;background:#F4F7F5;color:#306E48;font-size:15px}
-.kit .ba-byline{margin:0 0 14px;font-size:14px;color:#306E48}
+.kit .ba-privacy{margin:0 0 12px;padding:10px 14px;border-radius:12px;background:#E8EFEB;color:#154427;font-size:16px}
+.kit .ba-byline{margin:0 0 14px;font-size:16px;color:#306E48}
 .kit .ba-byline a{color:#1E6138;text-decoration:underline;text-underline-offset:3px}
 .kit .ba-actions{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
 .kit .ba-btn,.kit .ba-ghost,.kit .ba-sample,.kit .ba-chip{
   display:inline-flex;align-items:center;justify-content:center;gap:8px;
-  min-height:44px;padding:10px 14px;border-radius:12px;font-size:15px;font-weight:600;
+  min-height:44px;padding:10px 16px;border-radius:12px;font-size:16px;font-weight:600;
   line-height:1.2;cursor:pointer;text-decoration:none;border:1px solid transparent
 }
 .kit .ba-btn{background:#1E6138;color:#fff}
 .kit .ba-btn:hover{background:#306E48}
 .kit .ba-ghost{background:#fff;border-color:#769E85;color:#1F2A24}
-.kit .ba-sample{background:#FBF3DF;border:1px dashed #C8862A;color:#8A6210}
+.kit .ba-sample{background:#E8EFEB;border:1px dashed #1E6138;color:#154427}
 .kit .ba-chip{background:#fff;border-color:#769E85;color:#1F2A24}
 .kit .ba-chip[aria-pressed="true"]{background:#1E6138;border-color:#1E6138;color:#fff}
-.kit .ba-card{border:1px solid #E4E2D8;border-radius:16px;background:#fff;padding:14px;margin:0 0 14px}
-.kit .ba-card h2,.kit .ba-card h3{font-family:Georgia,"Iowan Old Style",Palatino,serif;font-weight:600;letter-spacing:-.02em;color:#1E6138}
-.kit .ba-card h2{font-size:1.35rem;margin:0 0 8px}
-.kit .ba-card h3{font-size:1.05rem;margin:0 0 6px}
+.kit .ba-card{border:1px solid #BCD0C3;border-radius:16px;background:#fff;padding:16px;margin:0 0 16px;box-shadow:0 1px 2px rgba(21,68,39,.06)}
+@media(min-width:800px){.kit .ba-card{padding:24px}}
+.kit .ba-card h2,.kit .ba-card h3{font-family:var(--font-fraunces),Fraunces,Georgia,serif;font-weight:600;letter-spacing:-.02em;color:#1E6138}
+.kit .ba-card h2{font-size:1.5rem;line-height:1.2;margin:0 0 12px}
+.kit .ba-card h3{font-size:1.2rem;line-height:1.25;margin:0 0 8px}
 .kit .ba-grid{display:grid;gap:12px}
 @media(min-width:800px){.kit .ba-grid.cols-2{grid-template-columns:1fr 1fr}}
-.kit .ba label{display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:600}
+.kit .ba label{display:flex;flex-direction:column;gap:6px;font-size:16px;font-weight:600;color:#1F2A24}
 .kit .ba input,.kit .ba select,.kit .ba textarea{
   width:100%;min-height:44px;padding:10px 12px;border:1px solid #769E85;border-radius:10px;
-  background:#fff;color:#1F2A24;font:16px/1.4 Inter,Arial,sans-serif;font-variant-numeric:tabular-nums
+  background:#fff;color:#1F2A24;font:16px/1.4 var(--font-inter),Inter,Arial,sans-serif;font-variant-numeric:tabular-nums
 }
 .kit .ba textarea{min-height:88px}
 .kit .ba input:focus,.kit .ba select:focus,.kit .ba textarea:focus{outline:2px solid #1E6138;outline-offset:1px}
-.kit .ba-hint{font-size:13px;font-weight:400;color:#306E48}
-.kit .ba-check{flex-direction:row;align-items:center;gap:8px;font-weight:500;min-height:44px}
-.kit .ba-check input{width:20px;height:20px;min-height:20px}
-.kit .ba-hero{font-variant-numeric:tabular-nums;font-size:2rem;line-height:1.1;font-weight:700;color:#1E6138;border-bottom:3px solid #C8862A;display:inline-block}
-.kit .ba-kicker{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#4C8161}
-.kit .ba-warn{margin:8px 0;padding:10px 12px;border-radius:12px;background:#FBF3DF;color:#8A6210;font-size:15px}
-.kit .ba-note{margin:0 0 10px;font-size:14px;color:#306E48}
+.kit .ba-hint{font-size:16px;font-weight:400;color:#306E48}
+.kit .ba label.ba-check{flex-direction:row;align-items:center;gap:10px;font-weight:500;min-height:44px}
+.kit .ba label.ba-check input,.kit .ba input[type="checkbox"],.kit .ba input[type="radio"]{flex:0 0 auto;width:22px;height:22px;min-width:22px;min-height:22px;margin:0;padding:0;accent-color:#1E6138}
+.kit .ba-hero{font-family:var(--font-fraunces),Fraunces,Georgia,serif;font-variant-numeric:tabular-nums;font-size:2.5rem;line-height:1.1;font-weight:600;color:#1E6138;border-bottom:4px solid #C8862A;display:inline-block;margin:4px 0 12px}
+.kit .ba-kicker{font-size:16px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#306E48;margin:0 0 4px}
+.kit .ba-warn{margin:12px 0;padding:12px 14px;border-radius:12px;background:#FBF3DF;color:#6B4A0A;font-size:16px;line-height:1.5}
+.kit .ba-note{margin:0 0 12px;font-size:16px;color:#306E48}
 .kit .ba-scroll{overflow-x:auto;max-width:100%}
-.kit .ba table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
-.kit .ba th,.kit .ba td{padding:8px;border-bottom:1px solid #E4E2D8;text-align:left;vertical-align:top}
+.kit .ba table{width:100%;border-collapse:collapse;font-size:16px;font-variant-numeric:tabular-nums}
+.kit .ba th,.kit .ba td{padding:10px 8px;border-bottom:1px solid #D6E3DB;text-align:left;vertical-align:top}
 .kit .ba th{background:#F4F7F5;color:#1E6138;font-weight:650}
 .kit .ba-num{text-align:right;white-space:nowrap}
 .kit .ba-rowitem{display:grid;grid-template-columns:auto 1fr;gap:8px 12px;padding:12px 0;border-bottom:1px solid #E4E2D8}
@@ -45,15 +46,26 @@
 .kit .ba-date{font-variant-numeric:tabular-nums;font-weight:700;color:#1E6138}
 .kit .ba-flag{color:#8A6210;font-weight:600}
 .kit .ba-month{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
-.kit .ba-day{min-height:44px;border-radius:8px;background:#F4F7F5;padding:4px;font-size:13px}
+.kit .ba-day{min-height:44px;border-radius:8px;background:#F4F7F5;padding:4px;font-size:14px}
 .kit .ba-day strong{display:block;font-variant-numeric:tabular-nums}
 .kit .ba-day.has{background:#FBF3DF}
 .kit .ba-prompts details{border-top:1px solid #E4E2D8;padding:8px 0}
 .kit .ba-prompts summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:600}
-.kit .ba-prompts pre{white-space:pre-wrap;background:#F4F7F5;border-radius:10px;padding:10px;font-size:14px;line-height:1.45}
-.kit .ba-enquiry{padding:12px;border-radius:14px;background:#F4F7F5;margin:12px 0}
-.kit .ba-sources{font-size:14px}
+.kit .ba-prompts pre{white-space:pre-wrap;background:#F4F7F5;border-radius:10px;padding:12px;font-size:16px;line-height:1.5}
+.kit .ba-enquiry{padding:16px;border-radius:14px;background:#E8EFEB;margin:16px 0}
+.kit .ba-sources{font-size:16px}
 .kit .ba-sources a{color:#1E6138;text-decoration:underline;text-underline-offset:2px}
 @media(max-width:700px){
   .kit .ba-btn,.kit .ba-sample{width:100%}
+}
+
+/* Results read first: the answer card gets a Forest edge so it is the heaviest thing on the screen. */
+.kit .ba-card[aria-live]{border-color:#1E6138;border-left-width:6px;background:#F4F7F5}
+.kit .ba-card[aria-live] table{background:#fff}
+.kit .ba-ghost:hover,.kit .ba-chip:hover{border-color:#1E6138;color:#1E6138}
+.kit .ba-actions .ba-btn{box-shadow:0 1px 0 rgba(21,68,39,.3)}
+@media print{
+  .kit .ba-actions,.kit .ba-sample,.kit .ba-ghost,.kit .ba-chip,.kit .ba-prompts,.kit .ba-enquiry,.kit .ba-privacy{display:none!important}
+  .kit .ba-card{box-shadow:none;border-color:#BCD0C3;break-inside:avoid}
+  .kit .ba-hero{border-bottom-color:#C8862A}
 }

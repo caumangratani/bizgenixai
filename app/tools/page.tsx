@@ -66,7 +66,7 @@ export default function ToolsPage() {
         </nav>
         <PageEnquiry pageName="Free business tools" path="/tools" />
       </div>
-      <ContactSection homeHref="/" />
+      <ContactSection homeHref="/" surface="tool" />
     </main>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
   </div>;
