@@ -4,7 +4,7 @@ import Link from '../InternalLink';
 import Navigation from '../custom-solutions/Navigation';
 import ContactSection from '../ContactSection';
 import PageEnquiry from '../PageEnquiry';
-import { SITE_URL } from '../seo';
+import { SITE_URL, withToolAttribution } from '../seo';
 import { CMAI_PRESS, JAGRAN_HEADLINE, PRESS_EVENTS, PRESS_QUOTE } from '../press';
 import styles from './service.module.css';
 
@@ -13,6 +13,8 @@ export type ServiceContent = {
   eyebrow: string;
   h1: string;
   lead: string;
+  /** A line under the opening paragraph, for a "who we work with" or "who it fits" note. */
+  note?: ReactNode;
   primaryCta: string;
   whatTitle: string;
   whatIntro: string;
@@ -67,7 +69,7 @@ export default function ServicePage({ content }: { content: ServiceContent }) {
     '@context': 'https://schema.org',
     '@graph': [
       ...(content.schemaType === 'none' ? [] : [content.schemaType === 'SoftwareApplication'
-        ? {
+        ? (content.path.startsWith('/tools') ? withToolAttribution : (node: Record<string, unknown>) => node)({
           '@type': 'SoftwareApplication',
           name: content.serviceType,
           applicationCategory: 'BusinessApplication',
@@ -75,7 +77,7 @@ export default function ServicePage({ content }: { content: ServiceContent }) {
           description: content.lead,
           url,
           publisher: { '@id': `${SITE_URL}/#organization` },
-        }
+        })
         : {
           '@type': 'Service',
           name: content.h1,
@@ -97,7 +99,7 @@ export default function ServicePage({ content }: { content: ServiceContent }) {
           { '@type': 'ListItem', position: content.parent ? 3 : 2, name: content.eyebrow, item: url },
         ],
       },
-      ...(content.extraJsonLd ?? []),
+      ...(content.path.startsWith('/tools') ? (content.extraJsonLd ?? []).map(node => withToolAttribution(node)) : (content.extraJsonLd ?? [])),
     ],
   };
 
@@ -110,6 +112,8 @@ export default function ServicePage({ content }: { content: ServiceContent }) {
           <p className={styles.eyebrow}>{content.eyebrow}</p>
           <h1>{content.h1}</h1>
           <p className={styles.lead}>{content.lead}</p>
+          {content.note && <p className={styles.note}>{content.note}</p>}
+          {content.path.startsWith('/tools') && <p className={styles.byline}>Built by <a href="https://www.umangratani.com">Dr. CA Umang Ratani</a>, Founder, Bizgenix AI</p>}
           <div className={styles.actions}>
             <Link className={styles.primary} href={contactHref}>{content.primaryCta} <span aria-hidden="true">→</span></Link>
             <Link className={styles.secondary} href={secondary.href} target={secondary.href.startsWith('http') ? '_blank' : undefined} rel={secondary.href.startsWith('http') ? 'noopener noreferrer' : undefined}>{secondary.label}</Link>

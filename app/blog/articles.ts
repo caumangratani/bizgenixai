@@ -5,7 +5,7 @@ export type Article = { slug: string; title: string; h1: string; description: st
 export const articles: Article[] = [
 {
   "slug": "custom-ai-vs-ready-made-software",
-  "title": "How should a business choose between an AI product and a custom AI solution?",
+  "title": "AI Product or Custom Solution: How a Business Chooses",
   "h1": "How should a business choose between an AI product and a custom AI solution?",
   "description": "A practical build-or-buy guide from Bizgenix AI: compare workflow fit, integrations, review controls, implementation and ongoing support.",
   "date": "2026-11-15",
@@ -43,7 +43,7 @@ export const articles: Article[] = [
     "slug": "ai-contract-audit-find-hidden-money",
     "title": "AI Contract Review: Find Questions Worth Investigating",
     "h1": "AI Contract Review: Find Questions Worth Investigating",
-    "description": "Contract folders can contain renewal dates, pricing terms and service obligations that deserve attention. AI can help organise a review, but an extracted.",
+    "description": "Contract files hold renewal dates, prices and duties worth a look. AI can organise the review. An extracted figure is a question, not money recovered.",
     "date": "2026-04-18",
     "tags": [
       "AI Audit",
@@ -62,7 +62,7 @@ export const articles: Article[] = [
     "slug": "what-ai-can-and-cannot-do-4r-framework",
     "title": "The 4-R Framework: Choosing Useful AI Tasks",
     "h1": "The 4-R Framework: Choosing Useful AI Tasks",
-    "description": "A useful AI project begins with the work you want done. The same tool can produce a helpful draft in one process and an unreliable answer in.",
+    "description": "Start an AI project from the work you want done. The same tool can draft well in one process and answer badly in another. A frame for choosing the task.",
     "date": "2026-05-07",
     "tags": [
       "AI Strategy",
@@ -81,7 +81,7 @@ export const articles: Article[] = [
     "slug": "hire-or-automate-5v-test",
     "title": "Hire or Automate? A 5-V Planning Checklist",
     "h1": "Hire or Automate? A 5-V Planning Checklist",
-    "description": "When workload rises, a business needs to understand which tasks are increasing before deciding how to staff or automate them. A job title can contain.",
+    "description": "When workload rises, name the tasks that grew before you hire or automate. One job title can mix routine work, exceptions, relationships and judgement.",
     "date": "2026-05-16",
     "tags": [
       "Hiring",
@@ -100,7 +100,7 @@ export const articles: Article[] = [
     "slug": "will-ai-replace-my-team",
     "title": "Talking to Your Team About AI: Three Useful Conversations",
     "h1": "Talking to Your Team About AI: Three Useful Conversations",
-    "description": "An employee hearing about an AI rollout may have questions about their role, workload, monitoring and future. A useful conversation starts with the.",
+    "description": "An AI rollout raises questions of role, workload, monitoring and future. Start from the decisions already made, and say plainly what is still undecided.",
     "date": "2026-05-23",
     "tags": [
       "Team",
@@ -119,7 +119,7 @@ export const articles: Article[] = [
     "slug": "ai-compounding-advantage-indian-business",
     "title": "Building AI Capability Through Repeated Improvement",
     "h1": "Building AI Capability Through Repeated Improvement",
-    "description": "An AI workflow can become more useful as a business improves its source information, instructions, checking and operating routines. That improvement takes.",
+    "description": "A workflow improves as source data, instructions, checks and routines improve. That takes repeated work. It is not a head start you can bank on its own.",
     "date": "2026-06-06",
     "tags": [
       "AI Strategy",
@@ -157,7 +157,7 @@ export const articles: Article[] = [
     "slug": "clean-business-data-before-ai-four-registers",
     "title": "Clean Business Data Before AI: The Four Registers",
     "h1": "Clean Business Data Before AI: The Four Registers",
-    "description": "Before connecting a business workflow to AI, establish which records it should trust. A customer name, product code or payment status can appear in more.",
+    "description": "Before a workflow uses AI, decide which records to trust. A name, code or payment status may live in more than one place, and those copies can differ.",
     "date": "2026-07-11",
     "tags": [
       "Data Cleanup",
@@ -176,7 +176,7 @@ export const articles: Article[] = [
     "slug": "one-rupee-test-ai-project",
     "title": "The One Rupee Test: Define Evidence of Completed AI Work",
     "h1": "The One Rupee Test: Define Evidence of Completed AI Work",
-    "description": "An AI project can produce messages, screens and passing checks without completing the business task it was intended to support. The useful question is.",
+    "description": "Screens and passing checks are not a finished task. Ask what evidence would show one accepted piece of work in the record it was meant to update.",
     "date": "2026-07-18",
     "tags": [
       "AI Projects",

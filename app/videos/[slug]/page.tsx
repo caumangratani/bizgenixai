@@ -3,7 +3,7 @@ import { notFound } from 'next/navigation';
 import Link from '../../InternalLink';
 import Navigation from '../../custom-solutions/Navigation';
 import ContactSection from '../../ContactSection';
-import { pageMeta, SITE_URL } from '../../seo';
+import { pageMeta, SITE_URL, withBrand } from '../../seo';
 import { formatPublishDate } from '../../blog/newsletter';
 import styles from '../../blog/page.module.css';
 import body from '../../blog/article.module.css';
@@ -15,15 +15,13 @@ import { videos, clock, isoDuration, minutes, thumb, watchUrl } from '../content
 export const dynamicParams = false;
 export function generateStaticParams() { return videos.map(({ slug }) => ({ slug })); }
 
-const describe = (answer: string) => (answer.length > 158 ? `${answer.slice(0, 155).replace(/\s+\S*$/, '')}…` : answer);
-
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const video = videos.find(item => item.slug === slug);
   if (!video) return {};
   return pageMeta({
-    title: `${video.title} (Video) | Bizgenix AI`,
-    description: describe(video.answer),
+    title: withBrand(video.title.length + 8 <= 60 ? `${video.title} (Video)` : video.title),
+    description: video.answer,
     path: `/videos/${video.slug}`,
     type: 'article',
     publishedTime: video.published,

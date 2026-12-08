@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Link from '../../InternalLink';
 import { pageMeta } from '../../seo';
 import ServicePage, { type ServiceContent } from '../../services/ServicePage';
 
@@ -17,7 +18,8 @@ const content: ServiceContent = {
     href: '/products',
   },
   h1: 'Voice AI agent in Gujarati, Hindi and English for Indian businesses.',
-  lead: 'The Bizgenix AI Voice Agent answers and makes customer calls in Gujarati, Hindi and English, for customer support, lead follow-up and payment reminders. The annual subscription is ₹1,20,000 + GST, with talk time and number rental billed separately. It handles large volumes of inbound and outbound calls without depending entirely on a manual calling team. It speaks with customers, understands the response, captures the information you need and triggers the next business action.',
+  lead: 'Bizgenix Voice AI is an AI calling agent for Indian businesses that handles inbound and outbound calls in English, Hindi and Gujarati. It is one of five Bizgenix AI products, built by an Ahmedabad team that has delivered 110+ AI solutions. The annual subscription is ₹1,20,000 + GST, with talk time and number rental billed separately.',
+  note: <Link href="/guides/gujarati-voice-ai-agent">How a Gujarati voice AI agent handles calls</Link>,
   primaryCta: 'Schedule a live demo',
   secondaryCta: { label: 'Download the brochure', href: '/resources/ai-voice-agent-brochure' },
   whatTitle: 'What Voice AI does.',

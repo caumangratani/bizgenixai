@@ -6,8 +6,8 @@ import './globals.css';
 import { organizationJsonLd } from './seo';
 export const metadata: Metadata = {
   metadataBase: new URL('https://bizgenix.ai'),
-  title: { default: 'Bizgenix AI | AI Automation & Custom AI Solutions in India', template: '%s' },
-  description: 'AI automation company in Ahmedabad. Bizgenix AI builds AI agents, workflow and WhatsApp automation, CRM, voice AI and custom AI solutions for Indian businesses.',
+  title: { default: 'Bizgenix AI | AI Products & Custom AI Systems for Businesses', template: '%s' },
+  description: 'Bizgenix AI is an applied-AI company in Ahmedabad: five AI products and custom AI systems for owner-led Indian businesses, plus training and events.',
   applicationName: 'Bizgenix AI',
   icons: {
     // 192px PNG (22 KB). The old /favicon.svg was 700 KB because it embeds a full-size bitmap; every page paid for it.
@@ -20,8 +20,8 @@ export const metadata: Metadata = {
     siteName: 'Bizgenix AI',
     locale: 'en_IN',
     url: '/',
-    title: 'Bizgenix AI — AI Products, Automation & Custom Solutions',
-    description: 'Practical AI products, automation, and custom solutions built to help businesses scale.',
+    title: 'Bizgenix AI | AI Products & Custom AI Systems for Businesses',
+    description: 'Bizgenix AI is an applied-AI company in Ahmedabad: five AI products and custom AI systems for owner-led Indian businesses, plus training and events.',
     images: [{
       url: '/custom-solutions-hero.webp',
       width: 1450,
@@ -31,8 +31,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Bizgenix AI — AI Products, Automation & Custom Solutions',
-    description: 'Practical AI products, automation, and custom solutions built to help businesses scale.',
+    title: 'Bizgenix AI | AI Products & Custom AI Systems for Businesses',
+    description: 'Bizgenix AI is an applied-AI company in Ahmedabad: five AI products and custom AI systems for owner-led Indian businesses, plus training and events.',
     images: ['/custom-solutions-hero.webp'],
   },
 };

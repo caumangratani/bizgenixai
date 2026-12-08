@@ -11,8 +11,8 @@ import LearningPageAnimator from './LearningPageAnimator';
 import { communityUrl, corporateUrl, corporateTopics, courseFaqs, enquire } from './content';
 import styles from './page.module.css';
 
-const title = 'AI Training & Corporate AI Workshops in India | Bizgenix AI';
-const description = 'Practical AI training for business owners and corporate teams: AI workshops, the Scale With AI programme, prompt engineering, automation and AI agents.';
+const title = 'Corporate AI Training & AI Workshops in India | Bizgenix AI';
+const description = 'Corporate AI training and Scale With AI workshops: 2,100+ people trained on AI in person in two years, in English, Hindi or Gujarati, on site or online.';
 export const metadata: Metadata = pageMeta({ title, description, path: '/courses' });
 
 const corporateTrainingGallery = [
@@ -29,7 +29,7 @@ export default function CoursesPage() {
     <main id="courses-main">
       <LearningPageAnimator />
       <section className={styles.hero} aria-labelledby="courses-title"><div className={`${styles.container} ${styles.heroLayout}`} data-learning-reveal>
-        <div className={styles.heroCopy}><h1 id="courses-title">Learn AI that solves <em>real business problems.</em></h1><p className={styles.heroLead}>Practical skills. Real tools. Possibilities you can put to work.</p><p className={styles.description}>Build practical AI, automation and business transformation skills through hands-on courses designed for business owners, professionals, students and corporate teams.</p></div>
+        <div className={styles.heroCopy}><h1 id="courses-title">Learn AI that solves <em>real business problems.</em></h1><p className={styles.heroLead}><Link href="/proof/training">2,100+ people trained in person in the last two years.</Link></p><p className={styles.description}>Build practical AI, automation and business transformation skills through hands-on courses designed for business owners, professionals, students and corporate teams.</p></div>
         <LearningMap />
       </div></section>
       <section className={styles.proof} aria-label="Training options"><dl className={styles.container} data-learning-reveal><div><dt>For businesses</dt><dd>Team workshops</dd></div><div><dt>For professionals</dt><dd>Applied learning</dd></div><div><dt>Delivery options</dt><dd>Online or on-site</dd></div><div><dt>Start with</dt><dd>Your workflow</dd></div></dl></section>

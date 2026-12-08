@@ -105,7 +105,7 @@ export default function ScaleWithAI({ overviewHref = 'https://scalewithai.in/' }
                 <ul className={styles.cities}>
                   <li><strong>Ahmedabad</strong><span>sold out, 100+ owners</span></li>
                   <li><strong>Surat</strong><span>sold out, 200+ owners</span></li>
-                  <li><strong>Mumbai</strong><span>300+ participants, full house</span></li>
+                  <li><strong>Mumbai</strong><span>350+ participants, full house</span></li>
                   <li><strong>Vadodara</strong><span>300+ participants, full house</span></li>
                 </ul>
                 <div className={styles.stats}>

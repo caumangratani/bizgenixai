@@ -6,7 +6,7 @@ import Scorecard from './Scorecard';
 // Free tool (owned by Claude). The five leaks, the 0-2 scale, the three result bands and the prompt are from
 // Dr. CA Umang Ratani's newsletter "The 4 PM AI Owner", edition 1, 29 Nov 2026. Runs in the browser; nothing is sent.
 
-const title = 'The 5-Leak Score: Where Is Your Business Leaking Time and Money?';
+const title = '5-Leak Score: Where a Business Leaks Time and Money';
 const description = 'A free 10-minute scorecard for business owners. Score five leaks from 0 to 2: after-hours enquiries, follow-ups, cash collection, visibility of numbers and owner approvals. See which one to fix first.';
 
 export const metadata: Metadata = pageMeta({ title, description, path: '/tools/five-leak-score' });

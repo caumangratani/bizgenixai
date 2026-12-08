@@ -1,3 +1,21 @@
+# 8 December 2026: titles and descriptions no longer cut mid-phrase
+
+- `fitTitle` drops a whole trailing ` | `, ` — ` or ` - ` segment before it cuts a word, and it will not end on a dangling word or a bare `Dr.`. A title may be 61–65 characters only when a shorter cut would drop Bizgenix AI or Dr. CA Umang Ratani.
+- `fitDescription` treats `Dr.`, `CA.`, `e.g.`, `i.e.`, `Pvt.` and `Ltd.` as abbreviations, not sentence ends. Otherwise it stops on a real sentence, or on a word boundary with the dangling words removed and a full stop.
+- Pages whose fitted text was still a broken phrase now have a hand-written title or description in `app/meta-overrides.ts`. Scale With AI edition descriptions name Dr. CA Umang Ratani in full. The virtual-cfo guide’s new title and description do not use the phrase “Virtual CFO”; Growth Intelligence is described as a virtual CVO.
+- The `/tools` hub shows the same byline as the tool pages: Built by Dr. CA Umang Ratani, Founder, Bizgenix AI.
+- `scripts/test-seo-render.mjs` reads every sitemap URL’s rendered title and description. The list is in `reports/titles-descriptions.tsv`.
+
+# 8 December 2026: titles, answer-first openers, guide links and tool bylines
+
+Briefs B1, B2 and B3 (7 Dec), plus click-through rewrites for the image-upscale playbook and the MIS report in Tally.
+
+- Six B1 pages use the desk’s titles and descriptions. On-page: the image prompt sits under the short answer; the CVO H1 is shorter and the first H2 is why an owner-led company needs one; Ahmedabad has a “Who we work with” line linking 18 implementations; the homepage H1 leads with products and custom systems and names Umang Ratani above the fold; /products has a five-row “which product” table; /courses links the 2,100+ proof strip to /proof/training.
+- Titles keep the brand suffix only when the whole title stays at 60 characters. Descriptions are capped at 155. Guides, playbooks, articles, resources, videos, case studies and Scale With AI editions use that rule.
+- Answer-first openers on Voice AI, AI CRM, BizChat, custom solutions, AI agent development and corporate AI training. Custom solutions already had Service and FAQ schema. Mumbai Scale With AI attendance on the programme pages is 350+, matching the proof library. The press headline that says 600+ is unchanged. ABOUT-UMANG is not in this repo; it still needs the 300+ → 350+ correction.
+- MIS, GST and Tally guides link to each other and to the matching free tools in the article body. /guides and /tally link to /tools.
+- Every /tools page shows “Built by Dr. CA Umang Ratani, Founder, Bizgenix AI” and the tool JSON-LD names Umang Ratani as creator and author, with Bizgenix AI as the organisation. The guides template already had a byline.
+
 # 6 December 2026 (Claude): guide comparing AI training providers in India
 
 - New `/guides/ai-training-providers-india`: ten providers, alphabetical, no ranking, disclosure in the first paragraph. Rival figures are each provider's own claims from its own page, opened 6 Dec 2026.

@@ -6,7 +6,7 @@ import ServicePage, { type ServiceContent } from '../services/ServicePage';
 // 2,100+ trained physically in two years, Kalamandir Jewellers Surat 150, CMAI Mumbai 700+, full day ₹1,40,000 + GST.
 // Half-day fees are not ruled: do not publish them.
 
-const title = 'Corporate AI Training in Gujarat, in Gujarati, Hindi or English | Bizgenix AI';
+const title = 'Corporate AI Training in Gujarat: Gujarati and Hindi';
 const description = 'In-house corporate AI training for company teams in Ahmedabad, Surat, Vadodara, Rajkot and across Gujarat, led by Dr. CA Umang Ratani. Full day ₹1,40,000 + GST.';
 
 export const metadata: Metadata = pageMeta({ title, description, path: '/corporate-ai-training-gujarat' });
