@@ -3,6 +3,7 @@ import Image from 'next/image';
 import Link from '../InternalLink';
 import Navigation from '../custom-solutions/Navigation';
 import ContactSection from '../ContactSection';
+import PageEnquiry from '../PageEnquiry';
 import { SITE_URL } from '../seo';
 import { CMAI_PRESS, JAGRAN_HEADLINE, PRESS_EVENTS, PRESS_QUOTE } from '../press';
 import styles from './service.module.css';
@@ -114,7 +115,12 @@ export default function ServicePage({ content }: { content: ServiceContent }) {
         </div>
       </header>
 
-      {content.tool && <section className={`${styles.section} ${styles.container}`} aria-label="Tool">{content.tool}</section>}
+      {content.tool && <section className={`${styles.section} ${styles.container}`} aria-label="Tool">
+        {content.tool}
+        {content.path.startsWith('/tools') && <PageEnquiry pageName={content.serviceType} path={content.path} />}
+      </section>}
+
+      {!content.tool && content.path.startsWith('/tools') && <div className={styles.container}><PageEnquiry pageName={content.serviceType} path={content.path} /></div>}
 
       {content.photo && <figure className={`${styles.container} ${styles.heroPhoto} ${content.photo.height > content.photo.width ? styles.heroPortrait : ''}`}>
         <Image src={content.photo.src} alt={content.photo.alt} width={content.photo.width} height={content.photo.height} sizes="(max-width: 900px) 92vw, 1400px" priority />

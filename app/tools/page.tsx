@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from '../InternalLink';
 import Navigation from '../custom-solutions/Navigation';
 import ContactSection from '../ContactSection';
+import PageEnquiry from '../PageEnquiry';
 import { pageMeta, SITE_URL } from '../seo';
 import styles from '../services/service.module.css';
 import { toolGroups } from './catalog';
@@ -88,6 +89,7 @@ export default function ToolsPage() {
           <Link href="/ai-consulting">AI consulting <span aria-hidden="true">↗</span></Link>
         </div>
       </section>
+      <div className={styles.container}><PageEnquiry pageName="Free business tools" path="/tools" /></div>
       <ContactSection homeHref="/" />
     </main>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />

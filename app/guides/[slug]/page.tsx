@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation';
 import Link from '../../InternalLink';
 import Navigation from '../../custom-solutions/Navigation';
 import ContactSection from '../../ContactSection';
+import PageEnquiry from '../../PageEnquiry';
 import { pageMeta, SITE_URL } from '../../seo';
 import { formatPublishDate } from '../../blog/newsletter';
 import styles from '../../blog/page.module.css';
@@ -85,6 +86,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
               <Link className={styles.secondary} href={guide.next.secondary.href}>{guide.next.secondary.label}</Link>
             </div>
           </aside>
+          <PageEnquiry pageName={guide.h1} path={`/guides/${guide.slug}`} />
         </article>
       </div>
       <section className={`${styles.container} ${styles.section}`} aria-labelledby="more-guides-title">

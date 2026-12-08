@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import Link from '../../InternalLink';
 import Navigation from '../../custom-solutions/Navigation';
 import ContactSection from '../../ContactSection';
+import PageEnquiry from '../../PageEnquiry';
 import { pageMeta, SITE_URL } from '../../seo';
 import { formatPublishDate } from '../../blog/newsletter';
 import styles from '../../blog/page.module.css';
@@ -89,6 +90,7 @@ export default async function PlaybookPage({ params }: { params: Promise<{ slug:
             </div>
             {playbook.related.length > 0 && <p style={{ marginTop: 18 }}>Related: {playbook.related.map((item, index) => <span key={item.href}>{index > 0 && ' · '}<Link href={item.href}>{item.label}</Link></span>)}</p>}
           </aside>
+          <PageEnquiry pageName={playbook.title} path={`/playbooks/${playbook.slug}`} />
         </article>
       </div>
       <section className={`${styles.container} ${styles.section}`} aria-labelledby="more-playbooks-title">
