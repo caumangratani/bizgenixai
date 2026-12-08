@@ -1,11 +1,11 @@
 import type { ReactNode } from 'react';
 
 type Step = { title: string; text: string };
-type Spec = { caption: string; hero: ReactNode; steps: Step[]; flowCaption: string; flow: ReactNode };
+type Spec = { caption: string; heroLabels: string[]; hero: ReactNode; steps: Step[]; flowCaption: string; flow: ReactNode };
 
 function Hero({ children, label }: { children: ReactNode; label: string }) {
   return (
-    <svg viewBox="0 0 640 220" role="img" aria-label={label}>
+    <svg className="gx-hero-svg" viewBox="0 0 640 220" role="img" aria-label={label}>
       <rect width="640" height="220" fill="#F2F7F4" />
       {children}
       <circle cx="600" cy="28" r="8" fill="#C8862A" />
@@ -23,7 +23,7 @@ function Box({ x, y, w, h, text }: { x: number; y: number; w: number; h: number;
 }
 
 function Arrow({ x1, x2, y }: { x1: number; x2: number; y: number }) {
-  return <path d={`M${x1} ${y} H${x2 - 8} l-1 0`} stroke="#1E6138" strokeWidth="2" markerEnd="url(#gx-arrow)" fill="none" />;
+  return <path d={`M${x1} ${y} H${x2 - 8}`} stroke="#1E6138" strokeWidth="2" markerEnd="url(#gx-arrow)" fill="none" />;
 }
 
 function Flow({ label, boxes }: { label: string; boxes: string[] }) {
@@ -31,7 +31,8 @@ function Flow({ label, boxes }: { label: string; boxes: string[] }) {
   const gap = 28;
   const start = 24;
   return (
-    <svg viewBox="0 0 640 120" role="img" aria-label={label}>
+    <>
+    <svg className="gx-flow-svg" viewBox="0 0 640 120" role="img" aria-label={label}>
       <defs>
         <marker id="gx-arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
           <path d="M0 0 L8 4 L0 8 Z" fill="#1E6138" />
@@ -48,12 +49,38 @@ function Flow({ label, boxes }: { label: string; boxes: string[] }) {
         );
       })}
     </svg>
+    <ol className="gx-flow-html">
+      {boxes.map((text, i) => (
+        <li key={`${text}-${i}`}>
+          {i > 0 ? <span className="gx-flow-arrow" aria-hidden="true">→</span> : null}
+          <span className="gx-flow-box">{text}</span>
+        </li>
+      ))}
+    </ol>
+    </>
+  );
+}
+
+function HeroMobile({ labels, label }: { labels: string[]; label: string }) {
+  return (
+    <div className="gx-hero-mobile">
+      <span className="gx-hero-gold" aria-hidden="true" />
+      <ol aria-label={label}>
+        {labels.map((text, i) => (
+          <li key={`${text}-${i}`}>
+            {i > 0 ? <span className="gx-hero-arrow" aria-hidden="true">↓</span> : null}
+            <span className={i === labels.length - 1 ? 'gx-hero-box gx-hero-box-last' : 'gx-hero-box'}>{text}</span>
+          </li>
+        ))}
+      </ol>
+    </div>
   );
 }
 
 const specs: Record<string, Spec> = {
   'notebooklm-for-business': {
     caption: 'Your documents go in. A cited answer comes out. A person checks the page.',
+    heroLabels: ['Documents', 'Notebook'],
     hero: (
       <Hero label="Documents feeding one notebook">
         <rect x="36" y="48" width="70" height="90" rx="6" fill="#fff" stroke="#1E6138" strokeWidth="2" />
@@ -75,6 +102,7 @@ const specs: Record<string, Spec> = {
   },
   'context-engineering-business-context-file': {
     caption: 'One file, written once, used by every later chat.',
+    heroLabels: ['Context file', 'Chat', 'Project'],
     hero: (
       <Hero label="One context file feeding later chats">
         <rect x="40" y="40" width="160" height="140" rx="16" fill="#1E6138" />
@@ -101,6 +129,7 @@ const specs: Record<string, Spec> = {
   },
   'ai-power-moves': {
     caption: 'Four moves, in order. Paste the line. It is not a hidden command.',
+    heroLabels: ['Ask', 'Think', 'Build', 'Verify'],
     hero: (
       <Hero label="Four power moves in order">
         {['Ask', 'Think', 'Build', 'Verify'].map((word, i) => (
@@ -122,6 +151,7 @@ const specs: Record<string, Spec> = {
   },
   'claude-skills-for-business': {
     caption: 'Teach the job once. The next month starts from the skill, not from a blank chat.',
+    heroLabels: ['Recipe', 'Skill', 'Again'],
     hero: (
       <Hero label="A recipe saved as a skill and run again">
         <rect x="36" y="48" width="150" height="120" rx="14" fill="#fff" stroke="#1E6138" strokeWidth="2" />
@@ -145,6 +175,7 @@ const specs: Record<string, Spec> = {
   },
   'safe-ai-for-teams-dpdp': {
     caption: 'Sort the paste first. A person still reads anything that leaves the building.',
+    heroLabels: ['Green', 'Amber', 'Red', 'Person'],
     hero: (
       <Hero label="Three lights before a person checks">
         <circle cx="120" cy="110" r="36" fill="#1E6138" />
@@ -169,6 +200,7 @@ const specs: Record<string, Spec> = {
   },
   'ai-for-retail': {
     caption: 'The draft can be fast. The price still comes from your rate card.',
+    heroLabels: ['Shop draft', 'Rate card'],
     hero: (
       <Hero label="A shop draft checked against the rate card">
         <rect x="40" y="50" width="180" height="120" rx="16" fill="#fff" stroke="#1E6138" strokeWidth="2" />
@@ -189,6 +221,7 @@ const specs: Record<string, Spec> = {
   },
   'ai-for-apparel-businesses': {
     caption: 'Directions on screen. Cloth is cut only after a person chooses.',
+    heroLabels: ['On screen', 'Choose', 'Cut'],
     hero: (
       <Hero label="From a direction on screen to cloth that is cut">
         <rect x="36" y="56" width="140" height="110" rx="14" fill="#fff" stroke="#1E6138" strokeWidth="2" />
@@ -212,6 +245,7 @@ const specs: Record<string, Spec> = {
   },
   'how-to-make-ai-videos-for-business': {
     caption: 'One job, one shot, several versions, then a check against the real product.',
+    heroLabels: ['One shot', 'Versions', 'Keep'],
     hero: (
       <Hero label="One shot becomes several versions and one is kept">
         <rect x="36" y="58" width="120" height="100" rx="14" fill="#fff" stroke="#1E6138" strokeWidth="2" />
@@ -236,6 +270,7 @@ const specs: Record<string, Spec> = {
   },
   'claude-vs-chatgpt-vs-gemini-for-business': {
     caption: 'No ranking. Pick by the job, then test on your own work.',
+    heroLabels: ['ChatGPT', 'Claude', 'Gemini', 'Test'],
     hero: (
       <Hero label="Three tools side by side and a test you run">
         {['ChatGPT', 'Claude', 'Gemini'].map((name, i) => (
@@ -259,6 +294,7 @@ const specs: Record<string, Spec> = {
   },
   'ai-for-excel': {
     caption: 'Describe the columns, ask for the formula, then check the maths yourself.',
+    heroLabels: ['Sheet', 'Formula', 'Check'],
     hero: (
       <Hero label="A sheet, a formula, and a hand check">
         <rect x="36" y="48" width="200" height="120" rx="12" fill="#fff" stroke="#1E6138" strokeWidth="2" />
@@ -287,6 +323,7 @@ const specs: Record<string, Spec> = {
   },
   'ai-for-chartered-accountants': {
     caption: 'Draft, summarise, check and explain. You still sign what is filed.',
+    heroLabels: ['Draft', 'Source', 'You sign'],
     hero: (
       <Hero label="A draft beside the source, and a person who signs">
         <rect x="40" y="50" width="160" height="120" rx="14" fill="#fff" stroke="#1E6138" strokeWidth="2" />
@@ -308,6 +345,7 @@ const specs: Record<string, Spec> = {
   },
   'chatgpt-photo-editing-prompts': {
     caption: 'Say what must stay, then the one change, then how the picture should finish.',
+    heroLabels: ['Stay', 'Change', 'Finish'],
     hero: (
       <Hero label="A photo with what stays locked and one change allowed">
         <rect x="48" y="40" width="200" height="140" rx="12" fill="#fff" stroke="#1E6138" strokeWidth="2" />
@@ -331,6 +369,7 @@ const specs: Record<string, Spec> = {
   },
   'complete-claude-ai-guide': {
     caption: 'One job, one place to keep it, a prompt, then a check.',
+    heroLabels: ['Job', 'Project', 'Check'],
     hero: (
       <Hero label="A job kept in a project, then checked">
         <rect x="40" y="55" width="140" height="110" rx="14" fill="#fff" stroke="#1E6138" strokeWidth="2" />
@@ -367,6 +406,7 @@ export default function WaveVisuals({ slug, part = 'all' }: { slug: string; part
     <div className="gx-visuals">
       <figure className="gx-hero">
         {spec.hero}
+        <HeroMobile labels={spec.heroLabels} label={spec.caption} />
         <figcaption>{spec.caption}</figcaption>
       </figure>
       <ol className="gx-steps">

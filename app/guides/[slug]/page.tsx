@@ -100,7 +100,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
     </article>
   );
 
-  return <div className={styles.page} id="top">
+  return <div className={`${styles.page} ${styles.guideTemplate}`} id="top">
     <a className={styles.skipLink} href="#main-content">Skip to content</a>
     <Navigation activePath="/blog" theme="light" />
     <main id="main-content">

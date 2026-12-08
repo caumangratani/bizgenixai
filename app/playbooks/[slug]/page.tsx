@@ -115,7 +115,7 @@ export default async function PlaybookPage({ params }: { params: Promise<{ slug:
     </article>
   );
 
-  return <div className={styles.page} id="top">
+  return <div className={`${styles.page} ${styles.guideTemplate}`} id="top">
     <a className={styles.skipLink} href="#main-content">Skip to content</a>
     <Navigation activePath="/blog" theme="light" />
     <main id="main-content">
