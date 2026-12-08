@@ -11,7 +11,7 @@ import { JOBS } from './tools/_kit/lib/jobs';
 
 const BASE = 'https://bizgenix.ai';
 // Last substantive update of the page group. Change it when those pages change.
-const SITE_UPDATED = new Date('2026-12-06');
+const SITE_UPDATED = new Date('2026-12-08');
 const CASE_STUDIES_UPDATED = new Date('2026-11-14');
 
 const routes: { path: string; priority: number }[] = [
@@ -58,6 +58,10 @@ const routes: { path: string; priority: number }[] = [
   { path: '/ai-automation-ahmedabad', priority: 0.6 },
   { path: '/tools/ai-readiness-score', priority: 0.9 },
   { path: '/tools/gst-reconciliation', priority: 0.9 },
+  { path: '/tools/compliance-calendar', priority: 0.9 },
+  { path: '/tools/tds-calculator', priority: 0.9 },
+  { path: '/tools/ratio-analysis-calculator', priority: 0.9 },
+  { path: '/tools/working-capital-calculator', priority: 0.9 },
   ...KIT_PAGES.map(page => ({ path: `/tools/${page.slug}`, priority: 0.7 })),
   { path: '/tools/ai-jobs', priority: 0.7 },
   ...JOBS.map(job => ({ path: `/tools/ai-jobs/${job.slug}`, priority: 0.5 })),

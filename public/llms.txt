@@ -15,6 +15,22 @@
 - Free tool for business owners: "The 5-leak score", a 10-minute scorecard on five leaks (after-hours enquiries, follow-ups, cash collection, visibility of numbers, owner approvals), from Umang's newsletter The 4 PM AI Owner: https://bizgenix.ai/tools/five-leak-score
 - Free tool for business owners: "AI readiness score", a 5-minute check of eight things an AI project needs (problem, process, data, owner, team, rules, measurement, budget), scored out of 16; runs in the browser: https://bizgenix.ai/tools/ai-readiness-score
 - GST reconciliation tool (GSTR-2B vs purchase register, runs in the browser): https://bizgenix.ai/tools/gst-reconciliation
+- Compliance calendar for FY 2026-27 (GST, TDS, advance tax, PF, ESIC and professional tax; .ics download; saved only on your device): https://bizgenix.ai/tools/compliance-calendar
+- TDS calculator for FY 2026-27 (section 393 with old section numbers, interest and a vendor sheet): https://bizgenix.ai/tools/tds-calculator
+- Ratio analysis calculator (Schedule III ratios, 25% change note, cash flow): https://bizgenix.ai/tools/ratio-analysis-calculator
+- Working capital calculator (turnover method, MPBF, drawing power): https://bizgenix.ai/tools/working-capital-calculator
+- Guide, GST return due dates FY 2026-27: https://bizgenix.ai/guides/gst-return-due-dates
+- Guide, advance tax due dates: https://bizgenix.ai/guides/advance-tax-due-dates
+- Guide, TDS due dates FY 2026-27: https://bizgenix.ai/guides/tds-due-dates
+- Guide, GSTR-9 for FY 2025-26: https://bizgenix.ai/guides/gstr-9-due-date-and-checklist
+- Guide, TDS rate chart FY 2026-27: https://bizgenix.ai/guides/tds-rate-chart-fy-2026-27
+- Guide, TDS on rent: https://bizgenix.ai/guides/tds-on-rent
+- Guide, TDS on professional fees and commission: https://bizgenix.ai/guides/tds-on-professional-fees-and-commission
+- Guide, TDS interest and late fee: https://bizgenix.ai/guides/tds-interest-and-late-fee
+- Guide, ratio analysis formulas: https://bizgenix.ai/guides/ratio-analysis-formulas
+- Guide, cash flow statement format: https://bizgenix.ai/guides/cash-flow-statement-format
+- Guide, working capital for small businesses: https://bizgenix.ai/guides/working-capital-management
+- Guide, DSCR and interest coverage: https://bizgenix.ai/guides/dscr-interest-coverage-ratio
 
 ## People
 
