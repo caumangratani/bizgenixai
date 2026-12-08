@@ -76,6 +76,11 @@ function zip(files: { name: string; data: Uint8Array }[]): Uint8Array {
   return out;
 }
 
+/** Store-mode zip of named files (PDF packs, letter packs). No extra library. */
+export function zipStore(files: { name: string; data: Uint8Array }[]): Uint8Array {
+  return zip(files);
+}
+
 export function buildXlsx(sheets: XSheet[]): Uint8Array {
   const used = new Set<string>();
   const names = sheets.map((s) => safeSheetName(s.name, used));
