@@ -1,3 +1,5 @@
+import { claudeBusinessBody, claudeBusinessFaqs } from './claude-business';
+
 // Personal profile PDF temporarily withdrawn: unresolved client starting figure; preserve original Team-Brochure-Kit source.
 // Free downloads: Scale With AI guides and the Team-Brochure-Kit PDFs (owned by Claude; see
 // seo-audit-nov-2026/COORDINATION.md). Each file is behind a short form so the team gets the lead.
@@ -28,6 +30,14 @@ export type Resource = {
   /** A few real entries from inside the PDF. */
   sample?: { title: string; text: string }[];
   faqs?: [string, string][];
+  /** Visible guide HTML shown above the download contents. */
+  body?: string;
+  /** ISO date the visible guide was checked. */
+  checked?: string;
+  /** Also emit Article schema, with the founder as author. */
+  article?: boolean;
+  /** Static PDF of the page, under /public. */
+  pdf?: string;
 };
 
 export const resources: Resource[] = [
@@ -84,10 +94,14 @@ export const resources: Resource[] = [
   {
     slug: 'complete-claude-ai-guide',
     kind: 'Free AI guide',
-    title: 'The Complete Claude AI Guide for Business (Free PDF)',
-    h1: 'The Complete Claude AI Guide: every feature, for business users',
-    description: 'Free 25-page PDF on Claude AI for business: models, Projects, Artifacts, memory, connectors, skills, prompting, Claude vs ChatGPT vs Gemini, and a 7-day mastery plan. Written for Indian MSMEs and consultants.',
-    summary: 'Twenty short chapters that take you from your first Claude chat to Projects, Artifacts, connectors and skills, with uses for Indian businesses and consultants and a 7-day plan to make it a habit.',
+    title: 'How Owners Use ChatGPT, Claude and Gemini',
+    h1: 'How business owners use ChatGPT, Claude and Gemini',
+    description: 'How a business owner uses ChatGPT, Claude and Gemini: a section for each, a which-to-use table, prompts to copy, and the free Claude PDF.',
+    summary: 'How do business owners use ChatGPT, Claude and Gemini? Pick one recurring job, put its instructions and a few files in a project or a Gem, and run the job there each week. Below is one setup and a set of prompts for each tool, then a table for which tool fits which job. The free 25-page Claude PDF is still on this page.',
+    body: claudeBusinessBody,
+    checked: '2026-12-08',
+    article: true,
+    pdf: '/downloads/how-business-owners-use-chatgpt-claude-gemini.pdf',
     inside: [
       'Claude products, models and plans, explained',
       'Extended thinking, Projects, Artifacts, memory, web search and deep research',
@@ -99,10 +113,14 @@ export const resources: Resource[] = [
     pages: 25,
     sizeMb: 0.4,
     toc: ["What is Claude, and why it matters", "Claude products: chat, desktop, mobile, API", "Claude models: Opus, Sonnet, Haiku", "Pricing plans: free to enterprise", "Claude chat: the starting point", "Extended thinking", "Projects: organised workspaces", "Artifacts: live, interactive outputs", "Memory", "Web search and deep research", "Connectors: link your tools", "Custom styles", "Skills: reusable instruction packs", "Prompting mastery: the complete framework", "Claude for Indian MSMEs and consultants", "30 unusual things you can do with Claude", "Claude vs ChatGPT vs Gemini", "Pro tips and power-user shortcuts", "Anthropic Academy: free courses", "Your 7-day Claude mastery plan"],
-    faqs: [["Is the Claude guide free?", "Yes. It is a free 25-page PDF; the download starts after the short form."], ["Is it for beginners?", "Yes. It starts from your first chat and ends with Projects, connectors, skills and a 7-day plan."], ["Does it compare Claude with ChatGPT and Gemini?", "Yes, chapter 17 compares the three for everyday business work."]],
+    faqs: claudeBusinessFaqs,
     related: [
+      { label: 'Claude Projects vs Cowork', href: '/guides/claude-projects-vs-cowork' },
       { label: 'Claude Cowork guide', href: '/resources/claude-cowork-guide' },
+      { label: 'Claude vs ChatGPT vs Gemini', href: '/guides/claude-vs-chatgpt-vs-gemini-for-business' },
+      { label: 'Photo and image prompt library', href: '/playbooks/chatgpt-photo-editing-prompts' },
       { label: 'Connect Tally to AI', href: '/guides/connect-tally-to-ai-mcp' },
+      { label: 'Claude prompt shortcuts', href: '/playbooks/claude-prompt-shortcuts' },
     ],
   },
   {

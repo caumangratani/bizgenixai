@@ -10,6 +10,7 @@ import styles from '../../blog/page.module.css';
 import body from '../../blog/article.module.css';
 import p from '../playbooks.module.css';
 import DownloadForm from '../../resources/DownloadForm';
+import HtmlWithCopy from '../../HtmlWithCopy';
 import { playbooks } from '../content';
 
 // Only the playbooks in playbooks.json exist; anything else is a real 404.
@@ -37,7 +38,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const playbook = playbooks.find(item => item.slug === slug);
   if (!playbook) return {};
   const meta = PLAYBOOK_META[playbook.slug];
-  return pageMeta({ title: meta?.title ?? withBrand(playbook.title), description: meta?.description ?? playbook.answer, path: `/playbooks/${playbook.slug}`, type: 'article', publishedTime: `${playbook.checked}T09:00:00+05:30` });
+  return pageMeta({ title: meta?.title ?? withBrand(playbook.title), description: playbook.description || meta?.description || playbook.answer, path: `/playbooks/${playbook.slug}`, type: 'article', publishedTime: `${playbook.checked}T09:00:00+05:30` });
 }
 
 export default async function PlaybookPage({ params }: { params: Promise<{ slug: string }> }) {
@@ -51,13 +52,15 @@ export default async function PlaybookPage({ params }: { params: Promise<{ slug:
     '@graph': [
       {
         '@type': 'Article',
-        headline: playbook.title,
-        description: playbook.answer,
+        headline: playbook.h1 || playbook.title,
+        description: playbook.description || playbook.answer,
         abstract: playbook.answer,
         image: `${SITE_URL}/custom-solutions-hero.webp`,
         datePublished: `${playbook.checked}T09:00:00+05:30`,
         dateModified: `${playbook.checked}T09:00:00+05:30`,
-        author: { '@id': `${SITE_URL}/#founder` },
+        author: playbook.h1
+          ? { '@type': 'Person', '@id': `${SITE_URL}/#founder`, name: 'Umang Ratani', honorificPrefix: 'Dr. CA', url: 'https://www.umangratani.com' }
+          : { '@id': `${SITE_URL}/#founder` },
         publisher: { '@id': `${SITE_URL}/#organization` },
         mainEntityOfPage: url,
         inLanguage: 'en-IN',
@@ -83,14 +86,14 @@ export default async function PlaybookPage({ params }: { params: Promise<{ slug:
         <nav className={styles.breadcrumbs} aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span><Link href="/playbooks">Playbooks</Link><span aria-hidden="true">/</span><span aria-current="page">{playbook.topic}</span></nav>
         <article className={styles.previewArticle}>
           <p className={styles.eyebrow}>PLAYBOOK · {playbook.topic}</p>
-          <h1>{playbook.title}</h1>
+          <h1>{playbook.h1 || playbook.title}</h1>
           <p className={styles.byline}>By Dr. CA Umang Ratani and the Bizgenix AI team <span>•</span> Checked <time dateTime={playbook.checked}>{formatPublishDate(playbook.checked)}</time> <span>•</span> {playbook.minutes} min read</p>
           <div className={`${body.body} ${p.guide}`}>
             <blockquote><strong>{playbook.question}</strong> {playbook.answer}</blockquote>
-            <div dangerouslySetInnerHTML={{ __html: playbook.html }} />
+            <HtmlWithCopy html={playbook.html} />
             <h2 id="questions">Common questions</h2>
             {playbook.faqs.map(([question, answer]) => <div key={question}><h3>{question}</h3><p>{answer}</p></div>)}
-            <p className={p.from}>This playbook was first shared with people who asked for it on Umang’s Instagram reels{playbook.keyword ? ` (comment keyword “${playbook.keyword}”)` : ''}. It is free to read and use. AI tools change often: the steps were checked on the date above.</p>
+            <p className={p.from}>{playbook.fromReel === false ? '' : <>This playbook was first shared with people who asked for it on Umang’s Instagram reels{playbook.keyword ? ` (comment keyword “${playbook.keyword}”)` : ''}. </>}It is free to read and use. AI tools change often: the steps were checked on the date above.</p>
           </div>
           <div className={p.formWrap} id="copy">
             <DownloadForm title={`Playbook: ${playbook.title}`} file={playbook.file} labels={{ heading: 'Get the copy-ready file', intro: 'A plain text file with every prompt on this page, ready to paste. Tell us where to reach you and it downloads straight away. We will also send new playbooks as they come out.', button: 'Download the file', done: 'Download the file' }} />

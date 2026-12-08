@@ -5,6 +5,22 @@ import ContactSection from '../ContactSection';
 import { pageMeta, SITE_URL } from '../seo';
 import styles from '../blog/page.module.css';
 import { guides } from './content';
+import { playbooks } from '../playbooks/content';
+
+const aiHubPool = [
+  ...guides.filter(guide => guide.byline === 'founder-team').map(guide => ({ href: `/guides/${guide.slug}`, title: guide.h1, text: guide.answer, meta: `${guide.minutes} min read` })),
+  ...playbooks.filter(item => item.fromReel === false).map(item => ({ href: `/playbooks/${item.slug}`, title: item.h1 || item.title, text: item.answer, meta: `${item.minutes} min read` })),
+  { href: '/resources/complete-claude-ai-guide', title: 'How business owners use ChatGPT, Claude and Gemini', text: 'One setup and a set of prompts for each tool, a which-to-use table, and the free 25-page Claude PDF on the same page.', meta: 'Guide + PDF' },
+];
+const aiHubOrder = [
+  '/playbooks/chatgpt-photo-editing-prompts',
+  '/guides/how-to-make-ai-videos-for-business',
+  '/resources/complete-claude-ai-guide',
+  '/guides/claude-vs-chatgpt-vs-gemini-for-business',
+  '/guides/ai-for-excel',
+  '/guides/ai-for-chartered-accountants',
+];
+const aiHub = aiHubOrder.map(href => aiHubPool.find(item => item.href === href)).filter((item): item is NonNullable<typeof item> => Boolean(item));
 
 const title = 'Business Guides: Tally, Finance, AI Automation and Training | Bizgenix AI';
 const description = 'Plain, answer-first guides for Indian business owners on MIS reporting in Tally, virtual CFO services, WhatsApp automation and putting AI to work.';
@@ -31,6 +47,18 @@ export default function GuidesPage() {
           <p className={styles.byline}><Link href="/tally">Tally, finance and AI library ↗</Link> <Link href="/tools">Free tools for Tally, GST and working capital ↗</Link></p>
         </div>
       </div>
+      <section className={`${styles.container} ${styles.section}`} id="ai-for-business" aria-labelledby="ai-for-business-title">
+        <div className={styles.sectionHeading}><div><p className={styles.eyebrow}>AI FOR BUSINESS</p><h2 id="ai-for-business-title">AI for <em>business.</em></h2></div></div>
+        <p className={styles.byline} style={{ maxWidth: 720, marginTop: 0 }}>Prompt playbooks and plain-language guides for the jobs an owner actually does: photos, video, ChatGPT, Claude, Excel and accounting. Each one opens with the answer.</p>
+        <div className={styles.articleGrid}>{aiHub.map(item => <article className={styles.articleCard} key={item.href}>
+          <div className={styles.cardContent}>
+            <div className={styles.cardMeta}><span>AI for business</span><span>{item.meta}</span></div>
+            <h3 style={{ fontSize: 22, lineHeight: 1.3, margin: '0 0 12px', fontWeight: 500 }}><Link href={item.href}>{item.title}</Link></h3>
+            <p>{item.text}</p>
+            <Link className={styles.textLink} href={item.href}>Open ↗</Link>
+          </div>
+        </article>)}</div>
+      </section>
       <section className={`${styles.container} ${styles.section}`} aria-label="All guides">
         <div className={styles.articleGrid}>{guides.map(guide => <article className={styles.articleCard} key={guide.slug}>
           <div className={styles.cardContent}>
