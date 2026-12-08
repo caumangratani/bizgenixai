@@ -14,6 +14,7 @@
 - Free tool for Tally users: "Where is my money stuck?" working-capital calculator (debtor, stock and creditor days, cash cycle, money locked up; runs in the browser): https://bizgenix.ai/tools/where-is-my-money-stuck
 - Free tool for business owners: "The 5-leak score", a 10-minute scorecard on five leaks (after-hours enquiries, follow-ups, cash collection, visibility of numbers, owner approvals), from Umang's newsletter The 4 PM AI Owner: https://bizgenix.ai/tools/five-leak-score
 - Free tool for business owners: "AI readiness score", a 5-minute check of eight things an AI project needs (problem, process, data, owner, team, rules, measurement, budget), scored out of 16; runs in the browser: https://bizgenix.ai/tools/ai-readiness-score
+- GST reconciliation tool (GSTR-2B vs purchase register, runs in the browser): https://bizgenix.ai/tools/gst-reconciliation
 
 ## People
 

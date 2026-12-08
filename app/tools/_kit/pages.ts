@@ -277,7 +277,7 @@ export const KIT_PAGES: KitPage[] = [
       PRIVACY_FAQ,
     ],
     next: { label: 'Growth Intelligence', href: '/products/growth-intelligence', cta: 'See Growth Intelligence for Tally' },
-    related: [HUB, { label: 'Margin and markup calculator', href: '/tools/margin-markup-calculator' }, { label: 'Tally and finance guides', href: '/tally' }, { label: 'Business guides', href: '/guides' }],
+    related: [HUB, { label: 'GST reconciliation tool', href: '/tools/gst-reconciliation' }, { label: 'Margin and markup calculator', href: '/tools/margin-markup-calculator' }, { label: 'Tally and finance guides', href: '/tally' }, { label: 'Business guides', href: '/guides' }],
   },
   {
     slug: 'speed-to-lead-calculator', group: 'decide', time: '1 minute',

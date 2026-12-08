@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import Link from '../../InternalLink';
 import Navigation from '../../custom-solutions/Navigation';
 import ContactSection from '../../ContactSection';
+import PageEnquiry from '../../PageEnquiry';
 import { pageMeta, SITE_URL } from '../../seo';
 import styles from '../resources.module.css';
 import DownloadForm from '../DownloadForm';
@@ -60,6 +61,7 @@ export default async function ResourcePage({ params }: { params: Promise<{ slug:
         </div>
         <DownloadForm title={r.h1} file={r.file} labels={excel ? { heading: 'Get the free Excel template', button: 'Download free template', done: 'Download the Excel file' } : undefined} />
       </div></section>
+      <div className={styles.container}><PageEnquiry pageName={r.h1} path={`/resources/${r.slug}`} /></div>
       <ContactSection homeHref="/" />
     </main>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
