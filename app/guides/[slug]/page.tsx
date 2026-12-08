@@ -11,6 +11,11 @@ import styles from '../../blog/page.module.css';
 import body from '../../blog/article.module.css';
 import HtmlWithCopy from '../../HtmlWithCopy';
 import DownloadForm from '../../resources/DownloadForm';
+import GuideByline, { PrintCover } from '../../GuideByline';
+import GatedDownload from '../../GatedDownload';
+import ClusterFrame from '../ClusterFrame';
+import WaveVisuals from '../WaveVisuals';
+import { guidePdfPath, wave2Slugs } from '../cluster';
 import { guides } from '../content';
 
 // Only the guides listed in content.ts exist; anything else is a real 404.
@@ -30,6 +35,8 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
   if (!guide) notFound();
   const url = `${SITE_URL}/guides/${guide.slug}`;
   const others = guides.filter(item => item.slug !== guide.slug);
+  const cluster = guide.byline === 'founder-team';
+  const premium = wave2Slugs.has(guide.slug);
   const jsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -41,9 +48,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         image: `${SITE_URL}${guide.photo?.src || "/custom-solutions-hero.webp"}`,
         datePublished: `${guide.date}T09:00:00+05:30`,
         dateModified: `${guide.updated}T09:00:00+05:30`,
-        author: guide.byline === 'founder-team'
-          ? { '@type': 'Person', '@id': `${SITE_URL}/#founder`, name: 'Umang Ratani', honorificPrefix: 'Dr. CA', url: 'https://www.umangratani.com' }
-          : { '@id': guide.byFounder ? `${SITE_URL}/#founder` : `${SITE_URL}/#organization` },
+        author: { '@id': guide.byline === 'founder-team' || guide.byFounder ? `${SITE_URL}/#founder` : `${SITE_URL}/#organization` },
         publisher: { '@id': `${SITE_URL}/#organization` },
         mainEntityOfPage: url,
         inLanguage: 'en-IN',
@@ -64,39 +69,46 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
     ],
   };
 
+  const article = (
+    <article className={styles.previewArticle} data-cluster={cluster ? 'true' : undefined} data-premium={premium ? 'true' : undefined}>
+      {cluster && <PrintCover title={guide.h1} />}
+      <p className={styles.eyebrow}>{guide.tags.join(' · ')}</p>
+      <h1>{guide.h1}</h1>
+      {cluster ? <GuideByline /> : null}
+      <p className={styles.byline}>{cluster ? null : <>{guide.byFounder ? 'By Dr. CA Umang Ratani, Founder and CEO, Bizgenix AI' : 'By the Bizgenix AI team'} <span>•</span> </>}{cluster ? 'Checked' : 'Updated'} <time dateTime={guide.updated}>{formatPublishDate(guide.updated)}</time> <span>•</span> {guide.minutes} min read</p>
+      <div className={body.body}>
+        <blockquote>{guide.question ? <><strong>{guide.question}</strong> {guide.answer}</> : <><strong>Short answer.</strong> {guide.answer}</>}</blockquote>
+        {premium && <WaveVisuals slug={guide.slug} />}
+        {guide.photo && <figure><Image src={guide.photo.src} alt={guide.photo.alt} width={971} height={509} sizes="(max-width: 900px) 100vw, 850px" style={{ width: "100%", height: "auto" }} /><figcaption>{guide.photo.caption}</figcaption></figure>}
+        <HtmlWithCopy html={guide.html} />
+        <h2 id="questions">Common questions</h2>
+        {guide.faqs.map(([question, answer]) => <div key={question}><h3>{question}</h3><p>{answer}</p></div>)}
+      </div>
+      {cluster ? <div className="gx-noprint"><GatedDownload slug={guide.slug} title={guide.h1} file={guidePdfPath(guide.slug)} /></div> : guide.file && <div style={{ maxWidth: 560, marginTop: 28 }} id="copy">
+        <DownloadForm title={`Guide: ${guide.h1}`} file={guide.file} labels={{ heading: 'Get the copy-ready file', intro: 'A plain text file with every prompt on this page, ready to paste. Tell us where to reach you and it downloads straight away.', button: 'Download the file', done: 'Download the file' }} />
+      </div>}
+      <aside className={`${body.cta} ${cluster ? 'gx-noprint' : ''}`} aria-labelledby="guide-cta-title">
+        <p className={styles.eyebrow}>{guide.next.eyebrow}</p>
+        <h2 id="guide-cta-title">{guide.next.title}</h2>
+        <p>{guide.next.text}</p>
+        <div className={styles.actions}>
+          <Link className={styles.primary} href={guide.next.primary.href}>{guide.next.primary.label} <span aria-hidden="true">→</span></Link>
+          <Link className={styles.secondary} href={guide.next.secondary.href}>{guide.next.secondary.label}</Link>
+        </div>
+      </aside>
+      <div className={cluster ? 'gx-noprint' : undefined}><PageEnquiry pageName={guide.h1} path={`/guides/${guide.slug}`} /></div>
+    </article>
+  );
+
   return <div className={styles.page} id="top">
     <a className={styles.skipLink} href="#main-content">Skip to content</a>
     <Navigation activePath="/blog" theme="light" />
     <main id="main-content">
       <div className={`${styles.container} ${styles.previewLayout}`}>
         <nav className={styles.breadcrumbs} aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span><Link href="/guides">Guides</Link><span aria-hidden="true">/</span><span aria-current="page">{guide.tags[0]}</span></nav>
-        <article className={styles.previewArticle}>
-          <p className={styles.eyebrow}>{guide.tags.join(' · ')}</p>
-          <h1>{guide.h1}</h1>
-          <p className={styles.byline}>{guide.byline === 'founder-team' ? 'By Dr. CA Umang Ratani and the Bizgenix AI team' : guide.byFounder ? 'By Dr. CA Umang Ratani, Founder and CEO, Bizgenix AI' : 'By the Bizgenix AI team'} <span>•</span> {guide.byline === 'founder-team' ? 'Checked' : 'Updated'} <time dateTime={guide.updated}>{formatPublishDate(guide.updated)}</time> <span>•</span> {guide.minutes} min read</p>
-          <div className={body.body}>
-            <blockquote>{guide.question ? <><strong>{guide.question}</strong> {guide.answer}</> : <><strong>Short answer.</strong> {guide.answer}</>}</blockquote>
-            {guide.photo && <figure><Image src={guide.photo.src} alt={guide.photo.alt} width={971} height={509} sizes="(max-width: 900px) 100vw, 850px" style={{ width: "100%", height: "auto" }} /><figcaption>{guide.photo.caption}</figcaption></figure>}
-            <HtmlWithCopy html={guide.html} />
-            <h2 id="questions">Common questions</h2>
-            {guide.faqs.map(([question, answer]) => <div key={question}><h3>{question}</h3><p>{answer}</p></div>)}
-          </div>
-          {guide.file && <div style={{ maxWidth: 560, marginTop: 28 }} id="copy">
-            <DownloadForm title={`Guide: ${guide.h1}`} file={guide.file} labels={{ heading: 'Get the copy-ready file', intro: 'A plain text file with every prompt on this page, ready to paste. Tell us where to reach you and it downloads straight away.', button: 'Download the file', done: 'Download the file' }} />
-          </div>}
-          <aside className={body.cta} aria-labelledby="guide-cta-title">
-            <p className={styles.eyebrow}>{guide.next.eyebrow}</p>
-            <h2 id="guide-cta-title">{guide.next.title}</h2>
-            <p>{guide.next.text}</p>
-            <div className={styles.actions}>
-              <Link className={styles.primary} href={guide.next.primary.href}>{guide.next.primary.label} <span aria-hidden="true">→</span></Link>
-              <Link className={styles.secondary} href={guide.next.secondary.href}>{guide.next.secondary.label}</Link>
-            </div>
-          </aside>
-          <PageEnquiry pageName={guide.h1} path={`/guides/${guide.slug}`} />
-        </article>
+        {cluster ? <ClusterFrame>{article}</ClusterFrame> : article}
       </div>
-      <section className={`${styles.container} ${styles.section}`} aria-labelledby="more-guides-title">
+      <section className={`${styles.container} ${styles.section}${cluster ? ' gx-noprint' : ''}`} aria-labelledby="more-guides-title">
         <div className={styles.sectionHeading}><div><p className={styles.eyebrow}>KEEP READING</p><h2 id="more-guides-title">More <em>guides.</em></h2></div><Link className={styles.textLink} href="/guides">View all guides ↗</Link></div>
         <div className={styles.articleGrid}>{others.map(item => <article className={styles.articleCard} key={item.slug}>
           <div className={styles.cardContent}>
