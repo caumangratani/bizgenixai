@@ -3,7 +3,7 @@ import { amountInWords } from '../format';
 import type { Firm } from '../company';
 import { stateName } from '../gst';
 import { upiPayUrl, upiQrPng } from '../qr';
-import { embedInter } from '../pdfFonts';
+import { embedInter } from '../pdf';
 import { formatMoney, type Draft } from './draft';
 import type { DocTotals } from './types';
 
@@ -75,11 +75,9 @@ export async function buildInvoicePdf(draft: Draft, firm: Firm, totals: DocTotal
 
   let qrImg: Awaited<ReturnType<typeof doc.embedPng>> | null = null;
   if (draft.showQr && firm.upi && firm.legalName && totals.payable > 0 && totals.currency === 'INR') {
-    try {
-      const url = upiPayUrl({ pa: firm.upi, pn: firm.tradeName || firm.legalName, am: totals.payable, tn: draft.number || totals.title });
-      const png = await upiQrPng(url);
-      qrImg = await doc.embedPng(png);
-    } catch { /* a bad VPA should not block the PDF */ }
+    const url = upiPayUrl({ pa: firm.upi, pn: firm.tradeName || firm.legalName, am: totals.payable, tn: draft.number || totals.title });
+    const png = await upiQrPng(url);
+    qrImg = await doc.embedPng(png);
   }
 
   let page = doc.addPage(paper);

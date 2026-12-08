@@ -2,7 +2,7 @@ import type { Firm } from '../company';
 import type { LetterFields } from './letters';
 import { renderLetter } from './letters';
 import { rasterLogo } from '../invoice/pdf';
-import { embedInter } from '../pdfFonts';
+import { embedInter } from '../pdf';
 
 export async function buildLetterPdf(fields: LetterFields, firm: Firm): Promise<Uint8Array> {
   const pdf = await import('pdf-lib');

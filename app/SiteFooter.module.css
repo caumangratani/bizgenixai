@@ -23,7 +23,7 @@
 .footer > .inner { width: 100%; max-width: 1920px; margin: 0 auto; }
 .grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.35fr) repeat(4, minmax(0, 1fr)) minmax(0, .9fr);
+  grid-template-columns: minmax(0, 1.2fr) repeat(5, minmax(0, 1fr)) minmax(0, .85fr);
   align-items: start;
   gap: clamp(20px, 2vw, 36px);
   padding: 34px clamp(12px, 2.1vw, 40px) 30px;

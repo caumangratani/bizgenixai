@@ -1,5 +1,10 @@
 /* Batch B documents. One gold rule: the total underline. Forest does the rest. */
-.kit .doc-work{display:grid;gap:18px;align-items:start}
+.kit,.kit .ba,.kit .doc-pad,.kit .doc-work,.kit .doc-work > *,.kit .ba-card,.kit .doc-stage,.kit .doc-sheet,.kit .letter-sheet,.kit .ba-grid,.kit .item-card{min-width:0;max-width:100%}
+.kit .ba input,.kit .ba select,.kit .ba textarea{min-width:0;max-width:100%;box-sizing:border-box}
+.kit .doc-sheet,.kit .letter-sheet{overflow-x:auto}
+.kit .doc-sheet,.kit .letter-sheet,.kit .doc-parties p,.kit .doc-name,.kit .doc-terms{overflow-wrap:anywhere}
+.kit .ba-scroll{display:block;max-width:100%;overflow-x:auto}
+.kit .doc-work{display:grid;gap:18px;align-items:start;grid-template-columns:minmax(0,1fr)}
 .kit .ba-grid label.grow,.kit .ba-grid .grow{grid-column:1 / -1}
 @media(min-width:1100px){
   .kit .doc-work{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}

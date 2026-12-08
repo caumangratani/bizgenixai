@@ -40,6 +40,19 @@ export default function Home(){return <SplashIntro><main><ScrollAnimations/>
 <WhatIsBizgenixAI />
 <section className="trust section" id="about"><div className="institutions"><div className="institutionCopy"><i>◈</i> Trusted stages and institutions</div><div className="institutionLogos" aria-label="Trusted stages and institutions"><div className="institutionTrack">{[0,1].map(sequence=><div className="institutionSequence" key={sequence} aria-hidden={sequence===1}>{institutions.map(([shortName,fullName,style,logo])=><span className={'institutionLogo '+style} key={shortName} title={fullName} aria-label={sequence===0?fullName:undefined}>{logo?<Image src={logo} alt={sequence===0?fullName:''} width={132} height={74} sizes="132px"/>:shortName}</span>)}</div>)}</div></div></div></section>
 <ServicesSection/>
+<section className="section" id="free-tools" aria-labelledby="free-tools-title" style={{ paddingTop: 28, paddingBottom: 12 }}>
+  <p className="eyebrow">Free tools</p>
+  <h2 id="free-tools-title">Free tools for GST, TDS and the monthly numbers.</h2>
+  <p style={{ maxWidth: 720, fontSize: 18, lineHeight: 1.5 }}>Free, no sign-up. Each tool runs in the browser.</p>
+  <p style={{ display: 'flex', flexWrap: 'wrap', gap: '12px 20px', marginTop: 8 }}>
+    <a href="/tools">All free tools</a>
+    <a href="/tools/gst-calculator">Free GST calculator India</a>
+    <a href="/tools/tds-calculator">TDS calculator FY 2026-27</a>
+    <a href="/tools/compliance-calendar">Compliance calendar FY 2026-27</a>
+    <a href="/tools/ratio-analysis-calculator">Ratio analysis calculator</a>
+    <a href="/tools/working-capital-calculator">Working capital calculator</a>
+  </p>
+</section>
 <IndustriesSection/>
 <BusinessProblems/>
 <CaseStudiesPreview/>

@@ -4,7 +4,7 @@ import { zipStore } from '../app/tools/_kit/lib/gstreco/xlsx';
 import {
   leaveEncashment, missingAppointmentFields, salaryToLastDay, serviceSpan, settlementNet, settlementWords, wageWarning, WAGE_WARNING, incrementWork,
 } from '../app/tools/_kit/lib/hr/calc';
-import { bulkPlan, letterToHtml, letterTypeFromQuery, renderLetter, type LetterFields } from '../app/tools/_kit/lib/hr/letters';
+import { assignExportRef, bulkPlan, letterToHtml, letterTypeFromQuery, renderLetter, type LetterFields } from '../app/tools/_kit/lib/hr/letters';
 
 let failed = 0;
 function check(name: string, ok: boolean, detail = '') {
@@ -50,6 +50,9 @@ const fixed = renderLetter(base({ type: 'offer', employmentType: 'Fixed-term' })
 check('T11 parity', fixed.blocks.some((block) => block.type === 'paragraph' && block.text.includes('pro rata')));
 
 check('T12 query', letterTypeFromQuery('relieving') === 'relieving');
+const firstExport = assignExportRef({ lock: null, key: 'same-letter', liveRef: 'HR/26-27/001', seq: 1 });
+const secondExport = assignExportRef({ lock: firstExport.lock, key: 'same-letter', liveRef: 'HR/26-27/002', seq: firstExport.seq });
+check('PDF and Word share one number', firstExport.ref === 'HR/26-27/001' && secondExport.ref === 'HR/26-27/001' && secondExport.seq === 2, `${firstExport.ref} ${secondExport.ref}`);
 check('LWD before DOJ blocked', !!serviceSpan('2026-12-01', '2026-01-01').error);
 
 function base(partial: Partial<LetterFields> & Pick<LetterFields, 'type'>): LetterFields {

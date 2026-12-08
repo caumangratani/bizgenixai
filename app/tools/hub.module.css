@@ -1,0 +1,75 @@
+.page {
+  --forest: #1E6138;
+  --gold: #C8862A;
+  --ink: #1F2A24;
+  --paper: #F7F6F2;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--hub-sans), Inter, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+.page h1,
+.page h2,
+.page h3 {
+  font-family: var(--hub-display), Fraunces, Georgia, serif;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--forest);
+  margin: 0;
+}
+.skipLink {
+  position: absolute;
+  left: 12px;
+  top: -40px;
+  background: var(--forest);
+  color: #fff;
+  padding: 8px 12px;
+  z-index: 5;
+}
+.skipLink:focus { top: 12px; }
+.wrap { width: min(1120px, calc(100% - 32px)); margin: 0 auto; }
+.hero { padding: 48px 0 12px; }
+.eyebrow {
+  margin: 0 0 10px;
+  color: var(--forest);
+  font-family: var(--hub-sans), Inter, Arial, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.hero h1 { font-size: clamp(36px, 5vw, 56px); line-height: 1.05; max-width: 16ch; }
+.lead { max-width: 68ch; margin: 16px 0 0; font-size: 18px; }
+.freeLine { margin: 14px 0 0; font-weight: 600; color: var(--forest); }
+.byline { margin: 12px 0 0; font-size: 15px; }
+.byline a { color: var(--forest); text-decoration: underline; }
+.group { margin: 36px 0; }
+.group h2 { font-size: clamp(28px, 3vw, 36px); margin-bottom: 16px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 100%;
+  padding: 18px 18px 16px;
+  background: #fff;
+  border: 1px solid #E4E2D8;
+  border-top: 4px solid var(--gold);
+  border-radius: 16px;
+}
+.tag {
+  align-self: flex-start;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #F2F7F4;
+  color: var(--forest);
+  font-size: 13px;
+  font-weight: 600;
+}
+.card h3 { font-size: 22px; line-height: 1.2; }
+.card p { margin: 0; }
+.card a { color: var(--forest); font-weight: 600; text-decoration: underline; min-height: 44px; display: inline-flex; align-items: center; }
+.links { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: auto; }
+.related { display: flex; flex-wrap: wrap; gap: 12px 20px; padding: 8px 0 36px; }
+.related a { color: var(--forest); font-weight: 600; text-decoration: underline; min-height: 44px; display: inline-flex; align-items: center; }

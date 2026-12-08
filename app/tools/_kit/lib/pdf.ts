@@ -1,7 +1,36 @@
 // A4 PDF letterhead. pdf-lib loads only when a download runs.
-// Latin text uses a standard font (Helvetica). Gujarati and Hindi names do not shape in pdf-lib:
+// Text uses subset Inter, which includes ₹. Gujarati and Hindi names do not shape in pdf-lib:
 // those documents should use the browser's Print / Save as PDF instead.
 // The "Made with Bizgenix AI" footer is off unless footerBrand is set.
+import type { PDFDocument, PDFFont } from 'pdf-lib';
+
+const REGULAR = 'Inter-Regular.ttf';
+const BOLD = 'Inter-Bold.ttf';
+
+async function readFontFile(name: string): Promise<Uint8Array> {
+  const load = new Function('specifier', 'return import(specifier)') as (specifier: string) => Promise<Record<string, unknown>>;
+  const fs = await load('node:fs/promises') as { readFile: (path: string) => Promise<Uint8Array> };
+  const path = await load('node:path') as { join: (...parts: string[]) => string };
+  const bytes = await fs.readFile(path.join(process.cwd(), 'public/fonts', name));
+  return bytes instanceof Uint8Array ? bytes : new Uint8Array(bytes);
+}
+
+async function readFont(name: string): Promise<Uint8Array> {
+  if (typeof window === 'undefined') return readFontFile(name);
+  const response = await fetch(`/fonts/${name}`);
+  if (!response.ok) throw new Error('Could not load the document font.');
+  return new Uint8Array(await response.arrayBuffer());
+}
+
+/** Subset Inter regular and bold. Call once per document, before any text is drawn. */
+export async function embedInter(doc: PDFDocument): Promise<{ font: PDFFont; bold: PDFFont }> {
+  const fontkit = (await import('@pdf-lib/fontkit')).default;
+  doc.registerFontkit(fontkit);
+  const [regular, boldBytes] = await Promise.all([readFont(REGULAR), readFont(BOLD)]);
+  const font = await doc.embedFont(regular, { subset: true });
+  const bold = await doc.embedFont(boldBytes, { subset: true });
+  return { font, bold };
+}
 
 export type PdfTable = { title?: string; headers: string[]; rows: string[][] };
 export type PdfSpec = {
@@ -42,10 +71,11 @@ function wrap(text: string, font: Font, size: number, max: number): string[] {
 
 export async function buildLetterPdf(spec: PdfSpec): Promise<Uint8Array> {
   const pdf = await import('pdf-lib');
-  const { PDFDocument, StandardFonts, rgb } = pdf;
+  const { PDFDocument, rgb } = pdf;
   const doc = await PDFDocument.create();
-  const font = await doc.embedFont(StandardFonts.Helvetica);
-  const bold = await doc.embedFont(StandardFonts.HelveticaBold);
+  const embedded = await embedInter(doc);
+  const font = embedded.font;
+  const bold = embedded.bold;
   const forest = rgb(30 / 255, 97 / 255, 56 / 255);
   const gold = rgb(200 / 255, 134 / 255, 42 / 255);
   const ink = rgb(0.12, 0.16, 0.15);

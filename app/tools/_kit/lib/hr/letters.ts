@@ -30,6 +30,12 @@ export const LETTERS: { id: LetterType; group: LetterGroup; name: string; aliase
   { id: 'termination', group: 'Leaving', name: 'Termination letter', aliases: ['termination'] },
 ];
 
+/** PDF and Word of the same letter share one reference. A different letter takes the next number. */
+export function assignExportRef(input: { lock: { key: string; ref: string } | null; key: string; liveRef: string; seq: number }): { ref: string; seq: number; lock: { key: string; ref: string } } {
+  if (input.lock && input.lock.key === input.key) return { ref: input.lock.ref, seq: input.seq, lock: input.lock };
+  return { ref: input.liveRef, seq: input.seq + 1, lock: { key: input.key, ref: input.liveRef } };
+}
+
 export function letterTypeFromQuery(value: string | null | undefined): LetterType | null {
   if (!value) return null;
   const key = value.trim().toLowerCase();

@@ -2,7 +2,7 @@
 /* Logos and signatures are data URLs saved on the device, so next/image cannot optimize them. */
 /* eslint-disable @next/next/no-img-element */
 
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { gaEvent } from '../../Analytics';
 import { PromptPack } from '../_kit/components/PromptPack';
 import { ResultEnquiry } from '../_kit/components/ResultEnquiry';
@@ -18,7 +18,7 @@ import {
 } from '../_kit/lib/hr/calc';
 import { HR_CHECKED, HR_NOTE, HR_SOURCES } from '../_kit/lib/hr/rules';
 import {
-  LETTERS, bulkPlan, letterMeta, letterToHtml, letterToText, letterTypeFromQuery, renderLetter,
+  LETTERS, assignExportRef, bulkPlan, letterMeta, letterToHtml, letterToText, letterTypeFromQuery, renderLetter,
   type LetterFields, type LetterType, type Tone,
 } from '../_kit/lib/hr/letters';
 import '../_kit/batch.css';
@@ -105,6 +105,8 @@ export default function Letters() {
   const [issued, setIssued] = useState<Issued[]>([]);
   const [prefix, setPrefix] = useState('HR');
   const [seq, setSeq] = useState(1);
+  const [lock, setLock] = useState<{ key: string; ref: string } | null>(null);
+  const seqRef = useRef(1);
   const [date, setDate] = useState(todayIso());
   const [effective, setEffective] = useState(todayIso());
   const [issue, setIssue] = useState('');
@@ -138,11 +140,27 @@ export default function Letters() {
       setEmployees(saved.employees || []);
       setIssued(saved.issued || []);
       if (saved.prefix) setPrefix(saved.prefix);
-      if (saved.seq) setSeq(saved.seq);
+      if (saved.seq) { seqRef.current = saved.seq; setSeq(saved.seq); }
     })();
   }, []);
 
-  const ref = `${prefix}/${String(date.slice(2, 4))}-${String(Number(date.slice(2, 4)) + 1).padStart(2, '0')}/${String(seq).padStart(3, '0')}`;
+  const liveRef = `${prefix}/${String(date.slice(2, 4))}-${String(Number(date.slice(2, 4)) + 1).padStart(2, '0')}/${String(seq).padStart(3, '0')}`;
+  const letterKey = JSON.stringify({
+    type, tone, date, employee, legalName: firm.legalName, address: firm.address, duties, epf, effective, issue,
+    explainDays, purpose, newPlace, newDesignation, conduct, duesClear, percent, method, leaveDays, divisor, noticeCut, advance, clauses, prefix,
+  });
+  const ref = lock?.key === letterKey ? lock.ref : liveRef;
+
+  function exportRef(): string {
+    const next = assignExportRef({ lock, key: letterKey, liveRef, seq: seqRef.current });
+    if (next.lock !== lock) setLock(next.lock);
+    if (next.seq !== seqRef.current) {
+      seqRef.current = next.seq;
+      setSeq(next.seq);
+      void employeesStore().save({ employees, issued, prefix, seq: next.seq });
+    }
+    return next.ref;
+  }
   const gross = parseFloat(employee.monthly) || 0;
   const salary = employee.lwd ? salaryToLastDay(gross, employee.lwd, method) : 0;
   const encash = leaveEncashment(parseFloat(employee.basic) || 0, parseFloat(leaveDays) || 0, parseFloat(divisor) || 26);
@@ -213,16 +231,15 @@ export default function Letters() {
     setBusy(true);
     setErr('');
     try {
+      const used = exportRef();
       const { buildLetterPdf } = await import('../_kit/lib/hr/pdf');
-      const bytes = await buildLetterPdf(fields, firm);
+      const bytes = await buildLetterPdf({ ...fields, ref: used }, firm);
       const safe = employee.name.replace(/[\\/:*?"<>|]+/g, '').trim().slice(0, 40) || 'letter';
-      downloadBytes(`${ref.replace(/[\\/]/g, '-')}-${safe}.pdf`, bytes, 'application/pdf');
-      const row: Issued = { id: newId(), ref, date, employee: employee.name, type, fields };
+      downloadBytes(`${used.replace(/[\\/]/g, '-')}-${safe}.pdf`, bytes, 'application/pdf');
+      const row: Issued = { id: newId(), ref: used, date, employee: employee.name, type, fields: { ...fields, ref: used } };
       const nextIssued = [row, ...issued];
-      const nextSeq = seq + 1;
       setIssued(nextIssued);
-      setSeq(nextSeq);
-      await employeesStore().save({ employees, issued: nextIssued, prefix, seq: nextSeq });
+      await employeesStore().save({ employees, issued: nextIssued, prefix, seq: seqRef.current });
       gaEvent('file_downloaded', { slug: 'hr-letter-generator' });
       setNote(missing.length ? `PDF downloaded. ${missing.length} appointment fields are still empty.` : 'PDF downloaded. Nothing was uploaded.');
     } catch (error) {
@@ -232,8 +249,9 @@ export default function Letters() {
   }
 
   function downloadDoc() {
-    const html = `<html><head><meta charset="utf-8"><title>${letterMeta(type).name}</title></head><body>${letterToHtml(fields)}</body></html>`;
-    downloadText(`${ref.replace(/[\\/]/g, '-')}.doc`, html, 'application/msword');
+    const used = exportRef();
+    const html = `<html><head><meta charset="utf-8"><title>${letterMeta(type).name}</title></head><body>${letterToHtml({ ...fields, ref: used })}</body></html>`;
+    downloadText(`${used.replace(/[\\/]/g, '-')}.doc`, html, 'application/msword');
     setNote('Word file downloaded.');
   }
 

@@ -23,14 +23,31 @@ export function upiPayUrl(input: UpiInput): string {
   return `upi://pay?${parts.join('&')}`;
 }
 
-type QrModule = {
-  toString(text: string, opts: { type: 'svg'; margin?: number; errorCorrectionLevel?: 'M' | 'L' | 'Q' | 'H' }): Promise<string>;
-  toBuffer(text: string, opts: { type: 'png'; margin?: number; width?: number; errorCorrectionLevel?: 'M' }): Promise<Uint8Array>;
+type QrDraw = {
+  toDataURL(text: string, opts: { margin?: number; width?: number; errorCorrectionLevel?: 'M' }): Promise<string>;
+  toString(text: string, opts: { type: 'svg'; margin?: number; errorCorrectionLevel?: 'M' }): Promise<string>;
 };
 
-async function qrLib(): Promise<QrModule> {
+async function qrLib(): Promise<QrDraw> {
   const mod = await import('qrcode');
-  return (mod.default ?? mod) as QrModule;
+  return (mod.default ?? mod) as QrDraw;
+}
+
+/** Decode a PNG data URL. Shared by the browser canvas path and Node. */
+export function pngBytesFromDataUrl(dataUrl: string): Uint8Array {
+  const comma = dataUrl.indexOf(',');
+  if (comma < 0 || !dataUrl.startsWith('data:image/png')) throw new Error('The QR image was not a PNG.');
+  const b64 = dataUrl.slice(comma + 1);
+  if (typeof atob !== 'function') throw new Error('This browser cannot read the QR image.');
+  const bytes = Uint8Array.from(atob(b64), (char) => char.charCodeAt(0));
+  if (bytes.length < 8 || bytes[0] !== 0x89 || bytes[1] !== 0x50) throw new Error('The QR image was not a PNG.');
+  return bytes;
+}
+
+/** The function the invoice PDF calls. Uses toDataURL, which exists in the browser build and in Node. */
+export async function qrPngFromModule(qr: QrDraw, payload: string): Promise<Uint8Array> {
+  const dataUrl = await qr.toDataURL(payload, { margin: 1, width: 280, errorCorrectionLevel: 'M' });
+  return pngBytesFromDataUrl(dataUrl);
 }
 
 export async function upiQrSvg(payload: string): Promise<string> {
@@ -39,7 +56,5 @@ export async function upiQrSvg(payload: string): Promise<string> {
 }
 
 export async function upiQrPng(payload: string): Promise<Uint8Array> {
-  const qr = await qrLib();
-  const buf = await qr.toBuffer(payload, { type: 'png', margin: 1, width: 280, errorCorrectionLevel: 'M' });
-  return buf instanceof Uint8Array ? buf : new Uint8Array(buf);
+  return qrPngFromModule(await qrLib(), payload);
 }
