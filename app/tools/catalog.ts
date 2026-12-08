@@ -30,13 +30,17 @@ const groups: ToolGroup[] = [
     { name: 'Working capital calculator', time: 'The bank’s three methods', text: 'Net working capital, the cash cycle, the turnover method for smaller limits, MPBF and drawing power. Margins stay editable.', href: '/tools/working-capital-calculator' },
   ] },
   { id: 'gst', title: 'GST tools', tools: [
+    { name: 'GST invoice generator', time: 'Your logo, a PDF', text: 'Tax invoice, bill of supply, proforma or export invoice with your logo, GST split, UPI QR and amount in words. Saved only on your device.', href: '/tools/gst-invoice-generator' },
+    { name: 'Quotation maker', time: 'A quote they can accept', text: 'Price, GST and validity on your letterhead, then turn the accepted quote into a tax invoice without retyping the lines.', href: '/tools/gst-quotation-generator' },
     { name: 'GST Reconciliation Tool', time: 'Two files, two minutes', text: 'Match your GSTR-2B with your Tally purchase register. See what matches, what is missing on either side, wrong GSTINs, duplicates and the ITC at risk, then download an Excel report.', href: '/tools/gst-reconciliation' },
   ] },
   { id: 'tax-compliance', title: 'Tax and compliance', tools: [
     { name: 'Compliance calendar', time: 'Five questions', text: 'Only the GST, TDS, advance tax, PF, ESIC and professional tax dates that apply to you, with a phone calendar download and reminders.', href: '/tools/compliance-calendar' },
     { name: 'TDS calculator', time: 'One bill or a vendor sheet', text: 'Section, rate, threshold, amount, deposit due date and interest under the Income-tax Act 2025, with the old section numbers beside them.', href: '/tools/tds-calculator' },
   ] },
-  { id: 'payroll-hr', title: 'Payroll and HR', tools: [] },
+  { id: 'payroll-hr', title: 'Payroll and HR', tools: [
+    { name: 'HR letter generator', time: 'Your letterhead', text: 'Offer, appointment, relieving, experience, increment, warning and confirmation letters, with your logo. The appointment letter follows the central rule 6 fields.', href: '/tools/hr-letter-generator' },
+  ] },
   { id: 'decide', title: 'Decide before you spend', tools: [] },
   { id: 'library', title: 'AI jobs, templates and prompts', tools: [] },
 ];
