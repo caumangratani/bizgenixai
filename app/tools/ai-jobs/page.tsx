@@ -87,6 +87,17 @@ const content: ServiceContent = {
     { label: 'Corporate AI training', href: '/corporate-ai-training' },
   ],
   extraJsonLd: [{
+    '@type': 'WebApplication',
+    name: '101 AI jobs for business owners',
+    url: `${SITE_URL}${PATH}`,
+    description: DESCRIPTION,
+    applicationCategory: 'BusinessApplication',
+    operatingSystem: 'Any (web browser)',
+    isAccessibleForFree: true,
+    inLanguage: 'en-IN',
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR' },
+    creator: { '@id': `${SITE_URL}/#founder` },
+  }, {
     '@type': 'CollectionPage',
     name: '101 AI jobs for business owners',
     description: DESCRIPTION,

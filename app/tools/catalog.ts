@@ -15,36 +15,32 @@
 // A group with no tools is not shown.
 import { KIT_PAGES } from './_kit/pages';
 
-export type Tool = { name: string; time: string; text: string; href: string };
+export type Tool = { name: string; time: string; text: string; href: string; guide?: string };
 export type ToolGroup = { id: string; title: string; tools: Tool[] };
 
 const groups: ToolGroup[] = [
-  { id: 'start-here', title: 'Start here', tools: [
-    { name: 'The 5-Leak Score', time: '10 minutes', text: 'Score five leaks from 0 to 2: after-hours enquiries, follow-ups, cash collection, visibility of numbers and owner approvals. See which one to fix first.', href: '/tools/five-leak-score' },
-    { name: 'AI Readiness Score', time: '5 minutes', text: 'Score eight checks from 0 to 2: problem, process, data, owner, team, rules, measurement and budget. See whether to fix the basics, run a pilot or build.', href: '/tools/ai-readiness-score' },
-  ] },
-  { id: 'ai-tools', title: 'AI tools that do the job', tools: [] },
-  { id: 'money', title: 'Money and collections', tools: [
-    { name: 'Where Is My Money Stuck?', time: 'Five numbers from Tally', text: 'See your debtor days, stock days, creditor days and cash cycle, the money locked in your business, and what collecting 15 days faster would free.', href: '/tools/where-is-my-money-stuck' },
-    { name: 'Ratio analysis calculator', time: 'One balance sheet', text: 'Every key ratio from one balance sheet and profit and loss, with the formula, the numbers used, and the Schedule III note where a ratio moves by more than 25%.', href: '/tools/ratio-analysis-calculator' },
-    { name: 'Working capital calculator', time: 'The bank’s three methods', text: 'Net working capital, the cash cycle, the turnover method for smaller limits, MPBF and drawing power. Margins stay editable.', href: '/tools/working-capital-calculator' },
-  ] },
-  { id: 'gst', title: 'GST tools', tools: [
-    { name: 'GST Reconciliation Tool', time: 'Two files, two minutes', text: 'Match your GSTR-2B with your Tally purchase register. See what matches, what is missing on either side, wrong GSTINs, duplicates and the ITC at risk, then download an Excel report.', href: '/tools/gst-reconciliation' },
-  ] },
-  { id: 'tax-compliance', title: 'Tax and compliance', tools: [
-    { name: 'Compliance calendar', time: 'Five questions', text: 'Only the GST, TDS, advance tax, PF, ESIC and professional tax dates that apply to you, with a phone calendar download and reminders.', href: '/tools/compliance-calendar' },
-    { name: 'TDS calculator', time: 'One bill or a vendor sheet', text: 'Section, rate, threshold, amount, deposit due date and interest under the Income-tax Act 2025, with the old section numbers beside them.', href: '/tools/tds-calculator' },
+  { id: 'gst-tax', title: 'GST and tax', tools: [
+    { name: 'GST Reconciliation Tool', time: 'Free', text: 'Match your GSTR-2B with your Tally purchase register. See what matches, what is missing, and the ITC at risk, then download an Excel report.', href: '/tools/gst-reconciliation', guide: '/guides/gstr-2b-vs-purchase-register-reconciliation' },
+    { name: 'Compliance calendar', time: 'Free', text: 'GST, TDS, advance tax, PF, ESIC and professional tax dates for FY 2026-27, with an Excel list and a phone calendar file.', href: '/tools/compliance-calendar', guide: '/guides/gst-return-due-dates' },
+    { name: 'TDS calculator', time: 'Free', text: 'TDS for FY 2026-27 on salary, rent, professional fees and the other common payments, with interest and the deposit date.', href: '/tools/tds-calculator', guide: '/guides/tds-rate-chart-fy-2026-27' },
   ] },
   { id: 'payroll-hr', title: 'Payroll and HR', tools: [] },
-  { id: 'decide', title: 'Decide before you spend', tools: [] },
-  { id: 'library', title: 'AI jobs, templates and prompts', tools: [] },
+  { id: 'documents', title: 'Documents', tools: [] },
+  { id: 'finance', title: 'Finance analysis', tools: [
+    { name: 'Where Is My Money Stuck?', time: 'Free', text: 'Debtor days, stock days, creditor days and the cash cycle from five Tally figures, and what collecting 15 days faster would free.', href: '/tools/where-is-my-money-stuck', guide: '/guides/cash-conversion-cycle-from-tally' },
+    { name: 'Ratio analysis calculator', time: 'Free', text: 'Current ratio, quick ratio, DSCR and the rest, each with its formula, from one balance sheet and profit and loss.', href: '/tools/ratio-analysis-calculator', guide: '/guides/ratio-analysis-formulas' },
+    { name: 'Working capital calculator', time: 'Free', text: 'Net working capital, the cash cycle, the turnover method, MPBF and drawing power. Margins stay editable.', href: '/tools/working-capital-calculator', guide: '/guides/working-capital-management' },
+  ] },
+  { id: 'ai', title: 'AI', tools: [
+    { name: 'The 5-Leak Score', time: 'Free', text: 'Score five leaks from 0 to 2: after-hours enquiries, follow-ups, cash collection, visibility of numbers and owner approvals.', href: '/tools/five-leak-score' },
+    { name: 'AI Readiness Score', time: 'Free', text: 'A free AI readiness assessment: eight checks from 0 to 2, covering problem, process, data, owner, team, rules, measurement and budget.', href: '/tools/ai-readiness-score' },
+  ] },
 ];
 
 // Tools from the 4 PM AI Owner Toolkit (page copy in ./_kit/pages.ts) join their group after the tools above.
 for (const page of KIT_PAGES) {
   groups.find(group => group.id === page.group)?.tools.push({ name: page.name, time: page.time, text: page.card, href: `/tools/${page.slug}` });
 }
-groups.find(group => group.id === 'library')?.tools.push({ name: '101 AI jobs for business owners', time: 'Pick one job a week', text: 'Ready prompts for 101 weekly jobs, grouped by leak: leads, cash, hours, control, visibility and knowledge. Each says what a person still checks.', href: '/tools/ai-jobs' });
+groups.find(group => group.id === 'ai')?.tools.push({ name: '101 AI jobs for business owners', time: 'Free', text: 'Ready prompts for 101 weekly jobs, grouped by leak. Each prompt says what a person still checks. No login.', href: '/tools/ai-jobs' });
 
 export const toolGroups = groups.filter(group => group.tools.length > 0);

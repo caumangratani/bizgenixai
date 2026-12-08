@@ -7,7 +7,7 @@ import styles from '../blog/page.module.css';
 import { guides } from './content';
 
 const title = 'Business Guides: Tally, Finance, AI Automation and Training | Bizgenix AI';
-const description = 'Plain, answer-first guides for Indian business owners on MIS reporting in Tally, virtual CFO services, WhatsApp automation and putting AI to work.';
+const description = 'Plain, answer-first guides for Indian business owners on MIS reporting in Tally, the Chief Value Officer role, WhatsApp automation and putting AI to work.';
 export const metadata: Metadata = pageMeta({ title, description, path: '/guides' });
 
 export default function GuidesPage() {

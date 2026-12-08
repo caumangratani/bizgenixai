@@ -208,8 +208,23 @@ export const toolPublisher = {
 export function withToolAttribution(node: Record<string, unknown>): Record<string, unknown> {
   const type = node['@type'];
   const types = Array.isArray(type) ? type : [type];
-  if (!types.some(item => item === 'WebApplication' || item === 'SoftwareApplication' || item === 'HowTo')) return node;
-  return { ...node, creator: toolCreatorPerson, author: toolCreatorPerson, publisher: toolPublisher };
+  const isApp = types.some(item => item === 'WebApplication' || item === 'SoftwareApplication');
+  const isHowTo = types.some(item => item === 'HowTo');
+  if (!isApp && !isHowTo) return node;
+  const person = { '@id': `${SITE_URL}/#founder` };
+  const publisher = { '@id': `${SITE_URL}/#organization` };
+  if (!isApp) return { ...node, creator: person, author: person, publisher };
+  return {
+    ...node,
+    applicationCategory: 'BusinessApplication',
+    operatingSystem: 'Any (web browser)',
+    isAccessibleForFree: true,
+    inLanguage: 'en-IN',
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR' },
+    creator: person,
+    author: person,
+    publisher,
+  };
 }
 
 type PageMetaInput = {

@@ -18,8 +18,8 @@ export function generateStaticParams() { return playbooks.map(({ slug }) => ({ s
 
 const PLAYBOOK_META: Record<string, { title: string; description?: string }> = {
   'ai-image-upscale-prompt-without-changing-face': {
-    title: 'AI Prompt to Enhance Photo Quality Without Changing the Face',
-    description: 'Copy-and-paste AI prompt to sharpen a photo and keep the face identical. Locks identity, expression, clothing and background first, then adds detail.',
+    title: 'AI Prompt to Enhance Image Quality Without Changing Face',
+    description: 'Copy-and-paste AI prompt to enhance image quality or upscale a photo while the face, skin, clothing and background stay exactly as they are. Free.',
   },
   'handoff-md-template-for-long-claude-sessions': {
     title: 'handoff.md Template to Continue a Long Claude Session',
