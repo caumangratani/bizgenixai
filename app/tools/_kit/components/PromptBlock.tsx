@@ -22,7 +22,7 @@ export function PromptBlock({ prompt, note }: { prompt: string; note?: string })
       <p className="hint mt-1">
         {note ?? 'The prompt carries only what you see below. Read it before you paste, and remove anything you would not share.'}
       </p>
-      <pre className="mt-3 max-h-72 overflow-auto whitespace-pre-wrap rounded-xl border border-line bg-white p-3 text-[13px] leading-relaxed text-ink">{prompt}</pre>
+      <pre className="mt-3 max-h-72 overflow-auto whitespace-pre-wrap rounded-xl border border-line bg-white p-3 text-base leading-relaxed text-ink">{prompt}</pre>
       <div className="mt-3 flex flex-wrap gap-2">
         <button type="button" className="btn-primary" onClick={copy} data-testid="copy-prompt">
           {copied ? 'Copied' : 'Copy prompt'}

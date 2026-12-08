@@ -44,7 +44,7 @@ const jsonLd = {
 };
 
 export default function ToolsPage() {
-  return <div className={styles.page} id="top">
+  return <div className={`${styles.page} ${styles.toolPage}`} id="top">
     <a className={styles.skipLink} href="#main-content">Skip to content</a>
     <Navigation activePath={path} theme="light" />
     <main id="main-content">
@@ -60,12 +60,12 @@ export default function ToolsPage() {
         <div className={styles.container}>
           <article className={styles.card} style={{ marginBottom: 22 }}>
             <span className={styles.cardIndex}>The full toolkit</span>
-            <h2 style={{ fontSize: 26, lineHeight: 1.2, fontWeight: 500, marginBottom: 12 }}>{toolkit.name}</h2>
+            <h2 style={{ fontSize: 26, lineHeight: 1.2, marginBottom: 12 }}>{toolkit.name}</h2>
             <p style={{ maxWidth: 720 }}>{toolkit.text}</p>
             <p style={{ marginTop: 16 }}><a href={toolkit.href} style={{ fontWeight: 600, textDecoration: 'underline' }}>Open the toolkit <span aria-hidden="true">→</span></a></p>
           </article>
           {toolGroups.map(group => <div key={group.id} id={group.id} style={{ marginBottom: 44, scrollMarginTop: 100 }}>
-            <h2 style={{ fontSize: 28, lineHeight: 1.15, fontWeight: 500, marginBottom: 18 }}>{group.title}</h2>
+            <h2 style={{ fontSize: 28, lineHeight: 1.15, marginBottom: 18 }}>{group.title}</h2>
             <div className={styles.grid}>{group.tools.map(tool => <article className={styles.card} key={tool.href}>
               <span className={styles.cardIndex}>{tool.time}</span>
               <h3>{tool.name}</h3>
@@ -91,7 +91,7 @@ export default function ToolsPage() {
         </div>
       </section>
       <div className={styles.container}><PageEnquiry pageName="Free business tools" path="/tools" /></div>
-      <ContactSection homeHref="/" />
+      <ContactSection homeHref="/" surface="tool" />
     </main>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
   </div>;

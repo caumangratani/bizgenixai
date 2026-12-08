@@ -7,9 +7,9 @@ export function SampleNote() {
   );
 }
 
-export function Stat({ label, value, tone }: { label: string; value: string; tone?: 'warn' | 'good' }) {
+export function Stat({ label, value, tone, gold }: { label: string; value: string; tone?: 'warn' | 'good'; gold?: boolean }) {
   return (
-    <div className="min-w-0 rounded-xl border border-line bg-white p-3">
+    <div className="min-w-0 rounded-xl border border-line bg-white p-3" data-gold={gold ? '' : undefined}>
       <p className="text-xs text-muted">{label}</p>
       <p className={`mt-0.5 break-words text-base font-bold tabular-nums sm:text-lg ${tone === 'warn' ? 'text-[#A8461F]' : tone === 'good' ? 'text-sangam' : ''}`}>{value}</p>
     </div>

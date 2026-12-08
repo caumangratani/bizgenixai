@@ -115,3 +115,9 @@
   .bottom { flex-direction: column; justify-content: center; gap: 8px; padding: 14px 0; text-align: center; }
   .legal { gap: 12px; }
 }
+.tool{font-size:16px}
+.tool .heading,.tool .footerGroup .heading{font-size:14px;color:#FFFFFF;letter-spacing:.12em}
+.tool .bottom{font-size:16px}
+.tool .social{min-height:44px;font-size:16px}
+.tool .linkGroup a,.tool .contactList>a,.tool .legal a{min-height:44px;display:inline-flex;align-items:center}
+.tool a:focus-visible{outline:2px solid #FFFFFF;outline-offset:3px}

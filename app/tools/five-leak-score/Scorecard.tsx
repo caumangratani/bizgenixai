@@ -50,7 +50,7 @@ export default function Scorecard() {
         <h2>Your score</h2>
         {!done ? <p className={styles.empty}>Score all five leaks to see your total out of 10 and the one to fix first. Nothing you choose is stored or sent.</p> : (
           <>
-            <div className={styles.big}><span>Total</span><strong>{total} / 10</strong><small>{band}</small></div>
+            <div className={styles.big}><span>Total</span><strong data-gold="">{total} / 10</strong><small>{band}</small></div>
             <div className={styles.first}>
               <span>Fix this one first</span>
               <strong>{first!.name}</strong>

@@ -65,7 +65,7 @@ const companySocials: readonly { name: string; icon: string; href: string }[] = 
 
 const mapUrl = 'https://www.google.com/maps/place/Bizgenix+AI+Solutions+Pvt+Ltd/@23.0767474,72.5054583,17z/data=!3m1!4b1!4m6!3m5!1s0xb21a53f2c4da69d:0x5ba37ae89bf70d3d!8m2!3d23.0767474!4d72.5080332!16s%2Fg%2F11z38y6rxt?hl=en-US';
 
-export default function SiteFooter() {
+export default function SiteFooter({ surface }: { surface?: 'tool' } = {}) {
   const footerRef = useRef<HTMLElement>(null);
 
   useEffect(() => {
@@ -82,7 +82,7 @@ export default function SiteFooter() {
   }, []);
 
   return (
-    <footer className={styles.footer} ref={footerRef}>
+    <footer className={`${styles.footer} ${surface === 'tool' ? styles.tool : ''}`} ref={footerRef}>
       <div className={styles.inner}>
         <div className={styles.grid}>
           <div className={styles.brandCol}>

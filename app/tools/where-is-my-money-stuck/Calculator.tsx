@@ -54,7 +54,7 @@ export default function Calculator() {
     <section className={styles.results} aria-live="polite" aria-label="Where your money is stuck">
       {!r ? <p className={styles.empty}>Enter at least your sales and purchases for the last 12 months to see the result.</p> : <>
         <h2>Your result</h2>
-        <div className={styles.big}><span>Money locked in your business today</span><strong>{inr(r.stuck)}</strong><small>debtors + stock − creditors</small></div>
+        <div className={styles.big}><span>Money locked in your business today</span><strong data-gold="">{inr(r.stuck)}</strong><small>debtors + stock − creditors</small></div>
         <div className={styles.grid}>
           <div><span>Customers pay you in</span><strong>{days(r.debtorDays)}</strong></div>
           <div><span>Stock sits for</span><strong>{days(r.stockDays)}</strong></div>

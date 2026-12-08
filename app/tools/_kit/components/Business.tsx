@@ -28,10 +28,10 @@ export function BizCard({ compact = false }: { compact?: boolean }) {
   const filled = !!bizLine(biz);
   const [open, setOpen] = useState(!compact);
   return (
-    <section className="rounded-2xl border-2 border-gold bg-[#FFFBEC] p-4 sm:p-5" data-testid="biz-card">
+    <section className="rounded-2xl border-2 border-[#769E85] bg-[#F4F7F5] p-4 sm:p-5" data-testid="biz-card">
       <div className="flex flex-wrap items-center justify-between gap-2">
         <div>
-          <p className="kicker !text-[#7A5E00]">Do this once</p>
+          <p className="kicker">Do this once</p>
           <h2 className="text-lg font-bold">{filled ? 'Every prompt now knows your business' : 'Tell it about your business. Every prompt fills itself in.'}</h2>
         </div>
         {compact && <button type="button" className="btn-ghost !py-2" onClick={() => setOpen(!open)} aria-expanded={open}>{open ? 'Hide' : filled ? 'Edit' : 'Fill in (30 seconds)'}</button>}
