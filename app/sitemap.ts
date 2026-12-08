@@ -11,7 +11,7 @@ import { JOBS } from './tools/_kit/lib/jobs';
 
 const BASE = 'https://bizgenix.ai';
 // Last substantive update of the page group. Change it when those pages change.
-const SITE_UPDATED = new Date('2026-12-08');
+const SITE_UPDATED = new Date('2026-12-09');
 const CASE_STUDIES_UPDATED = new Date('2026-11-14');
 
 const routes: { path: string; priority: number }[] = [

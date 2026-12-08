@@ -20,7 +20,7 @@ const content: ServiceContent = {
   schemaType: 'none',
   serviceType: 'GST reconciliation tool',
   h1: 'GST reconciliation tool: match your GSTR-2B with your purchase register.',
-  lead: 'GST reconciliation means checking that every purchase bill in your books appears in your GSTR-2B with the same supplier GSTIN, invoice number and tax, because you can claim input tax credit only on what your GSTR-2B shows. Drop your GSTR-2B and your purchase register below to see what matches, what is missing on either side and how much ITC is at risk.',
+  lead: 'This free GSTR-2B reconciliation runs online in your browser, with no sign-up. GST reconciliation means checking that every purchase bill in your books appears in your GSTR-2B with the same supplier GSTIN, invoice number and tax, because input tax credit follows what GSTR-2B shows.',
   primaryCta: 'Talk to Bizgenix AI',
   contactHref: '/contact?intent=custom#contact-form',
   secondaryCta: { label: 'All free tools', href: '/tools' },
