@@ -89,5 +89,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     videos: [{ title: video.title, thumbnail_loc: thumb(video.youtubeId), description: video.summary.slice(0, 2000), player_loc: `https://www.youtube.com/embed/${video.youtubeId}`, duration: Math.min(video.durationSec, 28800), publication_date: video.published, family_friendly: 'yes' as const, live: 'no' as const }],
   }));
   const playbookPages = playbooks.map(item => ({ url: `${BASE}/playbooks/${item.slug}`, lastModified: new Date(item.checked), priority: 0.8 }));
-  return [...pages, ...guidePages, ...playbookPages, ...videoPages, ...posts, ...studies].map(entry => (entry.lastModified ? { ...entry, lastModified: notFuture(new Date(entry.lastModified)) } : entry));
+  const claudeGuide = `${BASE}/resources/complete-claude-ai-guide`;
+  return [...pages, ...guidePages, ...playbookPages, ...videoPages, ...posts, ...studies].map(entry => {
+    const lastModified = entry.url === claudeGuide ? new Date('2026-12-08') : entry.lastModified;
+    return lastModified ? { ...entry, lastModified: notFuture(new Date(lastModified)) } : entry;
+  });
 }

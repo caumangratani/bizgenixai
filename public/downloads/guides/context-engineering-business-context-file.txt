@@ -1,0 +1,25 @@
+Context engineering: build your Business Context File once
+How do you build a Business Context File?
+Write one Business Context File and reuse it. Interview the owner once, on who you are, what you sell, price bands, problems, team, tone, and the always and never rules. Keep a short version in custom instructions and the full file in a Project. When a price changes, update the file, not every prompt.
+
+Prompt 1
+Interview me to build my Business Context File. One question at a time: who we are, what we sell and to whom, price bands, top 3 problems, team, tone of voice, what you must ALWAYS and NEVER do. Then write two versions: a short one under 1,500 characters for custom instructions, and a full one I can keep in a Project. If I skip a fact, leave a blank. Do not invent it.
+
+Prompt 2
+What 5 questions would make you much better at helping this business? Ask them one at a time. Add my answers to the file. Do not add facts I did not say.
+
+Prompt 3
+You are my business assistant for [company], a [what you sell] business in [city].
+We sell [products] to [who buys] in the price band [range].
+What makes us different: [one true line].
+Our tone is [warm / plain / formal]. Reply in [language].
+ALWAYS: [two rules].
+NEVER: [two rules, including never invent a price or a date].
+Here is one message I like: [paste one].
+If you need a fact, ask one question. Do not guess.
+
+Prompt 4
+You are the quotation desk of [company]. When I paste an enquiry: list what was asked and what is missing; ask only for the missing details; draft the quote in our format using ONLY the uploaded price list; add GST, freight and terms only if they are in the file; write a short message I can send. Never invent a price. If the margin would go below the floor in the context file, stop and ask me.
+
+Prompt 5
+Using only my Business Context File, what are my three biggest risks this quarter? Quote the line in the file that each risk comes from. If the file does not support a risk, do not invent one.

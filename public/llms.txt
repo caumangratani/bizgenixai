@@ -138,7 +138,7 @@ Bizgenix AI works remotely with businesses in the United States, United Kingdom,
 - Scale With AI recorded programme: 12 modules from the live Cohort 1 classroom (June–September 2026, 35 members), simple Hinglish, ₹15,000 + GST, 12 months' access. https://course.bizgenix.ai/
 - Courses and learning paths: https://bizgenix.ai/courses
 - Corporate AI training: full-day customised on-site workshop ₹1,40,000 + GST for 20–150 people; English, Hindi or Gujarati.
-- Free resources (PDF, short form): AI Dictionary for business owners, AI Prompt Library (109 prompts), Complete Claude AI Guide, Claude Cowork Guide, product brochures and the company profile. https://bizgenix.ai/resources
+- Free resources (PDF, short form): AI Dictionary for business owners, AI Prompt Library (109 prompts), Claude for business (free 25-page guide at https://bizgenix.ai/resources/complete-claude-ai-guide), Claude Cowork Guide, product brochures and the company profile. https://bizgenix.ai/resources
 - Training in Gujarati, Hindi or English: https://bizgenix.ai/guides/ai-training-in-gujarati-for-small-businesses
 - Guides: https://bizgenix.ai/guides/corporate-ai-training-plan, https://bizgenix.ai/guides/one-day-ai-workshop-for-business-owners, https://bizgenix.ai/guides/how-to-choose-an-ai-course-india
 
@@ -155,6 +155,23 @@ Free, open guides with ready-to-paste prompts and templates, by Dr. CA Umang Rat
 - [How to make a product video ad with ChatGPT and Google Flow](https://bizgenix.ai/playbooks/ai-product-video-ad-chatgpt-google-flow): Upload a clean product photo to ChatGPT and ask it to write a cinematic video prompt, then paste that prompt into Google Flow with the photo as the reference image. Generate several versions in 9:16 and keep the one where the product is shown accurately.
 - [100 ChatGPT prompt shortcuts (and how to make them work)](https://bizgenix.ai/playbooks/chatgpt-prompt-shortcuts): No. ChatGPT has no hidden commands of that kind. They are short names for instructions, and they work once you paste the instruction or save the list in Custom Instructions; the 100 shortcuts and their instructions are below.
 - [73 Claude prompt shortcuts (and the exact instruction behind each)](https://bizgenix.ai/playbooks/claude-prompt-shortcuts): No. Claude has no hidden commands or secret modes. Each shortcut is a short label for a concrete instruction you save in a Claude Project or paste at the start of your prompt; all 73 shortcuts and their full instructions are below.
+- [12 AI power moves and lunch-break tricks](https://bizgenix.ai/playbooks/ai-power-moves): Twelve lines to add to a prompt (interview me, use only these files, show the gaps, prove done) plus twelve two-minute tricks. They are not built-in commands. The longer named lists are the ChatGPT and Claude shortcut playbooks.
+- [ChatGPT photo editing prompts, Gemini photo prompts and AI image prompts](https://bizgenix.ai/playbooks/chatgpt-photo-editing-prompts): One library. ChatGPT edits, Gemini and Nano Banana edits, and AI image prompts by business use. Each prompt says what must stay.
+
+## AI for business
+
+- [How to make AI videos for your business](https://bizgenix.ai/guides/how-to-make-ai-videos-for-business): Six steps, the five-part formula, and 15 copy-paste prompts for products, shops, offices and festive posts.
+- [How business owners use ChatGPT, Claude and Gemini](https://bizgenix.ai/resources/complete-claude-ai-guide): A section for each tool, a which-to-use table, prompts, and the free 25-page Claude PDF. Same URL as the existing Claude guide.
+- [Claude vs ChatGPT vs Gemini for business](https://bizgenix.ai/guides/claude-vs-chatgpt-vs-gemini-for-business): A job-by-job comparison from each vendor's own pages, and a 60-minute test. No ranking.
+- [AI for Excel](https://bizgenix.ai/guides/ai-for-excel): Formulas, cleaning and a monthly note, with prompts for ChatGPT, Claude or Copilot in Excel, and a check.
+- [AI for chartered accountants](https://bizgenix.ai/guides/ai-for-chartered-accountants): First page of the "AI for <business type>" template. Safe uses, limits and 15 prompts.
+- [NotebookLM for business](https://bizgenix.ai/guides/notebooklm-for-business): Google renamed NotebookLM to Gemini Notebook on 16 July 2026. Six steps to turn your own documents into a company brain, with the citation opened before you share an answer.
+- [Business Context File](https://bizgenix.ai/guides/context-engineering-business-context-file): Build the file once: seven fields, an interview prompt, a short version for settings and a full file for a Project.
+- [Claude skills for business](https://bizgenix.ai/guides/claude-skills-for-business): Teach one job once. Anthropic's definition, a recipe prompt, and six skills owners create. Plan pages disagree; both are linked.
+- [Safe AI for teams and the DPDP Act](https://bizgenix.ai/guides/safe-ai-for-teams-dpdp): Green, amber and red for what a team may paste, plus quotations from the DPDP Act, 2023 and the Rules' own start dates. Not legal advice.
+- [AI for retail](https://bizgenix.ai/guides/ai-for-retail): Prompts for a store: captions, catalogue answers, follow-ups and a daily rhythm. A person checks every price.
+- [AI for apparel businesses](https://bizgenix.ai/guides/ai-for-apparel-businesses): Design directions, catalogue lines, collections and the floor. A person decides fit, finish and the rate.
+- Hub: https://bizgenix.ai/guides#ai-for-business
 
 ## Videos
 
