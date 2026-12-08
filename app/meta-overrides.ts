@@ -81,8 +81,13 @@ export const HAND_META: Record<string, { title?: string; description?: string }>
   '/tools/ai-readiness-score': {
     description: 'A free 5-minute AI readiness check for Indian owners. Score eight items from 0 to 2: problem, process, data, owner, team, rules, measurement and budget.',
   },
+  '/tools': {
+    title: 'Free GST, TDS and Business Tools for Indian Owners',
+    description: 'Free tools for Indian business owners and CAs: GST and TDS calculators, compliance calendar, ratio analysis and more. No sign-up, no login.',
+  },
   '/tools/gst-calculator': {
-    description: 'Free GST calculator for India. Add GST or remove it from an inclusive price, at the rates in force since 22 Sep 2025, with the CGST and SGST split.',
+    title: 'Free GST Calculator India: Add or Remove GST, CGST, SGST',
+    description: 'Free GST calculator for India, no sign-up. Add or remove GST from a price, see the CGST and SGST split, at the rates in force since 22 Sep 2025.',
   },
   '/tools/six-leak-check': {
     description: 'Free two-minute leak check for owners. Twelve questions show which of six leaks costs the most, and name three AI jobs to take up first.',
@@ -118,7 +123,12 @@ export const HAND_META: Record<string, { title?: string; description?: string }>
     description: 'Bizgenix AI company profile: an applied-AI company in Ahmedabad for custom systems, products and training, with 110+ systems built for 60+ organisations.',
   },
   '/resources/monthly-mis-report-format-excel': {
-    description: 'Free Excel MIS template: summary, profit, cash, receivables, payables, stock, sales, expenses and statutory dues, with formulas and a filled sample.',
+    title: 'Monthly MIS Report Format in Excel: Free Download',
+    description: 'Free Excel download of a monthly MIS report format: summary, profit, cash, receivables, payables, stock, sales, expenses and dues, with formulas.',
+  },
+  '/resources/ai-prompt-library-for-business': {
+    title: 'AI Prompt Library for Business: 109 Free Prompts (PDF)',
+    description: 'Free 77-page PDF with 109 copy-paste AI prompts across 12 departments, each with when to use it, the best model and a tweak tip. Fill in a short form.',
   },
   '/about': {
     description: 'Bizgenix AI builds products, custom systems and practical AI education for Indian businesses from Ahmedabad. Dr. CA Umang Ratani leads the company.',
@@ -175,8 +185,24 @@ export const HAND_META: Record<string, { title?: string; description?: string }>
   '/guides/claude-projects-vs-cowork': {
     description: 'Claude Projects versus Cowork for business users: where each works, what each can touch, examples for owners and teams, and how to use both.',
   },
+  '/guides/mis-report-in-tally': {
+    title: 'MIS Report in Tally Prime: Steps, Reports and Sample',
+    description: 'What an MIS report in Tally is, its full form, and how to prepare one in TallyPrime: eight reports, menu paths and a sample owner page.',
+  },
+  '/guides/monthly-mis-report-format': {
+    title: 'Monthly MIS Report Format: 9 Pages and a Free Excel File',
+    description: 'Monthly MIS report format for Indian businesses: nine pages, where every number comes from in Tally, a filled sample and a free Excel download.',
+  },
   '/guides/monthly-reports-in-tally': {
     description: 'Twelve reports to prepare each month in TallyPrime, in order: three checks, then profit, cash, receivables, payables, stock and tax, with each menu path.',
+  },
+  '/guides/chief-value-officer': {
+    title: 'CVO Meaning in Business: Full Form and Role Explained',
+    description: 'CVO full form and meaning: Chief Value Officer, the role that finds where cash and margin are stuck each week, plus the other full forms of CVO.',
+  },
+  '/playbooks/ai-image-upscale-prompt-without-changing-face': {
+    title: 'AI Prompt to Enhance Image Quality Without Changing Face',
+    description: 'Copy-and-paste AI prompt to enhance image quality or upscale a photo while the face, skin, clothing and background stay exactly as they are. Free.',
   },
   '/guides/mis-report-for-manufacturing-company': {
     description: 'What a factory MIS holds beyond the accounts: output, capacity, yield, rejection, cost per unit, work in progress and delivery, with the formulas.',

@@ -19,7 +19,7 @@ const content: ServiceContent = {
   contactHref: '/contact?intent=product&product=growth-intelligence#contact-form',
   secondaryCta: { label: 'Tally and finance guides', href: '/tally' },
   h1: 'Where is my money stuck? Find out in two minutes.',
-  lead: 'Most money stuck in an owner-run business sits in three places: customers who have not paid, stock that has not sold, and the gap before you pay suppliers. Enter five numbers from your Tally below and see how many days each one holds your cash, how much is locked up, and what it costs you.',
+  lead: 'Free, no sign-up. Most money stuck in an owner-run business sits in three places: customers who have not paid, stock that has not sold, and the gap before you pay suppliers. Enter five numbers from your Tally and see how many days each one holds your cash.',
   primaryCta: 'Get it every Monday from Tally',
   tool: <Calculator />,
   whatTitle: 'How to read your result.',

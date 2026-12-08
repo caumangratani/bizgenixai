@@ -1,0 +1,29 @@
+/* Copy control for prompt blocks. Sits on the shared playbook and guide <pre> style. */
+.promptCopy { position: relative; max-width: 100%; min-width: 0; margin: 16px 0 24px; }
+.promptCopy pre {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+  margin: 0 !important;
+  white-space: pre-wrap !important;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+  padding-right: 92px !important;
+}
+.promptCopy button {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 1;
+  border: 1px solid #5AAA6C;
+  background: #fff;
+  color: #000;
+  border-radius: 999px;
+  padding: 6px 12px;
+  font: 700 13px/1.2 Arial, sans-serif;
+  cursor: pointer;
+}
+.promptCopy button:hover { background: #000; color: #fff; }
+@media (max-width: 420px) {
+  .promptCopy pre { padding-top: 46px !important; padding-right: 16px !important; }
+}

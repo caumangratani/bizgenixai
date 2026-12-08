@@ -1,0 +1,16 @@
+Safe AI for your team: the data traffic light and the DPDP Act
+What may a team paste into ChatGPT, Claude or Gemini?
+Sort anything you might paste into green, amber and red before it leaves the building. Catalogues and price lists are green. Customer names and phone numbers are amber. Bank details, Aadhaar and passwords are red, and they stay out. The DPDP Act, 2023 is quoted below. This page is not legal advice.
+
+Prompt 1
+Before I send this, list every figure, date, name and promise in the draft. Mark each one as "in the file I gave you" or "not in the file". Stop if any item is not in the file.
+
+Prompt 2
+Draft a one-page AI rule for my team of [n] people in a [type of business].
+Use only these lights:
+Green: catalogues, price lists, our own public product text.
+Amber: customer or staff names and phone numbers, only for the task, then remove.
+Red, never paste: bank details, card numbers, Aadhaar, passwords, one-time codes.
+Add: a person checks anything sent to a customer, a bank, a court or a portal.
+Add: who to ask before a new tool is used.
+Do not state that we comply with the DPDP Act. Leave a line: "Legal review by [name], date [blank]."

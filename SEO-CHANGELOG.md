@@ -1,3 +1,11 @@
+# 9 December 2026: free-tool titles, hub, schema and internal links
+
+- Hand-written titles and descriptions in `app/meta-overrides.ts` for the image-quality playbook, the CVO guide, the MIS in Tally guide, the monthly MIS guide, the Excel MIS file, the `/tools` hub, the GST calculator and the AI prompt library. The prompt-library description does not say “no sign-up”: the PDF starts after the details form.
+- The CVO guide and the outsourced-finance guide no longer say “virtual CFO”. Growth Intelligence is described as a virtual CVO. The demo names inside the Growth Intelligence sample dataset were left as they are.
+- `public/llms.txt` uses the hub figures (2,100+ trained, 110+ AI solutions, 60+ organisations, 20+ industries) and lists every free tool and guide.
+- `/tools` groups the live tools and uses the shared card style. Tool pages carry WebApplication JSON-LD with a free INR 0 offer and the shared founder record. No Review or AggregateRating markup.
+- The report of old and new titles, descriptions and links is `reports/seo-quick-wins-2026-12-09.tsv`.
+
 # 8 December 2026: titles and descriptions no longer cut mid-phrase
 
 - `fitTitle` drops a whole trailing ` | `, ` — ` or ` - ` segment before it cuts a word, and it will not end on a dangling word or a bare `Dr.`. A title may be 61–65 characters only when a shorter cut would drop Bizgenix AI or Dr. CA Umang Ratani.

@@ -1,3 +1,5 @@
+import { claudeBusinessBody, claudeBusinessFaqs } from './claude-business';
+
 // Personal profile PDF temporarily withdrawn: unresolved client starting figure; preserve original Team-Brochure-Kit source.
 // Free downloads: Scale With AI guides and the Team-Brochure-Kit PDFs (owned by Claude; see
 // seo-audit-nov-2026/COORDINATION.md). Each file is behind a short form so the team gets the lead.
@@ -28,6 +30,14 @@ export type Resource = {
   /** A few real entries from inside the PDF. */
   sample?: { title: string; text: string }[];
   faqs?: [string, string][];
+  /** Visible guide HTML shown above the download contents. */
+  body?: string;
+  /** ISO date the visible guide was checked. */
+  checked?: string;
+  /** Also emit Article schema, with the founder as author. */
+  article?: boolean;
+  /** Static PDF of the page, under /public. */
+  pdf?: string;
 };
 
 export const resources: Resource[] = [
@@ -59,9 +69,9 @@ export const resources: Resource[] = [
   {
     slug: 'ai-prompt-library-for-business',
     kind: 'Free AI guide',
-    title: 'AI Prompt Library for Business: 109 Prompts for Indian MSMEs (Free PDF)',
+    title: 'AI Prompt Library for Business: 109 Free Prompts (PDF)',
     h1: 'The AI Prompt Library: 109 business prompts for Indian MSMEs',
-    description: 'Free 77-page PDF: 109 copy-paste AI prompts across 12 departments, each with when to use it, the best model and a tweak tip. Tested on real Indian MSME work. No coding needed.',
+    description: 'Free 77-page PDF with 109 copy-paste AI prompts across 12 departments, each with when to use it, the best model and a tweak tip. Fill in a short form.',
     summary: 'A working reference, not a coffee-table book. 109 prompts across 12 departments, each written for a real business moment, tagged with the AI model it works best in, and with one tweak that makes it fit your business.',
     inside: [
       '109 copy-paste prompts across 12 departments, from sales and marketing to finance, HR, legal and operations',
@@ -77,6 +87,7 @@ export const resources: Resource[] = [
     sample: [{"title": "#001 Lead Qualifier Agent", "text": "When a new enquiry arrives on WhatsApp, a form or email and you want it scored in 60 seconds on budget, timing, authority and problem fit."}, {"title": "#003 Weekly Pipeline Review", "text": "Every Monday morning: prioritise the week in 20 minutes, with one next action per deal and a WhatsApp opener to break the ice."}, {"title": "#004 Objection Handler", "text": "When a prospect pushes back on price, timing or trust: the real objection underneath, three response styles and the next message in under 80 words."}, {"title": "#008 Lost-Deal Autopsy", "text": "A deal just died and you want the truth, not comfort."}],
     faqs: [["How many prompts are in the library?", "109 prompts across 12 departments, each with when to use it, the best model, the prompt and a tweak tip."], ["Do I need coding knowledge?", "No. Every prompt is copy-paste ready; you fill in the parts in [BRACKETS]."], ["Which AI tools does it work with?", "Claude, ChatGPT, Gemini and Perplexity. Each prompt is tagged with the model it works best in."]],
     related: [
+      { label: '101 free AI jobs and prompts', href: '/tools/ai-jobs' },
       { label: 'Corporate AI training', href: '/corporate-ai-training' },
       { label: 'Business processes to automate with AI', href: '/blog/business-processes-to-automate-with-ai' },
     ],
@@ -84,10 +95,14 @@ export const resources: Resource[] = [
   {
     slug: 'complete-claude-ai-guide',
     kind: 'Free AI guide',
-    title: 'The Complete Claude AI Guide for Business (Free PDF)',
-    h1: 'The Complete Claude AI Guide: every feature, for business users',
-    description: 'Free 25-page PDF on Claude AI for business: models, Projects, Artifacts, memory, connectors, skills, prompting, Claude vs ChatGPT vs Gemini, and a 7-day mastery plan. Written for Indian MSMEs and consultants.',
-    summary: 'Twenty short chapters that take you from your first Claude chat to Projects, Artifacts, connectors and skills, with uses for Indian businesses and consultants and a 7-day plan to make it a habit.',
+    title: 'How Owners Use ChatGPT, Claude and Gemini',
+    h1: 'How business owners use ChatGPT, Claude and Gemini',
+    description: 'How a business owner uses ChatGPT, Claude and Gemini: a section for each, a which-to-use table, prompts to copy, and the free Claude PDF.',
+    summary: 'How do business owners use ChatGPT, Claude and Gemini? Pick one recurring job, put its instructions and a few files in a project or a Gem, and run the job there each week. Below is one setup and a set of prompts for each tool, then a table for which tool fits which job. The free 25-page Claude PDF is still on this page.',
+    body: claudeBusinessBody,
+    checked: '2026-12-08',
+    article: true,
+    pdf: '/downloads/how-business-owners-use-chatgpt-claude-gemini.pdf',
     inside: [
       'Claude products, models and plans, explained',
       'Extended thinking, Projects, Artifacts, memory, web search and deep research',
@@ -99,10 +114,14 @@ export const resources: Resource[] = [
     pages: 25,
     sizeMb: 0.4,
     toc: ["What is Claude, and why it matters", "Claude products: chat, desktop, mobile, API", "Claude models: Opus, Sonnet, Haiku", "Pricing plans: free to enterprise", "Claude chat: the starting point", "Extended thinking", "Projects: organised workspaces", "Artifacts: live, interactive outputs", "Memory", "Web search and deep research", "Connectors: link your tools", "Custom styles", "Skills: reusable instruction packs", "Prompting mastery: the complete framework", "Claude for Indian MSMEs and consultants", "30 unusual things you can do with Claude", "Claude vs ChatGPT vs Gemini", "Pro tips and power-user shortcuts", "Anthropic Academy: free courses", "Your 7-day Claude mastery plan"],
-    faqs: [["Is the Claude guide free?", "Yes. It is a free 25-page PDF; the download starts after the short form."], ["Is it for beginners?", "Yes. It starts from your first chat and ends with Projects, connectors, skills and a 7-day plan."], ["Does it compare Claude with ChatGPT and Gemini?", "Yes, chapter 17 compares the three for everyday business work."]],
+    faqs: claudeBusinessFaqs,
     related: [
+      { label: 'Claude Projects vs Cowork', href: '/guides/claude-projects-vs-cowork' },
       { label: 'Claude Cowork guide', href: '/resources/claude-cowork-guide' },
+      { label: 'Claude vs ChatGPT vs Gemini', href: '/guides/claude-vs-chatgpt-vs-gemini-for-business' },
+      { label: 'Photo and image prompt library', href: '/playbooks/chatgpt-photo-editing-prompts' },
       { label: 'Connect Tally to AI', href: '/guides/connect-tally-to-ai-mcp' },
+      { label: 'Claude prompt shortcuts', href: '/playbooks/claude-prompt-shortcuts' },
     ],
   },
   {
@@ -216,9 +235,9 @@ export const resources: Resource[] = [
     slug: 'monthly-mis-report-format-excel',
     kind: 'Free template',
     format: 'Excel',
-    title: 'Monthly MIS Report Format in Excel (Free Template)',
+    title: 'Monthly MIS Report Format in Excel: Free Download',
     h1: 'Monthly MIS report format in Excel: a free nine-page template',
-    description: 'Free Excel template for a monthly MIS report: summary, profit, cash, receivables, payables, stock, sales, expenses and statutory dues, with formulas and a filled sample.',
+    description: 'Free Excel download of a monthly MIS report format: summary, profit, cash, receivables, payables, stock, sales, expenses and dues, with formulas.',
     summary: 'A ready monthly MIS format for an owner-run business. Nine sheets, one for each page of the pack, with the change and percentage columns already worked out. Type your Tally figures into the yellow cells, and the summary page fills itself.',
     inside: [
       'Nine sheets in a fixed order: summary, profit, cash, receivables, payables, stock, sales, expenses and statutory dues',

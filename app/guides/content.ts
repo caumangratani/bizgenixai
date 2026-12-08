@@ -10,6 +10,9 @@ import { trainingGuides } from './training';
 import { misGuides } from './mis';
 import { voiceGuides } from './voice';
 import { gstGuides } from './gst';
+import { aiGuides } from './ai';
+import { industryGuides } from './industry';
+import { scaleGuides } from './scale';
 import { tools2026Guides } from './tools-2026-12';
 
 export type Guide = {
@@ -25,6 +28,12 @@ export type Guide = {
   // Set only when a named person wrote the guide: shown in the byline and used as the Article author.
   byFounder?: boolean;
   html: string;
+  /** Question shown in bold before the answer. Used by the AI how-to guides. */
+  question?: string;
+  /** Playbook-style byline: Dr. CA Umang Ratani and the Bizgenix AI team, with a checked date. */
+  byline?: 'founder-team';
+  /** Plain-text prompt pack, served from /public. Shown as the copy-ready download. */
+  file?: string;
   photo?: { src: string; alt: string; caption: string };
   faqs: [string, string][];
   next: { eyebrow: string; title: string; text: string; primary: { label: string; href: string }; secondary: { label: string; href: string } };
@@ -178,7 +187,7 @@ export const guides: Guide[] = [
     "Growth Intelligence"
   ],
   "minutes": 5,
-  "html": "<h2>Why another dashboard may not solve the problem</h2><p>A monthly pack may show outstanding invoices, stock and expenses without answering the owner’s next question: what should we review first, who owns it and how will we know something changed? The CVO concept starts with that decision process. It should help connect an observed issue to an accountable next step.</p><h2>CFO, virtual CFO and CVO are not interchangeable</h2><p>A human CFO or finance adviser can take responsibility for judgement, planning and coordination within an agreed professional engagement. A virtual CFO is a service-delivery model for that human expertise. In GI’s product language, CVO means Chief Value Officer: AI-assisted decision support around the business records and priorities. It does not create a statutory office or transfer professional responsibility to software.</p><p>Read the separate <a href=\"/guides/virtual-cfo\">virtual CFO guide</a> when evaluating an advisory engagement. A business can use software and an adviser together, with clear ownership of the decisions each supports.</p><h2>Use an evidence-to-action cycle</h2><ol><li><strong>Observe:</strong> identify a movement or exception from a named source and reporting period.</li><li><strong>Explain:</strong> distinguish what the records demonstrate from possible causes that still need investigation.</li><li><strong>Prioritise:</strong> compare urgency, value at stake and confidence in the underlying information.</li><li><strong>Decide:</strong> assign an owner and obtain the required approval.</li><li><strong>Follow through:</strong> track the action and review later evidence of the result.</li></ol><p>This is the operating approach described in the Growth Intelligence brochure. Confirm which workflows are enabled in your release and plan; some product capabilities are labelled as rolling out.</p><h2>Keep different kinds of value separate</h2><p>Cash released from outstanding invoices, a recurring expense reduction and a new sales opportunity are different measures. Adding them into one “value created” figure can mislead the review. For each item, record the definition, period, baseline and evidence required to confirm an outcome. An expected receipt is not money in the bank, and a reminder sent is not a collection.</p><h2>What AI can contribute</h2><p>AI can help organise a review, explain a supported result in plain language and prepare questions for the responsible team. It can also produce a plausible explanation that the records do not support. Require source references, visible limitations and human review for consequential decisions. If a required balance or data field is missing, the right next step may be to fix the records rather than issue advice.</p><h2>A useful weekly review</h2><p>Choose a small number of issues, state the evidence and decide the next action. For each, record an owner, a due date and a measure of completion. At the next review, ask what was done and what the records now show. Keep rejected proposals and unresolved data questions visible instead of silently treating them as completed work.</p><p><a href=\"/products/growth-intelligence\">Growth Intelligence by Bizgenix AI</a>, founded by Umang Ratani, brings this positioning to Tally-connected business analysis. Start with the <a href=\"/guides/finance-dashboard-owner-review\">finance dashboard review checklist</a> and use your own business question in a scoped demonstration.</p>",
+  "html": "<h2>Why another dashboard may not solve the problem</h2><p>A monthly pack may show outstanding invoices, stock and expenses without answering the owner’s next question: what should we review first, who owns it and how will we know something changed? The CVO concept starts with that decision process. It should help connect an observed issue to an accountable next step.</p><h2>CFO and CVO are not interchangeable</h2><p>A human CFO or finance adviser can take responsibility for judgement, planning and coordination within an agreed professional engagement. An outsourced finance lead is that person, engaged part-time. Growth Intelligence is a virtual CVO: Chief Value Officer decision support in software. It does not create a statutory office or transfer professional responsibility away from people.</p><p>Read the separate <a href=\"/guides/virtual-cfo\">outsourced finance lead guide</a> when you are weighing a person for that work. A business can use the software and an adviser together, with clear ownership of the decisions each supports.</p><h2>Use an evidence-to-action cycle</h2><ol><li><strong>Observe:</strong> identify a movement or exception from a named source and reporting period.</li><li><strong>Explain:</strong> distinguish what the records demonstrate from possible causes that still need investigation.</li><li><strong>Prioritise:</strong> compare urgency, value at stake and confidence in the underlying information.</li><li><strong>Decide:</strong> assign an owner and obtain the required approval.</li><li><strong>Follow through:</strong> track the action and review later evidence of the result.</li></ol><p>This is the operating approach described in the Growth Intelligence brochure. Confirm which workflows are enabled in your release and plan; some product capabilities are labelled as rolling out.</p><h2>Keep different kinds of value separate</h2><p>Cash released from outstanding invoices, a recurring expense reduction and a new sales opportunity are different measures. Adding them into one “value created” figure can mislead the review. For each item, record the definition, period, baseline and evidence required to confirm an outcome. An expected receipt is not money in the bank, and a reminder sent is not a collection.</p><h2>What AI can contribute</h2><p>AI can help organise a review, explain a supported result in plain language and prepare questions for the responsible team. It can also produce a plausible explanation that the records do not support. Require source references, visible limitations and human review for consequential decisions. If a required balance or data field is missing, the right next step may be to fix the records rather than issue advice.</p><h2>A useful weekly review</h2><p>Choose a small number of issues, state the evidence and decide the next action. For each, record an owner, a due date and a measure of completion. At the next review, ask what was done and what the records now show. Keep rejected proposals and unresolved data questions visible instead of silently treating them as completed work.</p><p><a href=\"/products/growth-intelligence\">Growth Intelligence by Bizgenix AI</a>, founded by Umang Ratani, brings this positioning to Tally-connected business analysis. Start with the <a href=\"/guides/finance-dashboard-owner-review\">finance dashboard review checklist</a> and use your own business question in a scoped demonstration.</p>",
   "faqs": [
     [
       "What does CVO mean in Growth Intelligence?",
@@ -467,15 +476,17 @@ export const guides: Guide[] = [
 },
   {
     slug: 'mis-report-in-tally',
-    title: 'MIS Report in Tally: See Profit, Cash and Dues (2026)',
+    title: 'MIS Report in Tally Prime: Steps, Reports and Sample',
     h1: 'MIS report in Tally: the format, the reports to use and what an owner should read',
-    description: 'An MIS report in Tally puts profit, cash, dues and stuck stock on one monthly page the owner can act on. Steps for eight TallyPrime reports, plus a sample.',
+    description: 'What an MIS report in Tally is, its full form, and how to prepare one in TallyPrime: eight reports, menu paths and a sample owner page.',
     answer: 'An MIS report in Tally in 2026 is the one monthly page that shows whether you made money, where the cash went, who still owes you and what stock has stopped moving, while you can still act. TallyPrime has no MIS menu, so you place eight reports side by side against last month and last year.',
     date: '2026-11-15',
-    updated: '2026-11-30',
+    updated: '2026-12-09',
     tags: ['Tally', 'MIS Reporting', 'Business Intelligence'],
     minutes: 6,
     html: `
+<h2>What is the full form of MIS in Tally?</h2>
+<p>MIS stands for Management Information System. In Tally it is not one menu. It is the monthly pack you build from profit, cash, receivables, payables, stock and ratios, so the owner can see what changed while there is still time to act. The month-end list is <a href="/guides/monthly-reports-in-tally">which reports are prepared monthly in Tally</a>.</p>
 <h2>What an MIS report is</h2>
 <p>MIS stands for Management Information System. An MIS report is prepared for the people who run the business, not for a tax office or an auditor. There is no legal format. A good one answers a few questions quickly: are we making money, where is the cash, who owes us, whom do we owe, what is lying in stock, and what changed since last month.</p>
 <p>Statutory accounts look back at a full year. An MIS report looks at a month or a week, so that a problem is seen while there is still time to act on it.</p>
@@ -518,7 +529,13 @@ export const guides: Guide[] = [
 <li><strong>Dues to the government.</strong> GST and TDS payable, and the due dates.</li>
 <li><strong>Five ratios.</strong> Gross profit %, net profit %, current ratio, receivable days and stock turnover, all of which Ratio Analysis shows.</li>
 </ol>
-<p>The full pack, page by page, with a filled sample and a free Excel template, is in our <a href="/guides/monthly-mis-report-format">monthly MIS report format</a>.</p>
+<p>The full pack, page by page, with a filled sample and a free Excel template, is in our <a href="/guides/monthly-mis-report-format">monthly MIS report format</a>. <a href="/resources/monthly-mis-report-format-excel">Download the Excel file</a> from that page.</p>
+<h2>Free tools that use the same Tally numbers</h2>
+<ul>
+<li><a href="/tools/ratio-analysis-calculator">Ratio analysis calculator with formulas</a></li>
+<li><a href="/tools/working-capital-calculator">Working capital calculator</a></li>
+<li><a href="/tools/compliance-calendar">Compliance calendar for GST, TDS and advance tax</a></li>
+</ul>
 
 <h2>Settings that must be on first</h2>
 <p>An MIS report is only as good as the entries behind it. Check these before trusting the numbers.</p>
@@ -585,22 +602,23 @@ export const guides: Guide[] = [
       ['How do I get a receivables ageing report in Tally?', 'Open Display More Reports → Statements of Accounts → Outstandings → Receivables, then press F6 for the age-wise view and set the ageing periods, for example 0–30, 31–60, 61–90 and over 90 days. Bill-wise details must be enabled on the customer ledgers.'],
       ['How often should an MIS report be prepared?', 'Monthly is the usual minimum. Cash, receivables and overdue payables are worth checking weekly, because those are the items where a delay of a few weeks costs money.'],
       ['Can an MIS report be exported from Tally to Excel?', 'Yes. Open the report and press Alt+E, choose Export, and select Excel or PDF as the format. Each report is exported separately, so a full pack means several exports.'],
+      ['Which reports in Tally make a monthly MIS?', 'Start with the three checks, then Profit and Loss, cash, receivables, payables, stock and the GST and TDS reports. The month-end guide lists twelve, with the menu path for each.'],
     ],
     next: { eyebrow: 'GROWTH INTELLIGENCE', title: 'Want this view without the monthly exports?', text: 'Growth Intelligence is our business analytics software for Tally. It turns Tally data into answers on cash, receivables, payables and stock, with the next action for each.', primary: { label: 'Request a demo', href: '/contact?intent=product&product=growth-intelligence#contact-form' }, secondary: { label: 'See Growth Intelligence', href: '/products/growth-intelligence' } },
   },
   {
     slug: 'virtual-cfo',
-    title: 'Virtual CFO: What It Is, What It Does and When Software Helps',
-    h1: 'Virtual CFO: what it is, what it does, and when software does part of the job',
-    description: 'A plain guide to virtual CFO services for Indian businesses: what the role covers, how it differs from an accountant, who needs one, and which parts software can take over.',
-    answer: 'A virtual CFO is an experienced finance professional or firm that does the work of a chief financial officer for a business on a part-time, outsourced basis. The work is management-facing: reporting, cash-flow planning, budgets, margins, funding and financial controls. It suits businesses that have outgrown bookkeeping-only support but do not need, or cannot justify, a full-time CFO.',
+    title: 'Outsourced Finance Lead: Role, Fit and Software',
+    h1: 'Outsourced finance lead: what the role does, and where software takes part of it',
+    description: 'What an outsourced finance lead does, how that differs from an accountant, who needs one, and where Growth Intelligence works as a virtual CVO.',
+    answer: 'An outsourced finance lead is an experienced finance professional who does the work of a chief financial officer part-time. The work is management-facing: reporting, cash-flow planning, budgets, margins, funding and controls. Growth Intelligence is a virtual CVO, which is software for the weekly Chief Value Officer seat, not a substitute for that person.',
     date: '2026-11-15',
-    updated: '2026-11-15',
-    tags: ['Virtual CFO', 'Finance', 'Business Intelligence'],
+    updated: '2026-12-09',
+    tags: ['Finance leadership', 'Finance', 'Business Intelligence'],
     minutes: 5,
     html: `
-<h2>What a virtual CFO does</h2>
-<p>The word “virtual” describes how the person works, not what they do. A virtual CFO is not on your payroll and is not in the office every day, but the responsibilities are those of a finance head. The same seat is described in <a href="/guides/chief-value-officer">what a Chief Value Officer does</a>, the monthly pack is the <a href="/guides/mis-report-in-tally">MIS report in Tally</a>, and the cash view is the <a href="/guides/cash-flow-forecast-from-tally">13-week forecast from Tally</a>. The <a href="/tally">Tally and finance library</a> collects them.</p>
+<h2>What an outsourced finance lead does</h2>
+<p>The person is not on your payroll and is not in the office every day, but the responsibilities are those of a finance head. The same seat is described in <a href="/guides/chief-value-officer">what a Chief Value Officer does</a>, the monthly pack is the <a href="/guides/mis-report-in-tally">MIS report in Tally</a>, and the cash view is the <a href="/guides/cash-flow-forecast-from-tally">13-week forecast from Tally</a>. The <a href="/tally">Tally and finance library</a> collects them. Growth Intelligence is a virtual CVO for the weekly reading of those books. It is not this person.</p>
 <ul>
 <li><strong>Management reporting.</strong> A monthly MIS pack: profit, cash, receivables, payables and stock, with what changed and why.</li>
 <li><strong>Cash-flow planning.</strong> A forecast of money in and out over the next weeks and months, so that a shortfall is seen before it arrives.</li>
@@ -612,19 +630,19 @@ export const guides: Guide[] = [
 <li><strong>Compliance oversight.</strong> Making sure GST, TDS, audit and filings are handled on time, usually by coordinating with the accountant or auditor rather than doing the filings.</li>
 </ul>
 
-<h2>Virtual CFO, accountant and full-time CFO compared</h2>
+<h2>Outsourced finance lead, accountant and full-time CFO compared</h2>
 <div class="tableWrap"><table>
-<thead><tr><th></th><th>Accountant or tax consultant</th><th>Virtual CFO</th><th>Full-time CFO</th></tr></thead>
+<thead><tr><th></th><th>Accountant or tax consultant</th><th>Outsourced finance lead</th><th>Full-time CFO</th></tr></thead>
 <tbody>
 <tr><td>Main question</td><td>Are the books and filings correct?</td><td>What should we do with these numbers?</td><td>The same, with full ownership of the finance function</td></tr>
 <tr><td>Looks at</td><td>The past</td><td>The past and the next few quarters</td><td>The past, the future and the team</td></tr>
 <tr><td>Time given</td><td>As filings require</td><td>A few days a month</td><td>Full time</td></tr>
 <tr><td>Typical output</td><td>Returns, audit, financial statements</td><td>MIS, forecasts, reviews with the owner</td><td>All of it, plus leading the finance team</td></tr>
 </tbody></table></div>
-<p>The roles work together. A virtual CFO depends on clean books, and clean books are still the accountant’s work.</p>
+<p>The roles work together. An outsourced finance lead depends on clean books, and clean books are still the accountant’s work.</p>
 
 <h2>Who needs one</h2>
-<p>A virtual CFO is worth considering when several of these are true.</p>
+<p>An outsourced finance lead is worth considering when several of these are true.</p>
 <ul>
 <li>Sales are growing but cash feels tight.</li>
 <li>The owner sees final numbers weeks after the month ends, or only at year end.</li>
@@ -634,7 +652,7 @@ export const guides: Guide[] = [
 </ul>
 
 <h2>How engagements usually work</h2>
-<p>Most virtual CFO work is a monthly retainer with a fixed scope: a set number of review meetings, the MIS pack and agreed projects. Some firms also work per project, for example a funding round or a costing exercise. Fees depend on the size of the business, the number of entities, the state of the books and how much time is needed, so ask for the scope in writing and compare proposals on scope, not on the monthly figure alone.</p>
+<p>Most of this work is a monthly retainer with a fixed scope: a set number of review meetings, the MIS pack and agreed projects. Some firms also work per project, for example a funding round or a costing exercise. Ask for the scope in writing and compare proposals on what you receive, not on a headline figure.</p>
 <p>Before you sign, ask who will actually attend the reviews, what you will receive each month and by which date, and what the accountant must provide for that to happen.</p>
 
 <h2>What software can do, and what it cannot</h2>
@@ -651,12 +669,12 @@ export const guides: Guide[] = [
 <p>Many businesses use both: software for the daily view, and a finance professional for the review and the decisions. If the main gap is that you cannot see your numbers in time, start with the software. If you can see them but do not know what to do, you need the person.</p>
 `,
     faqs: [
-      ['What is the difference between a virtual CFO and a CA?', 'A chartered accountant in practice usually handles accounts, audit and tax filings. A virtual CFO uses those accounts to help run the business: monthly reporting, cash-flow forecasts, budgets, margins and funding. Many virtual CFOs are chartered accountants, but the work is management-facing rather than compliance-facing.'],
-      ['Does a small business need a virtual CFO?', 'Not always. A business with simple operations and steady cash may only need good bookkeeping and a monthly MIS report. A virtual CFO becomes useful when growth, borrowing, several branches or tight cash make financial decisions harder than the owner can handle alone.'],
-      ['How much do virtual CFO services cost in India?', 'There is no standard rate. Fees depend on the size of the business, the number of companies, the condition of the books and the hours agreed. Ask each firm for a written scope and compare what you receive each month, not only the fee.'],
-      ['Can software replace a virtual CFO?', 'Software can replace the repetitive part: collecting data, preparing reports, tracking overdue payments and flagging changes. It does not replace judgement on funding, negotiations, tax structure or strategy. The two are commonly used together.'],
+      ['What is the difference between an outsourced finance lead and a CA?', 'A chartered accountant in practice usually handles accounts, audit and tax filings. An outsourced finance lead uses those accounts to help run the business: monthly reporting, cash-flow forecasts, budgets, margins and funding. Many people in that seat are chartered accountants. The work is management-facing rather than compliance-facing.'],
+      ['Does a small business need an outsourced finance lead?', 'Not always. A business with simple operations and steady cash may only need good bookkeeping and a monthly MIS report. The person becomes useful when growth, borrowing, several branches or tight cash make financial decisions harder than the owner can handle alone.'],
+      ['How should I compare finance-lead proposals?', 'There is no standard scope. Ask each firm what you receive each month, who attends the reviews, and what the accountant must provide. Compare the written scope.'],
+      ['Can software replace an outsourced finance lead?', 'Software can take the repetitive part: collecting data, preparing reports, tracking overdue payments and flagging changes. Growth Intelligence does that as a virtual CVO. It does not replace judgement on funding, negotiations or strategy. The two are commonly used together.'],
     ],
-    next: { eyebrow: 'GROWTH INTELLIGENCE', title: 'See your Tally numbers every day, not once a month', text: 'Growth Intelligence is software, not a virtual CFO service: an AI Chief Value Officer that reads your Tally, prepares the week’s decisions on cash, receivables, payables and stock, and waits for your approval.', primary: { label: 'Request a demo', href: '/contact?intent=product&product=growth-intelligence#contact-form' }, secondary: { label: 'See Growth Intelligence', href: '/products/growth-intelligence' } },
+    next: { eyebrow: 'GROWTH INTELLIGENCE', title: 'See your Tally numbers every day, not once a month', text: 'Growth Intelligence is a virtual CVO: an AI Chief Value Officer that reads your Tally, prepares the week’s decisions on cash, receivables, payables and stock, and waits for your approval.', primary: { label: 'Request a demo', href: '/contact?intent=product&product=growth-intelligence#contact-form' }, secondary: { label: 'See Growth Intelligence', href: '/products/growth-intelligence' } },
   },
   {
     slug: 'whatsapp-automation-for-business',
@@ -735,4 +753,7 @@ guides.push(...misGuides);
 // Voice AI guides (Claude, 6 Dec 2026).
 guides.push(...voiceGuides);
 guides.push(...gstGuides);
+guides.push(...aiGuides);
+guides.push(...industryGuides);
+guides.push(...scaleGuides);
 guides.push(...tools2026Guides);
