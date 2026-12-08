@@ -1,9 +1,10 @@
 import type { Metadata } from 'next';
+import Link from '../InternalLink';
 import { pageMeta } from '../seo';
 import ServicePage, { type ServiceContent } from '../services/ServicePage';
 
-const title = 'AI Consultant in Ahmedabad | Bizgenix AI Consulting & Automation';
-const description = 'Bizgenix AI is an AI consulting and AI development company on Science City Road, Ahmedabad. AI strategy, automation, custom AI systems and team training.';
+const title = 'AI Consulting in Ahmedabad for Mid-Size Businesses';
+const description = 'AI consulting and development in Ahmedabad: use-case assessment, custom AI systems and team training, with scope and acceptance criteria agreed first.';
 
 export const metadata: Metadata = pageMeta({ title, description, path: '/ai-consultant-ahmedabad' });
 
@@ -14,6 +15,7 @@ const content: ServiceContent = {
   areaServedCity: 'Ahmedabad',
   h1: 'AI consulting and custom AI solutions in Ahmedabad.',
   lead: 'Bizgenix AI helps business owners in Ahmedabad assess AI use cases, choose suitable products or custom solutions, and train their teams. Led by founder Umang Ratani, our team works from Science City Road, Sola, with scope, data access and acceptance criteria agreed before implementation.',
+  note: <>Who we work with: owner-led Indian businesses and MSMEs that have outgrown WhatsApp, Excel and monthly reports, across manufacturing, textiles and apparel, real estate and construction, retail, chemicals and engineering, jewellery and professional services. See <Link href="/proof/solutions">18 implementations</Link>.</>,
   primaryCta: 'Book a first conversation',
   whatTitle: 'What we do for Ahmedabad businesses.',
   whatIntro: 'Consulting, building and training from one team, led by Dr. CA Umang Ratani.',

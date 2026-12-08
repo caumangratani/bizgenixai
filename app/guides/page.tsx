@@ -28,7 +28,7 @@ export default function GuidesPage() {
           <p className={styles.eyebrow}>BIZGENIX AI GUIDES</p>
           <h1>Straight answers for business owners</h1>
           <p className={styles.byline}>Each guide starts with the answer, then shows the steps. Written by the Bizgenix AI team.</p>
-          <p className={styles.byline}><Link href="/tally">Tally, finance and AI library ↗</Link></p>
+          <p className={styles.byline}><Link href="/tally">Tally, finance and AI library ↗</Link> <Link href="/tools">Free tools for Tally, GST and working capital ↗</Link></p>
         </div>
       </div>
       <section className={`${styles.container} ${styles.section}`} aria-label="All guides">
@@ -40,7 +40,7 @@ export default function GuidesPage() {
             <Link className={styles.textLink} href={`/guides/${guide.slug}`}>Read guide ↗</Link>
           </div>
         </article>)}</div>
-        <div className={styles.contextLinks} style={{ marginTop: 40 }}><Link href="/blog">Articles by Dr. CA Umang Ratani ↗</Link><Link href="/products">AI products ↗</Link><Link href="/case-studies">Case studies ↗</Link></div>
+        <div className={styles.contextLinks} style={{ marginTop: 40 }}><Link href="/tools">Free tools ↗</Link><Link href="/blog">Articles by Dr. CA Umang Ratani ↗</Link><Link href="/products">AI products ↗</Link><Link href="/case-studies">Case studies ↗</Link></div>
       </section>
     </main>
     <ContactSection homeHref="/" footerOnly />

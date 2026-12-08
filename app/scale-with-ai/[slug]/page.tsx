@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import { pageMeta, SITE_URL } from '../../seo';
+import { pageMeta, SITE_URL, withBrand } from '../../seo';
 import ServicePage, { type ServiceContent } from '../../services/ServicePage';
 import { editions, editionBySlug } from '../editions';
 
@@ -12,8 +12,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const e = editionBySlug((await params).slug);
   if (!e) return {};
   return pageMeta({
-    title: `${e.name}, ${e.dateText} | AI Workshop by Dr. CA Umang Ratani`,
-    description: e.lead.slice(0, 300),
+    title: withBrand(`${e.name}, ${e.dateText}`),
+    description: e.lead,
     path: `/scale-with-ai/${e.slug}`,
   });
 }

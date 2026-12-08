@@ -1,6 +1,6 @@
 // Scale With AI editions (owned by Claude; see seo-audit-nov-2026/COORDINATION.md).
 // Facts: dates and cities from the workshop booklets and event.bizgenix.ai; attendance from the facts sheet
-// (Ahmedabad 100+, Surat 200+, Mumbai 300+; no paid-seat counts). Venues only where confirmed. Pass prices only
+// (Ahmedabad 100+, Surat 200+, Mumbai 350+ per the 10 May caption; no paid-seat counts). Venues only where confirmed. Pass prices only
 // where confirmed (Vadodara, Ahmedabad 5th); Event schema is emitted only for editions with complete data.
 // The first Ahmedabad edition has no confirmed date here, so it has no page of its own.
 
@@ -59,7 +59,7 @@ export const editions: Edition[] = [
     dateISO: '2026-05-02',
     dateText: '2 May 2026',
     attendance: 'more than 300 participants',
-    lead: `Scale With AI Mumbai took place on 2 May 2026 with more than 300 business owners and decision-makers. Led by ${leader}, the day was built around one skill: briefing AI like a CEO briefs a new hire, through prompt engineering and context engineering, then putting it to work across sales, operations and finance.`,
+    lead: `Scale With AI Mumbai took place on 2 May 2026 with 350+ business owners and decision-makers. Led by ${leader}, the day was built around one skill: briefing AI like a CEO briefs a new hire, through prompt engineering and context engineering, then putting it to work across sales, operations and finance.`,
     covered: [
       { title: 'Prompt engineering', text: 'A structured way to brief AI, the RTCCF method, so results are right the first time.' },
       { title: 'Context engineering', text: 'Giving AI the documents, rules and examples of your business before it works.' },
@@ -75,7 +75,7 @@ export const editions: Edition[] = [
     ],
     photo: { src: '/training/hall-crowd-mumbai.jpg', alt: 'A packed hall at Scale With AI Mumbai', caption: 'Scale With AI, Mumbai, May 2026.', width: 1600, height: 1066 },
     faqs: [
-      { q: 'When was Scale With AI held in Mumbai?', a: 'On 2 May 2026, with more than 300 business owners and decision-makers attending.' },
+      { q: 'When was Scale With AI held in Mumbai?', a: 'On 2 May 2026, with 350+ business owners and decision-makers attending.' },
       { q: 'Can I get the material from the Mumbai event?', a: 'The AI Prompt Library shared with Mumbai participants (109 prompts across 12 departments) is a free download at bizgenix.ai/resources.' },
       next,
     ],

@@ -6,7 +6,7 @@ import Scorecard from './Scorecard';
 // Free tool (Claude, release 11, 6 Dec 2026). Eight checks we apply before scoping an AI project. Runs in the browser;
 // nothing is sent. No client results are claimed.
 
-const title = 'AI Readiness Score: Is Your Business Ready for AI? (Free Check)';
+const title = 'AI Readiness Score: Is Your Business Ready for AI?';
 const description = 'A free 5-minute AI readiness assessment for Indian business owners. Score eight checks from 0 to 2: problem, process, data, owner, team, rules, measurement and budget.';
 
 export const metadata: Metadata = pageMeta({ title, description, path: '/tools/ai-readiness-score' });

@@ -27,7 +27,7 @@ export const tallyFinanceGuides: Guide[] = [
     minutes: 8,
     html: `
 <h2>Why “Tally API” confuses people</h2>
-<p>Most business software today lives in the cloud and offers an API: a web address that another program can call with a key. Tally is different. TallyPrime runs on a Windows computer in your office, on a server, or on a hosted desktop. Its data lives with it. So when a vendor says “we integrate with Tally”, it almost always means a small program sits next to Tally and reads from it.</p>
+<p>Most business software today lives in the cloud and offers an API: a web address that another program can call with a key. Tally is different. TallyPrime runs on a Windows computer in your office, on a server, or on a hosted desktop. Its data lives with it. So when a vendor says “we integrate with Tally”, it almost always means a small program sits next to Tally and reads from it. See how that reading shows up in the <a href="/guides/tally-weekly-owner-review">weekly owner review</a>, the <a href="/guides/mis-report-in-tally">monthly MIS report in Tally</a> and the free <a href="/tools/where-is-my-money-stuck">working-capital check</a>.</p>
 <p>That is not a weakness. It means your books stay where they are, and you decide what leaves the building. It also means every Tally integration has the same three parts: something that reads from Tally, somewhere the data goes, and something that uses it.</p>
 
 <h2>The ways data can leave Tally</h2>
@@ -103,16 +103,18 @@ export const tallyFinanceGuides: Guide[] = [
   },
   {
     slug: 'chief-value-officer',
-    title: 'CVO Full Form and Meaning in Business: Chief Value Officer | Bizgenix AI',
-    h1: 'CVO meaning in business: what is a Chief Value Officer, and why does an owner-led company need one?',
-    description: 'In business, CVO stands for Chief Value Officer: the finance leader who finds where cash and margin are stuck each week. Role, CVO vs CFO, other full forms of CVO, and a weekly routine.',
+    title: 'CVO Meaning in Business: Chief Value Officer Explained',
+    h1: 'CVO meaning in business: what is a Chief Value Officer?',
+    description: 'CVO stands for Chief Value Officer, the person who finds where cash and margin are stuck each week. See the role, CVO vs CFO and other full forms of CVO.',
     answer: 'CVO stands for Chief Value Officer: the finance leader whose job is to find where value is stuck, leaking or waiting in the business every week, and get it moving, not only to close past accounts. A June 2023 ACCA and BDO report based on 100+ CFOs and leaders documented this shift from backward reporting to weekly value decisions. Owner-led Indian businesses rarely have anyone in that seat, which is the gap an AI CVO built on Tally can fill.',
     date: '2026-11-22',
     updated: '2026-12-03',
     tags: ['Chief Value Officer', 'CVO Meaning', 'CFO', 'Finance', 'Growth Intelligence'],
     minutes: 8,
     html: `
-<h2>CVO meaning in business</h2>
+<h2>Why an owner-led company needs a Chief Value Officer</h2>
+<p>A business with ₹10–200 crore of sales usually has a good accountant, a CA who handles compliance, and an owner who carries everything else in their head. Nobody’s job is to read the books every week, rank what matters and follow it through. So the signals arrive late: the customer who stopped ordering in August is noticed in November; the stock that stopped moving is found at the annual count.</p>
+<p>A full-time CVO is expensive and hard to find. A part-time adviser helps but cannot watch every week. That gap is why the role is worth designing deliberately. The weekly seat is the same work as an <a href="/guides/mis-report-in-tally">MIS report in Tally</a> and a <a href="/guides/cash-flow-forecast-from-tally">13-week cash forecast from Tally</a>. Five figures from the books are enough to run the free <a href="/tools/where-is-my-money-stuck">working-capital check</a>, and the <a href="/tally">Tally and finance library</a> holds the rest of the routine.</p>
 <div class="tableWrap"><table>
 <thead><tr><th>Term</th><th>Chief Value Officer (CVO)</th></tr></thead>
 <tbody>
@@ -145,10 +147,6 @@ export const tallyFinanceGuides: Guide[] = [
 <tr><td>Output</td><td>Reports, budgets, funding</td><td>MIS and reviews</td><td>Ranked decisions with the money attached, and proof of what changed</td></tr>
 </tbody></table></div>
 <p>A CVO does not replace the CA, the auditor or the accountant. Clean, correct books remain the foundation. The CVO uses them. For how Bizgenix AI applies the idea in software, see <a href="/guides/chief-value-officer-ai-finance">Chief Value Officer vs CFO: AI decision support</a>.</p>
-
-<h2>Why owner-led businesses lack one</h2>
-<p>A business with ₹10–200 crore of sales usually has a good accountant, a CA who handles compliance, and an owner who carries everything else in their head. Nobody’s job is to read the books every week, rank what matters and follow it through. So the signals arrive late: the customer who stopped ordering in August is noticed in November; the stock that stopped moving is found at the annual count.</p>
-<p>A full-time CVO is expensive and hard to find. A part-time adviser helps but cannot watch every week. That gap is why the role is worth designing deliberately.</p>
 
 <h2>What a CVO watches every week</h2>
 <ol>
@@ -198,7 +196,7 @@ export const tallyFinanceGuides: Guide[] = [
     minutes: 8,
     html: `
 <h2>Why 13 weeks</h2>
-<p>Thirteen weeks is one quarter. It is long enough to see a shortfall coming and short enough to forecast with real bills rather than guesses. Monthly forecasts hide the problem: a month can end in surplus while the third week runs the bank into overdraft because salaries and a large supplier fall due before customers pay.</p>
+<p>Thirteen weeks is one quarter. It is long enough to see a shortfall coming and short enough to forecast with real bills rather than guesses. Monthly forecasts hide the problem: a month can end in surplus while the third week runs the bank into overdraft because salaries and a large supplier fall due before customers pay. The same five Tally figures feed the free <a href="/tools/where-is-my-money-stuck">working-capital check</a>, and the <a href="/guides/cash-conversion-cycle-from-tally">cash conversion cycle</a> explains why the cash and the profit disagree. Put the result next to the <a href="/guides/mis-report-in-tally">monthly MIS report</a>.</p>
 
 <h2>What you need from Tally</h2>
 <div class="tableWrap"><table>
@@ -288,6 +286,7 @@ export const tallyFinanceGuides: Guide[] = [
     tags: ['AI in Accounting', 'Tally', 'Finance', 'Growth Intelligence'],
     minutes: 7,
     html: `
+<p>Start from the jobs you already do by hand: the <a href="/guides/mis-report-in-tally">monthly MIS report in Tally</a>, the <a href="/guides/tally-weekly-owner-review">weekly owner review</a> and the <a href="/guides/connect-tally-to-ai-mcp">ways to connect Tally to an assistant</a>. For the purchase side, match the register with the free <a href="/tools/gst-reconciliation">GSTR-2B reconciliation tool</a> before anyone claims the credit.</p>
 <h2>What AI does well in accounting today</h2>
 <div class="tableWrap"><table>
 <thead><tr><th>Task</th><th>What AI does</th><th>Who stays responsible</th></tr></thead>
@@ -413,7 +412,7 @@ export const tallyFinanceGuides: Guide[] = [
     minutes: 8,
     html: `
 <h2>Why dealer payments get stuck</h2>
-<p>In most manufacturing and distribution businesses the money is not lost; it is late. The usual causes are ordinary: nobody sends a reminder until the bill is already overdue, the salesperson who owns the relationship does not want to ask, disputes about rate or shortage sit unanswered, and the owner finds out only when the bank balance is tight. More staff does not fix this. A routine does.</p>
+<p>In most manufacturing and distribution businesses the money is not lost; it is late. The usual causes are ordinary: nobody sends a reminder until the bill is already overdue, the salesperson who owns the relationship does not want to ask, disputes about rate or shortage sit unanswered, and the owner finds out only when the bank balance is tight. More staff does not fix this. A routine does. Build the Monday list with the <a href="/guides/tally-receivables-dashboard-checklist">receivables dashboard checklist</a>, then use the free <a href="/tools/receivables-aging">ageing tool</a>, the <a href="/tools/payment-follow-up-call-list">follow-up call list</a> and the <a href="/tools/late-payment-interest">late-payment interest calculator</a> before you decide who to call.</p>
 
 <h2>Step 1: one overdue list, every Monday</h2>
 <p>In TallyPrime, open Display More Reports → Statements of Accounts → Outstandings → Receivables, and turn on age-wise analysis (F6). Use buckets that match your terms, for example 0–30, 31–60, 61–90 and above 90 days. Bill-wise details must be on for customer ledgers, or the ageing will be wrong.</p>

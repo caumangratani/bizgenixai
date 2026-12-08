@@ -17,7 +17,7 @@ const content: ServiceContent = {
     href: '/products',
   },
   h1: 'WhatsApp AI chatbot for Indian SMEs that turns chats into tracked actions.',
-  lead: 'BizChat by Bizgenix AI is a WhatsApp AI chatbot for Indian SMEs that replies to leads, follows up, sends payment reminders and handles routine support. The software is ₹50,000 a year + GST; WhatsApp messaging charges are billed separately. It connects messaging with business workflows, so a conversation leads to an owner, a status and a next step.',
+  lead: 'BizChat is Bizgenix AI’s WhatsApp automation product, built on the official Meta WhatsApp Cloud API, for Indian businesses. The software is ₹50,000 a year + GST; WhatsApp messaging charges are billed separately.',
   primaryCta: 'Discuss your WhatsApp workflow',
   secondaryCta: {
     label: 'See WhatsApp automation case studies',

@@ -5,7 +5,7 @@ import Link from '../../InternalLink';
 import Navigation from '../../custom-solutions/Navigation';
 import ContactSection from '../../ContactSection';
 import PageEnquiry from '../../PageEnquiry';
-import { pageMeta, SITE_URL } from '../../seo';
+import { pageMeta, SITE_URL, withBrand } from '../../seo';
 import { formatPublishDate } from '../../blog/newsletter';
 import styles from '../../blog/page.module.css';
 import body from '../../blog/article.module.css';
@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const guide = guides.find(item => item.slug === slug);
   if (!guide) return {};
-  return pageMeta({ title: `${guide.title.replace(/\s*\|\s*Bizgenix AI\s*$/, '')} | Bizgenix AI`, description: guide.description, path: `/guides/${guide.slug}`, type: 'article', publishedTime: `${guide.date}T09:00:00+05:30` });
+  return pageMeta({ title: withBrand(guide.title), description: guide.description, path: `/guides/${guide.slug}`, type: 'article', publishedTime: `${guide.date}T09:00:00+05:30` });
 }
 
 export default async function GuidePage({ params }: { params: Promise<{ slug: string }> }) {
