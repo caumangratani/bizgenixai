@@ -19,6 +19,17 @@
 - TDS calculator for FY 2026-27 (section 393 with old section numbers, interest and a vendor sheet): https://bizgenix.ai/tools/tds-calculator
 - Ratio analysis calculator (Schedule III ratios, 25% change note, cash flow): https://bizgenix.ai/tools/ratio-analysis-calculator
 - Working capital calculator (turnover method, MPBF, drawing power): https://bizgenix.ai/tools/working-capital-calculator
+- GST invoice generator (logo, UPI QR, CGST/SGST or IGST, PDF; saved only on your device): https://bizgenix.ai/tools/gst-invoice-generator
+- Quotation maker (validity, GST and convert to a tax invoice): https://bizgenix.ai/tools/gst-quotation-generator
+- HR letter generator (offer, appointment, relieving, experience and more, on your letterhead): https://bizgenix.ai/tools/hr-letter-generator
+- Guide, GST invoice format: https://bizgenix.ai/guides/gst-invoice-format
+- Guide, invoice format in Excel: https://bizgenix.ai/guides/invoice-format-in-excel
+- Guide, quotation format: https://bizgenix.ai/guides/quotation-format
+- Guide, proforma invoice vs tax invoice: https://bizgenix.ai/guides/proforma-invoice-vs-tax-invoice
+- Guide, relieving letter format: https://bizgenix.ai/guides/relieving-letter-format
+- Guide, experience letter format: https://bizgenix.ai/guides/experience-letter-format
+- Guide, appointment letter under the Labour Codes: https://bizgenix.ai/guides/appointment-letter-format-labour-codes
+- Guide, offer letter format: https://bizgenix.ai/guides/offer-letter-format
 - Guide, GST return due dates FY 2026-27: https://bizgenix.ai/guides/gst-return-due-dates
 - Guide, advance tax due dates: https://bizgenix.ai/guides/advance-tax-due-dates
 - Guide, TDS due dates FY 2026-27: https://bizgenix.ai/guides/tds-due-dates

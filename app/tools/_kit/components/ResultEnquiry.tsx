@@ -3,7 +3,7 @@
 const KEY = 'bgx-enquiry-prefill';
 
 /** Scrolls to the page enquiry and pre-fills the message. Nothing is sent until the visitor submits that form. */
-export function ResultEnquiry({ line, prefill }: { line: string; prefill: string }) {
+export function ResultEnquiry({ line, prefill, button = 'Get a free 15-minute review' }: { line: string; prefill: string; button?: string }) {
   return (
     <aside className="ba-enquiry">
       <p>{line}</p>
@@ -13,7 +13,7 @@ export function ResultEnquiry({ line, prefill }: { line: string; prefill: string
         window.dispatchEvent(new CustomEvent('bgx-enquiry', { detail: { prefill } }));
         if (window.location.hash !== '#enquiry') window.location.hash = 'enquiry';
         document.getElementById('enquiry')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      }}>Get a free 15-minute review</a>
+      }}>{button}</a>
     </aside>
   );
 }

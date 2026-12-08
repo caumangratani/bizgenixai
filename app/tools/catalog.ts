@@ -20,11 +20,15 @@ export type ToolGroup = { id: string; title: string; tools: Tool[] };
 
 const groups: ToolGroup[] = [
   { id: 'gst-tax', title: 'GST and tax', tools: [
+    { name: 'GST invoice generator', time: 'Free', text: 'Tax invoice, bill of supply, proforma or export invoice with your logo, GST split, UPI QR and amount in words. Saved only on your device.', href: '/tools/gst-invoice-generator', guide: '/guides/gst-invoice-format' },
+    { name: 'Quotation maker', time: 'Free', text: 'Price, GST and validity on your letterhead, then turn the accepted quote into a tax invoice without retyping the lines.', href: '/tools/gst-quotation-generator', guide: '/guides/quotation-format' },
     { name: 'GST Reconciliation Tool', time: 'Free', text: 'Match your GSTR-2B with your Tally purchase register. See what matches, what is missing, and the ITC at risk, then download an Excel report.', href: '/tools/gst-reconciliation', guide: '/guides/gstr-2b-vs-purchase-register-reconciliation' },
     { name: 'Compliance calendar', time: 'Free', text: 'GST, TDS, advance tax, PF, ESIC and professional tax dates for FY 2026-27, with an Excel list and a phone calendar file.', href: '/tools/compliance-calendar', guide: '/guides/gst-return-due-dates' },
     { name: 'TDS calculator', time: 'Free', text: 'TDS for FY 2026-27 on salary, rent, professional fees and the other common payments, with interest and the deposit date.', href: '/tools/tds-calculator', guide: '/guides/tds-rate-chart-fy-2026-27' },
   ] },
-  { id: 'payroll-hr', title: 'Payroll and HR', tools: [] },
+  { id: 'payroll-hr', title: 'Payroll and HR', tools: [
+    { name: 'HR letter generator', time: 'Free', text: 'Offer, appointment, relieving, experience, increment, warning and confirmation letters, with your logo. The appointment letter follows the central rule 6 fields.', href: '/tools/hr-letter-generator', guide: '/guides/appointment-letter-format-labour-codes' },
+  ] },
   { id: 'documents', title: 'Documents', tools: [] },
   { id: 'finance', title: 'Finance analysis', tools: [
     { name: 'Where Is My Money Stuck?', time: 'Free', text: 'Debtor days, stock days, creditor days and the cash cycle from five Tally figures, and what collecting 15 days faster would free.', href: '/tools/where-is-my-money-stuck', guide: '/guides/cash-conversion-cycle-from-tally' },

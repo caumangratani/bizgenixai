@@ -1,0 +1,20 @@
+/* These three tools follow the Forest / Fraunces system. Scoped to .doc-page so the rest of the site stays as it is. */
+.doc-page{background:#fff;color:#1F2A24;font-family:var(--fi),Inter,Arial,sans-serif;font-size:16px;line-height:1.5}
+.doc-page h1,.doc-page h2,.doc-page h3{font-family:var(--ff),Georgia,"Iowan Old Style",serif !important;font-weight:600 !important;color:#1E6138 !important;letter-spacing:-.03em}
+.doc-page [class*="eyebrow"]{color:#4C8161 !important;font-size:12px !important;letter-spacing:.08em !important}
+.doc-page [class*="hero"]{border-bottom-color:#1E6138 !important}
+.doc-page [class*="lead"],.doc-page [class*="byline"],.doc-page [class*="note"]{font-family:var(--fi),Inter,Arial,sans-serif !important;font-size:16px !important;line-height:1.5 !important;color:#1F2A24 !important}
+.doc-page [class*="byline"] a{color:#1E6138 !important}
+.doc-page a[class*="primary"]{background:#1E6138 !important;color:#fff !important;border-color:#1E6138 !important;font-size:16px !important;min-height:44px !important}
+.doc-page a[class*="secondary"]{border-color:#769E85 !important;color:#1E6138 !important;font-size:16px !important;min-height:44px !important;background:#fff !important}
+.doc-page [class*="card"]{border-color:#E4E2D8 !important;background:#fff}
+.doc-page [class*="cardIndex"],.doc-page [class*="stepNumber"]{color:#4C8161 !important;border-color:#769E85 !important;font-size:12px !important}
+.doc-page [class*="ruled"],.doc-page [class*="faqList"] details,.doc-page [class*="proofList"] li{border-color:#E4E2D8 !important}
+.doc-page :focus-visible{outline:3px solid #1E6138 !important;outline-offset:2px}
+.doc-page main section[aria-label="Tool"]{padding-top:18px !important;padding-bottom:36px !important}
+@media(max-width:700px){
+  .doc-page [class*="hero"]{padding:18px 0 12px !important}
+  .doc-page h1{font-size:30px !important;line-height:1.15 !important}
+  .doc-page [class*="lead"]{margin-top:10px !important}
+  .doc-page [class*="actions"]{margin-top:12px !important}
+}

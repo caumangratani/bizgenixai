@@ -24,8 +24,8 @@ export const TOOLS: Tool[] = [
   { slug: 'whatsapp-payment-reminder', name: 'WhatsApp Payment-Reminder Builder', category: 'cash', status: 'live', blurb: 'Polite, firm and final reminders, ready to send on WhatsApp.' },
   { slug: 'late-payment-interest', name: 'Late-Payment Interest Calculator', category: 'cash', status: 'live', blurb: 'Interest owed on an overdue bill at the rate you set.' },
   // GST and documents
-  { slug: 'gst-quotation-generator', name: 'GST Quotation Generator', category: 'gst', status: 'live', blurb: 'A clean quote with GST by line, validity date and a PDF.' },
-  { slug: 'gst-invoice-generator', name: 'GST Invoice Generator', category: 'gst', status: 'live', blurb: 'Tax invoice with CGST/SGST or IGST split and amount in words.' },
+  { slug: 'gst-quotation-generator', name: 'GST Quotation Generator', category: 'gst', status: 'live', blurb: 'A quote with your logo, GST by place of supply, and one step to a tax invoice.' },
+  { slug: 'gst-invoice-generator', name: 'GST Invoice Generator', category: 'gst', status: 'live', blurb: 'Tax invoice with your logo, UPI QR, CGST/SGST or IGST, and amount in words.' },
   { slug: 'gst-calculator', name: 'GST Calculator (add or remove)', category: 'gst', status: 'live', blurb: 'Add GST to a price or take it out, with the CGST/SGST split.' },
   { slug: 'sales-register-gst-summary', name: 'Sales Register GST Summary', category: 'gst', status: 'live', blurb: 'Totals by GST rate, month, B2B vs B2C and state from your sales CSV.' },
   { slug: 'gstin-validator', name: 'GSTIN Validator', category: 'gst', status: 'live', blurb: 'Checks format, state code and check digit of a GSTIN.' },
