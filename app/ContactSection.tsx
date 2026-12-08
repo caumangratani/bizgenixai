@@ -7,10 +7,11 @@ export default function ContactSection({
   footerOnly = false,
   compactTop = false,
   bookingHref = '/contact#contact-form',
-}: { homeHref?: string; footerOnly?: boolean; compactTop?: boolean; bookingHref?: string }) {
+  surface,
+}: { homeHref?: string; footerOnly?: boolean; compactTop?: boolean; bookingHref?: string; surface?: 'tool' }) {
   const opensNewTab = /^https?:\/\//.test(bookingHref);
   return <>
-    {!footerOnly && <section className={`${styles.section} ${compactTop ? styles.compactTop : ''}`} id="contact" aria-labelledby="contact-title">
+    {!footerOnly && <section className={`${styles.section} ${surface === 'tool' ? styles.tool : ''} ${compactTop ? styles.compactTop : ''}`} id="contact" aria-labelledby="contact-title">
       <div className={styles.layout}>
         <div className={styles.intro}>
           <span className={styles.eyebrow}>CONTACT</span>
@@ -24,6 +25,6 @@ export default function ContactSection({
       </div>
     </section>}
 
-    <SiteFooter />
+    <SiteFooter surface={surface} />
   </>;
 }

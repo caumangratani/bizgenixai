@@ -20,7 +20,7 @@ export function Star({ slug, withLabel = false }: { slug: string; withLabel?: bo
   const { favs, toggle } = useContext(Ctx); const on = favs.includes(slug);
   return (
     <button type="button" onClick={() => toggle(slug)} aria-pressed={on} data-testid="star"
-      className={`inline-flex items-center gap-1 rounded-xl border px-3 py-2 text-sm font-semibold ${on ? 'border-gold bg-[#FFF6DD] text-[#7A5E00]' : 'border-line bg-white text-muted hover:border-gold'}`}>
+      className={`inline-flex items-center gap-1 rounded-xl border px-3 py-2 text-sm font-semibold ${on ? 'border-[#1E6138] bg-[#F4F7F5] text-[#1E6138]' : 'border-line bg-white text-ink hover:border-[#1E6138]'}`}>
       <span aria-hidden>{on ? '★' : '☆'}</span>{withLabel ? (on ? 'Saved to My jobs' : 'Save to My jobs') : <span className="sr-only">{on ? 'Remove from My jobs' : 'Save to My jobs'}</span>}
     </button>
   );

@@ -77,7 +77,7 @@ export function GstCalc() {
         <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-4" data-testid="result">
           <Stat label="Price before GST" value={money(base, c, 2)} />
           {inter ? <Stat label={`IGST ${rate}%`} value={money(tax, c, 2)} /> : <><Stat label={`CGST ${n(rate) / 2}%`} value={money(tax / 2, c, 2)} /><Stat label={`SGST ${n(rate) / 2}%`} value={money(tax / 2, c, 2)} /></>}
-          <Stat label="Total with GST" value={money(total, c, 2)} tone="good" />
+          <Stat label="Total with GST" value={money(total, c, 2)} tone="good" gold />
         </div>
       )}
       <PromptBlock prompt={`I sell [describe your product or service] in India. Which GST rate and HSN/SAC code most likely apply, and what conditions (for example input tax credit) could change it? List the official notification I should check. My working figures: price before GST ${money(base, c, 2)}, GST ${rate}%, total ${money(total, c, 2)}. I will confirm the final rate with my accountant.`} />

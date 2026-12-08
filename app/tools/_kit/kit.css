@@ -19,16 +19,31 @@
 .kit .input{width:100%;border-radius:.75rem;border:1px solid #E4E2D8;background:#fff;padding:.625rem .75rem;font-size:1rem;color:#1F2A24;outline:none}
 .kit .input:focus{border-color:#3A8A62;box-shadow:0 0 0 2px #DCEDE3}
 .kit .label{margin-bottom:.25rem;display:block;font-size:.875rem;font-weight:500;color:#1F2A24}
-.kit .hint{font-size:.75rem;line-height:1rem;color:#5B6B62}
+.kit .hint{font-size:.875rem;line-height:1.35rem;color:#4A5A52}
 .kit .tbl{width:100%;border-collapse:collapse;font-size:.875rem}
 .kit .tbl th{border-bottom:1px solid #E4E2D8;background:#EEF6F1;padding:.5rem;text-align:left;font-weight:600;white-space:nowrap}
 .kit .tbl td{border-bottom:1px solid #E4E2D8;padding:.5rem;vertical-align:top}
 .kit .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
-.kit .kicker{font-size:11px;font-weight:700;letter-spacing:.14em;color:#3A8A62;text-transform:uppercase}
+.kit .kicker{font-size:12px;font-weight:700;letter-spacing:.14em;color:#306E48;text-transform:uppercase}
 }
 /* The site's unlayered a{color:inherit} beats the layered button colours above, so links styled as buttons get them here. */
 .kit a.btn-primary{color:#fff}
 .kit a.btn-ghost{color:#1F2A24}
 .kit a.btn-ghost:hover{color:#3A8A62}
-.kit a.btn-sample{color:#7A5E00}
-.kit a.text-sangam{color:#3A8A62}
+.kit a.btn-sample{color:#154427}
+.kit a.text-sangam{color:#1E6138}
+.kit{font-family:var(--font-inter),Inter,Arial,sans-serif}
+.kit :is(h1,h2,h3,h4){font-family:var(--font-fraunces),Fraunces,Georgia,serif;font-weight:600;color:#1E6138}
+.kit :is(.btn,.btn-primary,.btn-ghost,.btn-sample){min-height:44px;font-size:16px;font-family:var(--font-inter),Inter,Arial,sans-serif}
+.kit .btn-primary,.kit a.btn-primary{background:#1E6138;color:#FFFFFF;border-color:#1E6138}
+.kit .btn-primary:hover{background:#154427}
+.kit .btn-ghost{border-color:#769E85}
+.kit .btn-ghost:hover,.kit a.btn-ghost:hover{border-color:#1E6138;color:#1E6138}
+.kit .btn-sample,.kit a.btn-sample{background:#E8EFEB;border:1px dashed #1E6138;color:#154427}
+.kit .kicker{font-size:16px;color:#306E48}
+.kit .hint{font-size:16px;line-height:1.5;color:#306E48}
+.kit .label{font-size:16px}
+.kit .tbl,.kit .tbl th,.kit .tbl td{font-size:16px}
+.kit .input,.kit select{min-height:44px;font-size:16px;border-color:#769E85}
+.kit label:has(> input[type="checkbox"]),.kit label:has(> input[type="radio"]){display:flex;flex-direction:row;align-items:center;gap:10px;min-height:44px;font-size:16px}
+.kit input[type="checkbox"],.kit input[type="radio"]{width:22px;height:22px;min-width:22px;min-height:22px;margin:0;flex:0 0 auto;accent-color:#1E6138}
