@@ -19,6 +19,13 @@ const aiHubOrder = [
   '/guides/claude-vs-chatgpt-vs-gemini-for-business',
   '/guides/ai-for-excel',
   '/guides/ai-for-chartered-accountants',
+  '/guides/notebooklm-for-business',
+  '/guides/context-engineering-business-context-file',
+  '/playbooks/ai-power-moves',
+  '/guides/claude-skills-for-business',
+  '/guides/safe-ai-for-teams-dpdp',
+  '/guides/ai-for-retail',
+  '/guides/ai-for-apparel-businesses',
 ];
 const aiHub = aiHubOrder.map(href => aiHubPool.find(item => item.href === href)).filter((item): item is NonNullable<typeof item> => Boolean(item));
 
@@ -49,7 +56,7 @@ export default function GuidesPage() {
       </div>
       <section className={`${styles.container} ${styles.section}`} id="ai-for-business" aria-labelledby="ai-for-business-title">
         <div className={styles.sectionHeading}><div><p className={styles.eyebrow}>AI FOR BUSINESS</p><h2 id="ai-for-business-title">AI for <em>business.</em></h2></div></div>
-        <p className={styles.byline} style={{ maxWidth: 720, marginTop: 0 }}>Prompt playbooks and plain-language guides for the jobs an owner actually does: photos, video, ChatGPT, Claude, Excel and accounting. Each one opens with the answer.</p>
+        <p className={styles.byline} style={{ maxWidth: 720, marginTop: 0 }}>Prompt playbooks and plain-language guides: photos, video and the three assistants, then NotebookLM, the Business Context File, skills, a data traffic light, and retail and apparel. Each one opens with the answer.</p>
         <div className={styles.articleGrid}>{aiHub.map(item => <article className={styles.articleCard} key={item.href}>
           <div className={styles.cardContent}>
             <div className={styles.cardMeta}><span>AI for business</span><span>{item.meta}</span></div>

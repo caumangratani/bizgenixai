@@ -1,6 +1,7 @@
 // Reusable "AI for <business type>" guide. Add another industry by appending a spec.
 // Do not add a thin page until Search Console shows impressions for that industry.
 import type { Guide } from './content';
+import { apparelSpec, retailSpec } from './workshop-industries';
 
 export type IndustryPrompt = { title: string; text: string };
 
@@ -110,4 +111,8 @@ const charteredAccountants = industryGuide({
   },
 });
 
-export const industryGuides: Guide[] = [charteredAccountants];
+export const industryGuides: Guide[] = [
+  charteredAccountants,
+  industryGuide(retailSpec),
+  industryGuide(apparelSpec),
+];

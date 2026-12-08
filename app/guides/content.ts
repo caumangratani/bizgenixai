@@ -12,6 +12,7 @@ import { voiceGuides } from './voice';
 import { gstGuides } from './gst';
 import { aiGuides } from './ai';
 import { industryGuides } from './industry';
+import { scaleGuides } from './scale';
 
 export type Guide = {
   slug: string;
@@ -744,3 +745,4 @@ guides.push(...voiceGuides);
 guides.push(...gstGuides);
 guides.push(...aiGuides);
 guides.push(...industryGuides);
+guides.push(...scaleGuides);

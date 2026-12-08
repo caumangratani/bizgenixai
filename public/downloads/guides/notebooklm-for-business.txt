@@ -1,0 +1,9 @@
+How to use NotebookLM as a company brain
+How do you turn company documents into a company brain with NotebookLM?
+Google renamed NotebookLM to Gemini Notebook on 16 July 2026. It is the same tool: a notebook of your own documents. Upload the catalogue, price list and policies, ask it to answer only from those sources, and open the citation before a customer or a colleague sees the reply.
+
+Prompt 1
+Answer only from the uploaded sources. If it is not in them, say "Not in our documents." Cite the source name and the page or row for every claim. Do not fill a gap with general knowledge.
+
+Prompt 2
+From the uploaded catalogue and policies only, write a WhatsApp reply to a retailer asking for the rate, the minimum order and the dispatch time for [collection name]. If any of the three is not in the files, say which one is missing. Do not invent a number.

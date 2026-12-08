@@ -3,6 +3,7 @@
 // Rules: plain titles (never "secret codes"), no earnings claims, a "checked" date on every page.
 import data from './playbooks.json';
 import { aiPlaybooks } from './ai-playbooks';
+import { scalePlaybooks } from './scale-playbooks';
 
 export type Playbook = {
   slug: string; title: string; topic: string; question: string; answer: string; html: string; words: number; minutes: number;
@@ -14,5 +15,5 @@ export type Playbook = {
   /** False for playbooks that were not first sent from an Instagram reel. */
   fromReel?: boolean;
 };
-export const playbooks: Playbook[] = [...(data.playbooks as unknown as Playbook[]), ...aiPlaybooks];
+export const playbooks: Playbook[] = [...(data.playbooks as unknown as Playbook[]), ...aiPlaybooks, ...scalePlaybooks];
 export const playbookTopics = ['Working with AI assistants', 'Sales and follow-up', 'Content and marketing'] as const;

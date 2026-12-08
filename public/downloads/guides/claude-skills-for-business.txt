@@ -1,0 +1,9 @@
+Claude skills for business: teach a job once
+How do you teach Claude a job once, with a skill?
+A Claude skill teaches one job once, then loads when that job comes up. Anthropic describes it as a folder of instructions. Write the inputs, the steps, the format and one example you like, and ask Claude to save it as a skill. Check your plan: Anthropic's own pages disagree on who can use skills.
+
+Prompt 1
+Help me create a skill called "[name]". It should take [inputs]; follow these steps [1, 2, 3]; produce [format]; always [rules]; never [rules]. Here is one finished example: [paste]. Ask me anything you need, then write the skill so it loads when I ask for this job. Do not add steps I did not ask for.
+
+Prompt 2
+Here is last month's review, which is the format to copy. Columns and headings stay. Write this month from the attached sheet. If a number is not in the sheet, print "not in the sheet". Do not explain a rise or a fall unless I have typed the reason.
