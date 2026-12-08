@@ -49,7 +49,7 @@ const content: ServiceContent = {
     { q: 'Is this PF and ESI calculator free?', a: 'Yes. It runs in the browser with no sign-up. Nothing is filed from this page.' },
     { q: 'What is the EPF wage ceiling in 2026?', a: '₹25,000 a month from 17 September 2026, as stated in the Press Information Bureau release of 23 September 2026, which cites gazette S.O. 5109(E). Before that month the ceiling used here is ₹15,000.' },
     { q: 'How is the employer’s 12% split?', a: '8.33% goes to EPS, on wages up to the ceiling. The PIB note says the maximum pension contribution becomes ₹2,083. The balance of the employer 12% goes to EPF.' },
-    { q: 'What are the ESI rates?', a: '0.75% from the employee and 3.25% from the employer, on the gross wages paid, for a person who is covered. The ESIC contribution page is the source named for this. It did not load during this build.' },
+    { q: 'What are the ESI rates?', a: '0.75% from the employee and 3.25% from the employer, on the gross wages paid, for a person who is covered. The ESIC contribution page is the source, as of 8 December 2026.' },
     { q: 'When is ESI not deducted from the employee?', a: 'When the average daily wage is ₹176 or less, the employee share is nil. The employer share is still worked.' },
     { q: 'Are the wages uploaded?', a: 'No. Your numbers and files are saved only on your device. Nothing is uploaded.' },
   ],

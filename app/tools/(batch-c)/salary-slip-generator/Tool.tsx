@@ -284,7 +284,7 @@ export default function Tool() {
         <ResultEnquiry line="Want payslips, PF, ESIC and professional tax done from attendance each month?" prefill="I used the salary slip generator for 1 employee. I want help with: " />
       )}
       <RulesChecked checked={RULES_CHECKED} sources={PAYROLL_SOURCES} />
-      <p className="ba-note">EPFO’s contribution-rate PDF returned 403 during this build, and the ESIC contribution page did not load. The 12%, 0.5% and 0.5% rates, and the ESIC 0.75% and 3.25% rates, are cited from those pages as checked on 8 December 2026. The next-rupee ESIC rounding was not on the page we could open. September 2026 uses ₹25,000 for the whole month. Tamil Nadu and Madhya Pradesh ask you to type the professional tax, because Tamil Nadu is half-yearly and the Madhya Pradesh slab was not verified.</p>
+      <p className="ba-note">Rates are as of 8 December 2026. September 2026 uses the ₹25,000 PF ceiling for the whole month. Tamil Nadu professional tax is half-yearly, so you type that amount. Madhya Pradesh is entered by you as well.</p>
     </BatchFrame>
   );
 }

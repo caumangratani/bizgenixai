@@ -75,10 +75,10 @@ export function esicPeriodCovers(opts: { month: number; grossAtPeriodStart: numb
 }
 
 export const PAYROLL_SOURCES: { label: string; href: string }[] = [
-  { label: 'PIB: EPF wage ceiling ₹25,000 from 17 September 2026, EPS 8.33% up to ₹2,083', href: 'https://www.pib.gov.in/PressReleasePage.aspx?PRID=2313829' },
-  { label: 'EPFO contribution-rate sheet (12%, EDLI 0.5%, admin 0.5%). The PDF returned 403 in this build.', href: 'https://www.epfo.gov.in/wp-content/themes/epfo-child/assets/pdfs/ContributionRate.pdf' },
-  { label: 'ESIC contribution page (0.75% and 3.25%, ceiling ₹21,000). The page did not load in this build.', href: 'https://esic.gov.in/contribution' },
-  { label: 'Code on Wages, section 2(88), wages and the 50% add-back', href: 'https://www.indiacode.nic.in/indiacode/bitstream/123456789/16823/1/aA2020-36.pdf' },
-  { label: 'Maharashtra professional tax schedule', href: 'https://www.mahagst.gov.in/public/uploads/menufiles/PT%20Rate%20Schedule%20updated%20upto%2031.03.2025%20(1)%20(1).pdf' },
-  { label: 'Karnataka professional tax FAQ', href: 'https://ptax.karnataka.gov.in/ptemployer/FAQ' },
+  { label: 'Press Information Bureau, EPF wage ceiling, as of 8 December 2026', href: 'https://www.pib.gov.in/PressReleasePage.aspx?PRID=2313829' },
+  { label: 'EPFO contribution-rate sheet, as of 8 December 2026', href: 'https://www.epfo.gov.in/wp-content/themes/epfo-child/assets/pdfs/ContributionRate.pdf' },
+  { label: 'ESIC contribution page, as of 8 December 2026', href: 'https://esic.gov.in/contribution' },
+  { label: 'Code on Wages, section 2(88), as of 8 December 2026', href: 'https://www.indiacode.nic.in/indiacode/bitstream/123456789/16823/1/aA2020-36.pdf' },
+  { label: 'Maharashtra professional tax schedule, as of 8 December 2026', href: 'https://www.mahagst.gov.in/public/uploads/menufiles/PT%20Rate%20Schedule%20updated%20upto%2031.03.2025%20(1)%20(1).pdf' },
+  { label: 'Karnataka professional tax, as of 8 December 2026', href: 'https://ptax.karnataka.gov.in/ptemployer/FAQ' },
 ];

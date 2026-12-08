@@ -80,19 +80,39 @@ check('T14 slip words', t1.words === 'Rupees Thirty-Two Thousand Four Hundred On
 const totals = summarise([t1, t3, t5]);
 check('T15 gross', totals.gross === 109000, String(totals.gross));
 check('T15 PF', totals.eePf === 6480, String(totals.eePf));
-const names = [
-  payslipFileName('E01', 'Asha Patel', 2026, 11),
-  payslipFileName('E02', 'Ravi Shah', 2026, 11),
-  payslipFileName('E03', 'Neel Joshi', 2026, 11),
-];
-const zip = zipStore(names.map((name) => ({ name, data: new TextEncoder().encode('%PDF-1.4 sample') })));
-const zipText = new TextDecoder().decode(zip);
-check('T15 zip has 3 pdf names', names.every((name) => zipText.includes(name)) && zip[0] === 0x50 && zip[1] === 0x4b, names.join(', '));
 
 const blocked = slip({ components: [comp('HRA', 5000, 'excluded')] });
 check('zero basic blocked', blocked.error === 'Basic or DA must be entered.');
 check('September note', slip({ month: 9, components: [comp('Basic', 20000, 'wage')] }).septemberNote);
 check('near helper', near(1, 1));
+
+const { inflateSync } = await import('node:zlib');
+const { buildLetterPdf } = await import('../app/tools/_kit/lib/pdf');
+const rupeeLine = `Net pay ₹${t1.net.toLocaleString('en-IN')}`;
+const names = [
+  payslipFileName('E01', 'Asha Patel', 2026, 11),
+  payslipFileName('E02', 'Ravi Shah', 2026, 11),
+  payslipFileName('E03', 'Neel Joshi', 2026, 11),
+];
+const pdfs = await Promise.all(names.map(() => buildLetterPdf({
+  title: 'Payslip',
+  paragraphs: [rupeeLine],
+})));
+function pdfHasRupee(bytes: Uint8Array): boolean {
+  const latin = Buffer.from(bytes).toString('latin1');
+  const streams = [...latin.matchAll(/stream\r?\n([\s\S]*?)\r?\nendstream/g)];
+  return streams.some((match) => {
+    const raw = Buffer.from(match[1], 'latin1');
+    let text = '';
+    try { text = inflateSync(raw).toString('latin1'); } catch { text = raw.toString('latin1'); }
+    return text.includes('<20B9>');
+  });
+}
+check('payslip pdf is a real PDF', pdfs[0][0] === 0x25 && pdfs[0][1] === 0x50 && pdfs[0][2] === 0x44 && pdfs[0][3] === 0x46);
+check('payslip pdf contains the rupee sign', pdfs.every(pdfHasRupee));
+const zip = zipStore(names.map((name, index) => ({ name, data: pdfs[index] })));
+const zipText = new TextDecoder().decode(zip);
+check('T15 zip has 3 pdf names', names.every((name) => zipText.includes(name)) && zip[0] === 0x50 && zip[1] === 0x4b, names.join(', '));
 
 if (failed) { console.error(`${failed} failed`); process.exit(1); }
 console.log('salary slip checks passed');

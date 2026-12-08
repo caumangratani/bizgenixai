@@ -28,11 +28,11 @@
 }
 .kit .ba textarea{min-height:88px}
 .kit .ba input:focus,.kit .ba select:focus,.kit .ba textarea:focus{outline:2px solid #1E6138;outline-offset:1px}
-.kit .ba-hint{font-size:13px;font-weight:400;color:#306E48}
-.kit .ba-check{flex-direction:row;align-items:center;gap:8px;font-weight:500;min-height:44px}
-.kit .ba-check input{width:20px;height:20px;min-height:20px}
+.kit .ba-hint{font-size:14px;font-weight:400;color:#306E48}
+.kit .ba label.ba-check{flex-direction:row;align-items:center;justify-content:flex-start;text-align:left;gap:10px;font-weight:500;min-height:44px}
+.kit .ba label.ba-check input{flex:0 0 auto;width:22px;height:22px;min-width:22px;min-height:22px;margin:0;padding:0;accent-color:#1E6138}
 .kit .ba-hero{font-variant-numeric:tabular-nums;font-size:2rem;line-height:1.1;font-weight:700;color:#1E6138;border-bottom:3px solid #C8862A;display:inline-block}
-.kit .ba-kicker{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#4C8161}
+.kit .ba-kicker{font-size:14px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#4C8161}
 .kit .ba-warn{margin:8px 0;padding:10px 12px;border-radius:12px;background:#FBF3DF;color:#8A6210;font-size:15px}
 .kit .ba-note{margin:0 0 10px;font-size:14px;color:#306E48}
 .kit .ba-scroll{overflow-x:auto;max-width:100%}

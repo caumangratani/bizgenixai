@@ -17,7 +17,7 @@ check('interest 18% of cash tax', interest === expected, `${interest} vs ${expec
 check('no interest on zero cash', gstInterest(0, 10) === 0);
 const full = lateFeeResult({ due: '2026-11-20', paid: '2026-12-20', cashTax: 50000 });
 check('same formula for both returns', full.days === 30 && full.cgstLateFee === 3000);
-check('waiver note is present', full.notes.some((line) => line.includes('not applied')));
+check('waiver note is present', full.notes.some((line) => line.startsWith('Lower caps apply')));
 
 if (failed) { console.error(`${failed} failed`); process.exit(1); }
 console.log('GST late fee checks passed');

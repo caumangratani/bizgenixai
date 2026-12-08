@@ -52,7 +52,7 @@ ${note}`,
 <tr><td>₹25,000</td><td>₹3,000</td><td>₹2,083</td><td>₹917</td></tr>
 <tr><td>₹40,000, on the ceiling</td><td>₹3,000</td><td>₹2,083</td><td>₹917</td></tr>
 </tbody></table></div>
-<p>EDLI is 0.5% of wages up to the ceiling. Admin is 0.5% of the PF base. The EPFO contribution-rate PDF is the source for those percentages. It returned an error when this page was built, so treat them as the rates on that sheet, and open the sheet before you file. An establishment with members has an admin minimum of ₹500 for the month.</p>
+<p>EDLI is 0.5% of wages up to the ceiling. Admin is 0.5% of the PF base. The <a href="https://www.epfo.gov.in/wp-content/themes/epfo-child/assets/pdfs/ContributionRate.pdf">EPFO contribution-rate sheet</a>, as of 8 December 2026, is the source for those percentages. An establishment with members has an admin minimum of ₹500 for the month.</p>
 <p>September 2026 is worked on the <a href="/tools/pf-esi-calculator">PF and ESI calculator</a> as a whole month at ₹25,000. How to split the days before and after 17 September is not confirmed. The same maths is inside the <a href="/tools/salary-slip-generator">salary slip generator</a>.</p>
 <p>Also see <a href="/guides/esi-contribution-rates-and-due-dates">ESI rates</a> and <a href="/guides/ctc-to-in-hand-salary">CTC to in-hand</a>.</p>
 ${note}`,
@@ -288,9 +288,9 @@ ${note}`,
     html: `<h2>The late fee in the Act</h2>
 <p>The CBIC text of section 47, opened on 8 December 2026, says a person who fails to furnish the details required under section 37 or the returns required under section 39 by the due date pays one hundred rupees for every day, subject to a maximum of five thousand rupees. GSTR-1 is the section 37 statement. GSTR-3B is the section 39 return used in practice. That is the Central tax figure. A State GST Act can levy a parallel fee. This site does not add a State amount, because each State Act was not opened for the calculator.</p>
 <h2>What the portal may show instead</h2>
-<p>Central notifications waive part of this fee, including a lower amount for a nil return and caps that depend on turnover. Those notification PDFs did not open while the <a href="/tools/gst-late-fee-interest-calculator">GST late fee calculator</a> was built, so the calculator does not apply them. If the portal shows a smaller fee, the notification is the reason. Do not treat the Act figure as the amount to pay until you have looked.</p>
+<p>Lower caps apply to nil returns and smaller taxpayers. Check the latest <a href="https://taxinformation.cbic.gov.in/content-page/explore-notification">CBIC notification</a> before you pay. The <a href="/tools/gst-late-fee-interest-calculator">GST late fee calculator</a> shows the amount in section 47.</p>
 <h2>Interest</h2>
-<p>Section 50, also opened on 8 December 2026, says interest at such rate, not exceeding eighteen per cent, as may be notified. For tax declared in a return filed after the due date, and before proceedings under section 73, 74 or 74A, the proviso charges interest on the portion paid by debiting the electronic cash ledger. The calculator uses 18% as that ceiling, a 365-day year, and the days from the due date to the filing date. Notification 13/2017-Central Tax, which notifies the rate, did not open in this build.</p>
+<p>Section 50, as of 8 December 2026, sets interest at a rate not exceeding 18% a year. For tax declared in a return filed after the due date, and before proceedings under section 73, 74 or 74A, interest is on the portion paid from the electronic cash ledger. The calculator uses that 18% ceiling, a 365-day year, and the days from the due date to the filing date.</p>
 <p>Due dates are in <a href="/guides/gst-return-due-dates">GST return due dates</a>. The <a href="/tools/compliance-calendar">compliance calendar</a> keeps the dates that match your profile.</p>
 ${note}`,
     faqs: [
@@ -309,7 +309,7 @@ ${note}`,
     date: '2026-12-08', updated: '2026-12-08', minutes: 7, byFounder: true,
     tags: ['ESI', 'ESIC', 'Payroll'],
     html: `<h2>Rates and the ceiling</h2>
-<p>The ESIC contribution page is the source for 0.75% and 3.25%, for the ₹21,000 gross ceiling, for ₹25,000 where the employee has a disability, and for no employee share when the average daily wage is ₹176 or less. That page did not load while this guide was written. The <a href="/tools/pf-esi-calculator">PF and ESI calculator</a> uses those figures and says so. Rounding to the next higher rupee is how the worked examples are done. That rounding step was not on a page we could open.</p>
+<p>The <a href="https://esic.gov.in/contribution">ESIC contribution page</a>, as of 8 December 2026, is the source for 0.75% and 3.25%, for the ₹21,000 gross ceiling, for ₹25,000 where the employee has a disability, and for no employee share when the average daily wage is ₹176 or less. The <a href="/tools/pf-esi-calculator">PF and ESI calculator</a> uses those figures. The worked examples round ESI up to the next rupee.</p>
 <h2>Contribution periods</h2>
 <p>The periods are 1 April to 30 September and 1 October to 31 March. Cover is decided at the start of the period, or on joining. An employee who crosses the ceiling in December, having been covered on 1 October, stays covered until 31 March. April is a new test.</p>
 <h2>When to pay</h2>

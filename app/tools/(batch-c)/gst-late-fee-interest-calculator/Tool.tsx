@@ -7,7 +7,7 @@ import { ResultEnquiry } from '../../_kit/components/ResultEnquiry';
 import { RulesChecked } from '../../_kit/components/RulesChecked';
 import { PRIVACY } from '../../_kit/components/ToolByline';
 import { parseAmount } from '../../_kit/lib/format';
-import { GST_LATE_CHECKED, GST_LATE_SOURCES, lateFeeResult, type ReturnKind } from '../../_kit/lib/gstlate/calc';
+import { CBIC_NOTIFICATIONS, GST_LATE_CHECKED, GST_LATE_SOURCES, lateFeeResult, type ReturnKind } from '../../_kit/lib/gstlate/calc';
 
 function inr(n: number) {
   return `₹${n.toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
@@ -47,7 +47,9 @@ export default function Tool() {
             <p>{result.days} day{result.days === 1 ? '' : 's'} late.{result.capApplied ? ' The ₹5,000 maximum in section 47 is reached.' : ''}</p>
             <p>Interest at the 18% ceiling in section 50(1): <strong>{inr(result.interest)}</strong> on {inr(result.cashTax)} paid in cash.</p>
             <p className="ba-note">This is a helper, not a notice reply. The portal figure can differ once a waiver notification applies.</p>
-            {result.notes.map((note) => <p key={note} className="ba-warn">{note}</p>)}
+            {result.notes.map((note) => note.startsWith('Lower caps') ? (
+              <p key={note} className="ba-warn">Lower caps apply to nil returns and smaller taxpayers; check the latest <a href={CBIC_NOTIFICATIONS}>CBIC notification</a>.</p>
+            ) : <p key={note} className="ba-warn">{note}</p>)}
             <StickyBar label="CGST late fee" value={inr(result.cgstLateFee)} />
           </>}
         </section>

@@ -95,7 +95,7 @@
 /* Free-tool pages. Forest for text and buttons. Leaf is not used as text. Gold stays in the tool result. */
 .forest{font-family:var(--font-inter),Inter,Arial,sans-serif;font-variant-numeric:tabular-nums}
 .forest h1,.forest h2,.forest h3{font-family:var(--font-fraunces),Fraunces,Georgia,serif;font-weight:600;color:#1E6138;letter-spacing:-.02em}
-.forest .eyebrow,.forest .cardIndex{color:#4C8161;font-size:13px}
+.forest .eyebrow,.forest .cardIndex{color:#4C8161;font-size:14px}
 .forest .hero{border-bottom-color:#1E6138}
 .forest .lead,.forest .note,.forest .card p,.forest .steps p,.forest .sectionHead p,.forest .faqList p{font-size:16px;line-height:1.5}
 .forest .primary{background:#1E6138;color:#fff;font-size:16px}

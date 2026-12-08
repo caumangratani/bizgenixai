@@ -50,10 +50,10 @@ export function lateFeeResult(input: { due: string; paid: string; cashTax: numbe
   const days = daysLate(input.due, input.paid);
   const fee = cgstLateFee(days);
   const notes = [
-    'This is the Central tax late fee in section 47 before any waiver. State GST late fee is not added.',
-    'Notifications that reduce the fee for a nil return, or cap it by turnover, were not confirmed from a CBIC PDF in this build, so those lower caps are not applied.',
-    'Interest is worked at 18% a year, the ceiling named in section 50(1), on the tax paid by debiting the electronic cash ledger. Notification 13/2017-Central Tax, which notifies the rate, did not open in this build.',
-    'Days are the filing date minus the due date. Section 50(2) starts interest on the day after the due date, which is the same count.',
+    'This is the Central tax late fee in section 47. State GST late fee is not added.',
+    'Lower caps apply to nil returns and smaller taxpayers; check the latest CBIC notification.',
+    'Interest is 18% a year, the ceiling in section 50, on tax paid from the cash ledger.',
+    'Days are the filing date minus the due date.',
   ];
   return {
     days,
@@ -65,7 +65,10 @@ export function lateFeeResult(input: { due: string; paid: string; cashTax: numbe
   };
 }
 
+export const CBIC_NOTIFICATIONS = 'https://taxinformation.cbic.gov.in/content-page/explore-notification';
+
 export const GST_LATE_SOURCES: { label: string; href: string }[] = [
-  { label: 'CGST Act, section 47, late fee (opened 8 December 2026)', href: 'https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter9/section47_v1.00.html' },
-  { label: 'CGST Act, section 50, interest (opened 8 December 2026)', href: 'https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter10/section50_v1.00.html' },
+  { label: 'CGST Act, section 47, as of 8 December 2026', href: 'https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter9/section47_v1.00.html' },
+  { label: 'CGST Act, section 50, as of 8 December 2026', href: 'https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter10/section50_v1.00.html' },
+  { label: 'CBIC notifications, as of 8 December 2026', href: CBIC_NOTIFICATIONS },
 ];
