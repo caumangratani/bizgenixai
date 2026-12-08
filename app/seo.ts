@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { HAND_META } from './meta-overrides';
 import { PRESS_SUBJECT_OF } from './press';
 
 export const SITE_URL = 'https://bizgenix.ai';
@@ -6,42 +7,179 @@ export const DEFAULT_OG_IMAGE = { url: '/custom-solutions-hero.webp', width: 145
 
 const BRAND_SUFFIX = ' | Bizgenix AI';
 
-/** Cut at a word boundary. Used when a title or description is still over the limit after the brand suffix is dropped. */
+/** A title may use 61–65 characters only to keep "Bizgenix AI" or "Dr. CA Umang Ratani" intact. */
+export const TITLE_LIMIT = 60;
+export const TITLE_HARD_LIMIT = 65;
+export const DESCRIPTION_LIMIT = 155;
+
+/** Words a title or description must not end on. "Dr." and "CA" are included so a cut never stops on the honorific. */
+const DANGLING = new Set(['and', 'or', 'for', 'the', 'a', 'an', 'of', 'to', 'with', 'in', '&', 'dr.', 'ca', 'dr']);
+
+/** A period after one of these is not the end of a sentence. */
+const ABBREV = /^(?:Dr|CA|Mr|Mrs|Ms|Prof|Sr|Jr|St|No|vs|Inc|Fig|etc|e\.g|i\.e|Pvt|Ltd|U\.S|U\.K|a\.m|p\.m)$/i;
+
+const SEGMENT_SEPARATORS = [' | ', ' — ', ' – ', ' - '];
+
+function squash(text: string): string {
+  return text.replace(/\s+/g, ' ').trim();
+}
+
+function lastWord(text: string): string {
+  return text.trim().split(/\s+/).pop() ?? '';
+}
+
+/** True when the line ends on a dangling word, a separator, or a bare "Dr." */
+export function endsBadly(text: string): boolean {
+  const trimmed = text.trim();
+  if (!trimmed) return true;
+  if (/[|,]$/.test(trimmed)) return true;
+  if (/(?:\s|^)[-–—]$/.test(trimmed)) return true;
+  if (/(?:^|\s)Dr\.?$/i.test(trimmed)) return true;
+  const token = lastWord(trimmed).replace(/[.!?]+$/u, '');
+  const bare = token.replace(/[.,:;]+$/u, '').toLowerCase();
+  return DANGLING.has(bare) || DANGLING.has(token.toLowerCase());
+}
+
+function stripDangling(text: string): string {
+  let current = text.replace(/[\s,;:|–—-]+$/u, '').trim();
+  while (current && endsBadly(current)) {
+    if (/(?:^|\s)Dr\.?$/i.test(current)) {
+      current = current.replace(/(?:^|\s)Dr\.?$/i, '').replace(/[\s,;:|–—-]+$/u, '').trim();
+      continue;
+    }
+    const parts = current.split(/\s+/);
+    parts.pop();
+    current = parts.join(' ').replace(/[\s,;:|–—-]+$/u, '').trim();
+  }
+  return current;
+}
+
+function keepsBrandOrByline(text: string): boolean {
+  return text.includes('Bizgenix AI') || text.includes('Dr. CA Umang Ratani');
+}
+
+function lastSegmentCut(text: string): number {
+  let best = -1;
+  for (const separator of SEGMENT_SEPARATORS) {
+    const index = text.lastIndexOf(separator);
+    if (index > best) best = index;
+  }
+  return best;
+}
+
+/** If a cut lands inside "for Growing Teams", drop back to the word before "for". */
+function dropPartialPhrase(head: string): string {
+  const parts = head.split(/\s+/);
+  if (parts.length < 3) return stripDangling(head);
+  const prev = parts[parts.length - 2]?.replace(/[.,:;]+$/u, '').toLowerCase() ?? '';
+  if (DANGLING.has(prev) || prev === 'dr.' || prev === 'dr') parts.pop();
+  return stripDangling(parts.join(' '));
+}
+
+/** Cut at a word boundary. Never returns a mid-word slice or a dangling tail such as "for Growing". */
 export function clipAtWord(text: string, max: number): string {
-  const clean = text.replace(/\s+/g, ' ').trim();
-  if (clean.length <= max) return clean;
-  const slice = clean.slice(0, max);
-  const cut = slice.lastIndexOf(' ');
-  return (cut >= Math.min(40, Math.floor(max * 0.6)) ? slice.slice(0, cut) : slice).replace(/[\s,;:–—-]+$/u, '').trim();
+  const clean = squash(text);
+  if (clean.length <= max) return stripDangling(clean) || clean;
+  const cut = clean.slice(0, max).lastIndexOf(' ');
+  if (cut <= 0) return '';
+  const head = clean.slice(0, cut);
+  return dropPartialPhrase(head);
+}
+
+/** Prefer a colon, comma, semicolon or dash when that leaves a complete phrase inside the limit. */
+function cutAtNaturalBreak(text: string, limit: number): string {
+  let best = '';
+  const pattern = /(?::\s|;\s|,\s| — | – | - | \| )/g;
+  for (const match of text.matchAll(pattern)) {
+    const index = match.index ?? -1;
+    if (index < 20) continue;
+    const head = stripDangling(text.slice(0, index));
+    if (head.length >= 20 && head.length <= limit && head.length > best.length && !endsBadly(head)) best = head;
+  }
+  if (best) return best;
+  let head = clipAtWord(text, limit);
+  while (head.length > limit && head.includes(' ')) head = stripDangling(head.slice(0, head.lastIndexOf(' ')));
+  return head;
 }
 
 /**
- * Query words first, 60 characters or fewer. Keep " | Bizgenix AI" only when the whole title stays at 60.
- * Titles that are already within 60 characters are returned unchanged, so a final line is not rewritten.
+ * Query words first. A title already within 60 characters is returned unchanged.
+ * Trailing " | ", " — " and " - " segments are dropped whole before any word is cut.
+ * 61–65 is allowed only when that is what keeps "Bizgenix AI" or "Dr. CA Umang Ratani" in the line.
  */
 export function fitTitle(title: string): string {
-  const clean = title.replace(/\s+/g, ' ').trim();
-  if (clean.length <= 60) return clean;
-  const base = clean.replace(/\s*\|\s*Bizgenix AI\s*$/i, '').trim();
-  if (base.length <= 60) return base;
-  for (const mark of [': ', ' — ', ' – ', ' with ', ', ']) {
-    const idx = base.lastIndexOf(mark);
-    if (idx >= 28 && idx <= 60) return base.slice(0, idx).trim();
+  const clean = squash(title);
+  if (clean.length <= TITLE_LIMIT) return clean;
+
+  let current = clean;
+  while (current.length > TITLE_LIMIT) {
+    const index = lastSegmentCut(current);
+    if (index < 12) break;
+    const head = current.slice(0, index).trim();
+    const tail = current.slice(index).replace(/^\s+(?:[|—–-])\s+/, '').trim();
+    if (!head) break;
+    // A short stub such as "ScaleOS" should not replace the descriptive phrase after the separator.
+    if (head.length < 18 && tail.length > head.length) break;
+    current = head;
   }
-  return clipAtWord(base, 60);
+
+  if (current.length <= TITLE_LIMIT && !endsBadly(current)) return current;
+  // 61–65 only when a cut back to 60 would drop the brand or the byline.
+  if (current.length <= TITLE_HARD_LIMIT && keepsBrandOrByline(current) && !endsBadly(current)) {
+    const tighter = cutAtNaturalBreak(current, TITLE_LIMIT);
+    const losesByline = current.includes('Dr. CA Umang Ratani') && !tighter.includes('Dr. CA Umang Ratani');
+    const losesBrand = current.includes('Bizgenix AI') && !tighter.includes('Bizgenix AI');
+    if (losesByline || losesBrand) return current;
+  }
+
+  const cut = cutAtNaturalBreak(current, TITLE_LIMIT);
+  if (cut && cut.length <= TITLE_LIMIT && !endsBadly(cut)) return cut;
+  let fallback = cut;
+  while (fallback && (fallback.length > TITLE_LIMIT || endsBadly(fallback)) && fallback.includes(' ')) {
+    fallback = stripDangling(fallback.slice(0, fallback.lastIndexOf(' ')));
+  }
+  return fallback || cut;
 }
 
-/** Answer first, 155 characters or fewer. Prefer ending on a sentence that already fits. */
+function abbreviationPeriod(text: string, periodIndex: number): boolean {
+  const token = text.slice(0, periodIndex).split(/\s+/).pop() ?? '';
+  if (/\d$/.test(token) && /\d/.test(text[periodIndex + 1] ?? '')) return true;
+  return ABBREV.test(token);
+}
+
+/** Answer first, 155 characters or fewer. A real sentence end wins. "Dr.", "CA.", "e.g.", "i.e.", "Pvt." and "Ltd." are not sentence ends. */
 export function fitDescription(description: string): string {
-  const clean = description.replace(/\s+/g, ' ').trim();
-  if (clean.length <= 155) return clean;
-  const window = clean.slice(0, 155);
+  const clean = squash(description);
+  if (clean.length <= DESCRIPTION_LIMIT) return clean;
+
   let last = -1;
-  for (const match of window.matchAll(/[.!?](?=\s|$)/g)) {
-    if (match.index !== undefined && match.index >= 80) last = match.index;
+  const window = clean.slice(0, DESCRIPTION_LIMIT);
+  for (let i = 0; i < window.length; i++) {
+    const mark = window[i];
+    if (mark !== '.' && mark !== '!' && mark !== '?') continue;
+    const next = clean[i + 1];
+    if (next !== undefined && !/\s/.test(next)) continue;
+    if (mark === '.' && abbreviationPeriod(clean, i)) continue;
+    if (i >= 40) last = i;
   }
-  if (last >= 80) return clean.slice(0, last + 1);
-  return clipAtWord(clean, 155);
+  if (last >= 40) return clean.slice(0, last + 1);
+
+  let head = cutAtNaturalBreak(clean, DESCRIPTION_LIMIT - 1).replace(/[.!?]+$/u, '').trim();
+  head = stripDangling(head);
+  while (head && `${head}.`.length > DESCRIPTION_LIMIT && head.includes(' ')) {
+    head = stripDangling(head.slice(0, head.lastIndexOf(' ')));
+  }
+  if (!head) return clean.slice(0, DESCRIPTION_LIMIT).replace(/\s+\S*$/, '').trim();
+  return /[.!?]$/.test(head) ? head : `${head}.`;
+}
+
+/** Hand-written finals live in meta-overrides.ts. The fitter only runs when a page has no final of its own. */
+export function finalTitle(path: string, title: string): string {
+  return fitTitle(HAND_META[path]?.title ?? title);
+}
+
+export function finalDescription(path: string, description: string): string {
+  return fitDescription(HAND_META[path]?.description ?? description);
 }
 
 /** Add the brand suffix only when the total stays at 60 characters. */
@@ -91,8 +229,8 @@ type PageMetaInput = {
  * their preview.
  */
 export function pageMeta({ title, description, path, type = 'website', image = DEFAULT_OG_IMAGE, publishedTime, index = true }: PageMetaInput): Metadata {
-  const fittedTitle = fitTitle(title);
-  const fittedDescription = fitDescription(description);
+  const fittedTitle = finalTitle(path, title);
+  const fittedDescription = finalDescription(path, description);
   return {
     title: fittedTitle,
     description: fittedDescription,

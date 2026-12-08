@@ -4,7 +4,7 @@ import Link from '../../InternalLink';
 import { notFound } from 'next/navigation';
 import Navigation from '../../custom-solutions/Navigation';
 import SiteFooter from '../../SiteFooter';
-import { fitDescription, withBrand } from '../../seo';
+import { finalDescription, finalTitle, withBrand } from '../../seo';
 import { caseStudies } from '../content';
 import styles from '../page.module.css';
 
@@ -15,8 +15,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const { slug } = await params;
   const study = caseStudies.find(item => item.slug === slug);
   if (!study) return {};
-  const title = withBrand(`${study.client}: ${study.title}`);
-  const description = fitDescription(study.summary);
+  const path = `/case-studies/${study.slug}`;
+  const title = finalTitle(path, withBrand(`${study.client}: ${study.title}`));
+  const description = finalDescription(path, study.summary);
   const image = `https://bizgenix.ai${study.images[0].src}`;
   return { title, description, alternates: { canonical: `/case-studies/${study.slug}` }, openGraph: { title, description, type: 'article', images: [{ url: image, alt: study.images[0].caption }] }, twitter: { card: 'summary_large_image', title, description, images: [image] } };
 }
