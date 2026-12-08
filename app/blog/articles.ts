@@ -5,7 +5,7 @@ export type Article = { slug: string; title: string; h1: string; description: st
 export const articles: Article[] = [
 {
   "slug": "custom-ai-vs-ready-made-software",
-  "title": "How should a business choose between an AI product and a custom AI solution?",
+  "title": "AI Product or Custom Solution: How a Business Chooses",
   "h1": "How should a business choose between an AI product and a custom AI solution?",
   "description": "A practical build-or-buy guide from Bizgenix AI: compare workflow fit, integrations, review controls, implementation and ongoing support.",
   "date": "2026-11-15",

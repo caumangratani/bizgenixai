@@ -20,8 +20,8 @@ import OurProcess from './OurProcess';
 import ContactSection from './ContactSection';
 import WhatIsBizgenixAI from './WhatisBizenixAI';
 
-const title = 'Bizgenix AI | AI Automation & Custom AI Solutions in India';
-const description = 'AI automation company in Ahmedabad. Bizgenix AI builds AI agents, workflow and WhatsApp automation, CRM, voice AI and custom AI solutions for Indian businesses.';
+const title = 'Bizgenix AI | AI Products & Custom AI Systems for Businesses';
+const description = 'Bizgenix AI is an applied-AI company in Ahmedabad: five AI products and custom AI systems for owner-led Indian businesses, plus training and events.';
 export const metadata: Metadata = pageMeta({ title, description, path: '/' });
 const institutions=[
   ['CMAI','The Clothing Manufacturers Association of India','cmai','/institution-cmai.webp'],

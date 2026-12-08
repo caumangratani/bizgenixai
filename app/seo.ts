@@ -4,6 +4,76 @@ import { PRESS_SUBJECT_OF } from './press';
 export const SITE_URL = 'https://bizgenix.ai';
 export const DEFAULT_OG_IMAGE = { url: '/custom-solutions-hero.webp', width: 1450, height: 1088, alt: 'Bizgenix AI: AI automation and custom AI solutions' };
 
+const BRAND_SUFFIX = ' | Bizgenix AI';
+
+/** Cut at a word boundary. Used when a title or description is still over the limit after the brand suffix is dropped. */
+export function clipAtWord(text: string, max: number): string {
+  const clean = text.replace(/\s+/g, ' ').trim();
+  if (clean.length <= max) return clean;
+  const slice = clean.slice(0, max);
+  const cut = slice.lastIndexOf(' ');
+  return (cut >= Math.min(40, Math.floor(max * 0.6)) ? slice.slice(0, cut) : slice).replace(/[\s,;:–—-]+$/u, '').trim();
+}
+
+/**
+ * Query words first, 60 characters or fewer. Keep " | Bizgenix AI" only when the whole title stays at 60.
+ * Titles that are already within 60 characters are returned unchanged, so a final line is not rewritten.
+ */
+export function fitTitle(title: string): string {
+  const clean = title.replace(/\s+/g, ' ').trim();
+  if (clean.length <= 60) return clean;
+  const base = clean.replace(/\s*\|\s*Bizgenix AI\s*$/i, '').trim();
+  if (base.length <= 60) return base;
+  for (const mark of [': ', ' — ', ' – ', ' with ', ', ']) {
+    const idx = base.lastIndexOf(mark);
+    if (idx >= 28 && idx <= 60) return base.slice(0, idx).trim();
+  }
+  return clipAtWord(base, 60);
+}
+
+/** Answer first, 155 characters or fewer. Prefer ending on a sentence that already fits. */
+export function fitDescription(description: string): string {
+  const clean = description.replace(/\s+/g, ' ').trim();
+  if (clean.length <= 155) return clean;
+  const window = clean.slice(0, 155);
+  let last = -1;
+  for (const match of window.matchAll(/[.!?](?=\s|$)/g)) {
+    if (match.index !== undefined && match.index >= 80) last = match.index;
+  }
+  if (last >= 80) return clean.slice(0, last + 1);
+  return clipAtWord(clean, 155);
+}
+
+/** Add the brand suffix only when the total stays at 60 characters. */
+export function withBrand(title: string): string {
+  const base = title.replace(/\s*\|\s*Bizgenix AI\s*$/i, '').trim();
+  const branded = `${base}${BRAND_SUFFIX}`;
+  return branded.length <= 60 ? branded : fitTitle(base);
+}
+
+/** Person and publisher for tool JSON-LD. The person is Umang Ratani; the organisation is Bizgenix AI. */
+export const toolCreatorPerson = {
+  '@type': 'Person',
+  name: 'Umang Ratani',
+  honorificPrefix: 'Dr. CA',
+  url: 'https://www.umangratani.com',
+  jobTitle: 'Founder & CEO',
+  worksFor: { '@type': 'Organization', name: 'Bizgenix AI', url: `${SITE_URL}/` },
+};
+
+export const toolPublisher = {
+  '@type': 'Organization',
+  name: 'Bizgenix AI',
+  url: `${SITE_URL}/`,
+};
+
+export function withToolAttribution(node: Record<string, unknown>): Record<string, unknown> {
+  const type = node['@type'];
+  const types = Array.isArray(type) ? type : [type];
+  if (!types.some(item => item === 'WebApplication' || item === 'SoftwareApplication' || item === 'HowTo')) return node;
+  return { ...node, creator: toolCreatorPerson, author: toolCreatorPerson, publisher: toolPublisher };
+}
+
 type PageMetaInput = {
   title: string;
   description: string;
@@ -21,14 +91,16 @@ type PageMetaInput = {
  * their preview.
  */
 export function pageMeta({ title, description, path, type = 'website', image = DEFAULT_OG_IMAGE, publishedTime, index = true }: PageMetaInput): Metadata {
+  const fittedTitle = fitTitle(title);
+  const fittedDescription = fitDescription(description);
   return {
-    title,
-    description,
+    title: fittedTitle,
+    description: fittedDescription,
     alternates: { canonical: path },
     robots: index ? undefined : { index: false, follow: true },
     openGraph: {
-      title,
-      description,
+      title: fittedTitle,
+      description: fittedDescription,
       type,
       url: path,
       siteName: 'Bizgenix AI',
@@ -36,7 +108,7 @@ export function pageMeta({ title, description, path, type = 'website', image = D
       images: [image],
       ...(type === 'article' && publishedTime ? { publishedTime, authors: ['Umang Ratani'] } : {}),
     },
-    twitter: { card: 'summary_large_image', title, description, images: [image.url] },
+    twitter: { card: 'summary_large_image', title: fittedTitle, description: fittedDescription, images: [image.url] },
   };
 }
 

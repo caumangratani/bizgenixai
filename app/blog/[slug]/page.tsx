@@ -8,7 +8,7 @@ import InsightArt from '../InsightArt';
 import styles from '../page.module.css';
 import { articles } from '../articles';
 import ArticleView from '../ArticleView';
-import { pageMeta } from '../../seo';
+import { fitDescription, fitTitle, pageMeta, withBrand } from '../../seo';
 
 // Only the slugs listed below exist; anything else is a real 404.
 export const dynamicParams = false;
@@ -18,11 +18,12 @@ export function generateStaticParams() { return [...articles.map(({ slug }) => (
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const article = articles.find(item => item.slug === slug);
-  if (article) return pageMeta({ title: `${article.title} | Bizgenix AI`, description: article.description, path: `/blog/${article.slug}`, type: 'article', publishedTime: `${article.date}T09:00:00+05:30`, ...(article.cover ? { image: { url: article.cover, alt: article.h1 } } : {}) });
+  if (article) return pageMeta({ title: withBrand(article.title), description: article.description, path: `/blog/${article.slug}`, type: 'article', publishedTime: `${article.date}T09:00:00+05:30`, ...(article.cover ? { image: { url: article.cover, alt: article.h1 } } : {}) });
   const insight = insights.find(item => item.slug === slug);
   if (!insight) return {};
-  const title = `${insight.title} | Bizgenix AI Insights`;
-  return { title, description: insight.summary, alternates: { canonical: `/blog/${insight.slug}` }, robots: { index: false, follow: true }, openGraph: { title, description: insight.summary, type: 'website', images: [] }, twitter: { card: 'summary', title, description: insight.summary, images: [] } };
+  const title = withBrand(insight.title);
+  const description = fitDescription(insight.summary);
+  return { title: fitTitle(title), description, alternates: { canonical: `/blog/${insight.slug}` }, robots: { index: false, follow: true }, openGraph: { title: fitTitle(title), description, type: 'website', images: [] }, twitter: { card: 'summary', title: fitTitle(title), description, images: [] } };
 }
 
 export default async function InsightPage({ params }: { params: Promise<{ slug: string }> }) {

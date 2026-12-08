@@ -4,7 +4,7 @@ import Link from '../../InternalLink';
 import Navigation from '../../custom-solutions/Navigation';
 import ContactSection from '../../ContactSection';
 import PageEnquiry from '../../PageEnquiry';
-import { pageMeta, SITE_URL } from '../../seo';
+import { pageMeta, SITE_URL, withBrand } from '../../seo';
 import styles from '../resources.module.css';
 import DownloadForm from '../DownloadForm';
 import { resources, resourceBySlug } from '../content';
@@ -16,7 +16,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const r = resourceBySlug((await params).slug);
   if (!r) return {};
-  return pageMeta({ title: `${r.title} | Bizgenix AI`, description: r.description, path: `/resources/${r.slug}` });
+  return pageMeta({ title: withBrand(r.title), description: r.description, path: `/resources/${r.slug}` });
 }
 
 export default async function ResourcePage({ params }: { params: Promise<{ slug: string }> }) {

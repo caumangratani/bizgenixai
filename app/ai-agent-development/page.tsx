@@ -17,7 +17,7 @@ const content: ServiceContent = {
   serviceType: 'AI agent development',
   areaServedCountries: ['India', 'United States', 'United Kingdom', 'United Arab Emirates', 'Singapore', 'Australia', 'Canada'],
   h1: 'AI agent development for businesses that want the routine work done, not just discussed.',
-  lead: 'Bizgenix AI is an agentic AI company in Ahmedabad that designs and builds custom AI agents: software that reads, decides the next step within limits you set, uses your tools and asks a person when it is unsure. We build agents inside the systems your team already uses, and show a working prototype on your own data in 7–10 working days.',
+  lead: 'Bizgenix AI builds custom AI systems for owner-led Indian businesses: 110+ AI solutions for 60+ organisations across 20+ industries. A working prototype on your own data typically takes 7–10 working days, and the quote and timeline are fixed in writing before the build.',
   primaryCta: 'Describe the work you want an agent to do',
   whatTitle: 'AI agents we build.',
   whatIntro: 'Each one handles a defined job, with a person approving anything that matters.',

@@ -4,8 +4,8 @@ import { useEffect, useState } from 'react';
 import { useSplashComplete } from './SplashIntro';
 import styles from './HeroIntro.module.css';
 
-const headline = ['AI Automation Solutions for Businesses in India.', ''];
-const description = 'Bizgenix AI helps businesses in India automate sales, customer service, HR, finance, and daily operations with AI agents, workflow automation, CRM systems, voice AI, and WhatsApp automation. We deliver tailored AI solutions that streamline workflows and integrate with existing business systems.';
+const headline = ['AI products and custom AI systems for businesses in India.', ''];
+const description = 'Bizgenix AI is the Ahmedabad-based applied-AI company of Umang Ratani, Founder & CEO. Five AI products and custom AI systems come first, with training and events in support.';
 const headlineLength = headline.join('').length;
 const totalLength = headlineLength + description.length;
 const headlineSpeed = 48;

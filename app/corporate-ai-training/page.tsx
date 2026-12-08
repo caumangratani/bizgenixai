@@ -21,7 +21,7 @@ const content: ServiceContent = {
   contactHref: '/contact?intent=training#contact-form',
   secondaryCta: { label: 'See the Scale With AI events', href: '/scale-with-ai' },
   h1: 'Corporate AI training for Indian companies, on your team’s own work.',
-  lead: 'Bizgenix AI runs hands-on corporate AI training for leadership teams and departments of mid-size Indian companies, led by Dr. CA Umang Ratani, who has trained 2,100+ people on AI physically in the last two years. Teams practise on their own sales, finance, HR and operations work, in English, Hindi or Gujarati, online, at your office or hybrid. A full-day workshop is ₹1,40,000 + GST.',
+  lead: 'Corporate AI training by Bizgenix AI is role-based, hands-on training for company teams, taught in English, Hindi or Gujarati, on site, online or hybrid. Umang Ratani has trained 2,100+ people on AI in person in the last two years, including 700+ apparel professionals at a CMAI masterclass in Mumbai on 3 June 2026. A full-day workshop is ₹1,40,000 + GST.',
   primaryCta: 'Plan training for your team',
   photo: {
     src: '/training/corporate-room-orange-wall.jpg',

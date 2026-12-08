@@ -20,14 +20,15 @@ export function jobCopy(job: Job) {
   const leak = leakInfo(job.slug);
   const fn = FUNCTIONS.find(f => f.id === job.fn)!;
   const level = LEVELS.find(l => l.id === job.level)!;
-  const title = [`${job.title}: Free AI Prompt | Bizgenix AI`, `${job.title} with AI | Bizgenix AI`, `${job.title} | Bizgenix AI`]
-    .find(t => t.length <= 65) ?? job.title;
+  const title = [`${job.title}: Free AI Prompt | Bizgenix AI`, `${job.title} with AI | Bizgenix AI`, `${job.title} | Bizgenix AI`, job.title]
+    .find(t => t.length <= 60) ?? job.title.slice(0, 60).replace(/\s+\S*$/, '');
   const description = [
     `${job.title} with AI. A free, ready ${job.tool} prompt for business owners: fill the blanks, run it, and see what a person still checks before it goes out.`,
     `${job.title} with AI. A free, ready ${job.tool} prompt: fill the blanks, run it, and see what a person still checks before it goes out.`,
     `${job.title} with AI. A free, ready prompt: fill the blanks, run it, and see what a person still checks before it goes out.`,
     `${job.title} with AI. A free, ready prompt with setup steps and what a person still checks.`,
-  ].find(d => d.length <= 160) ?? `${job.title}: a free, ready AI prompt.`;
+    `${job.title}: a free, ready AI prompt with the steps and the check a person still does.`,
+  ].find(d => d.length <= 155) ?? `${job.title}: a free, ready AI prompt.`;
   const lead = `A ready AI job for the ${leak.name.toLowerCase()} leak ("${leak.says}"): ${lower(job.title)} with ${job.tool}, in about ${job.setup} minutes of setup. Fill the blanks below, open the prompt in ChatGPT, Claude or Gemini, and check the result before it goes out.`;
   const items = [
     { title: 'The tool', text: `${job.tool}. ${level.line}` },

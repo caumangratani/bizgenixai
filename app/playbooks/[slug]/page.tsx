@@ -4,7 +4,7 @@ import Link from '../../InternalLink';
 import Navigation from '../../custom-solutions/Navigation';
 import ContactSection from '../../ContactSection';
 import PageEnquiry from '../../PageEnquiry';
-import { pageMeta, SITE_URL } from '../../seo';
+import { pageMeta, SITE_URL, withBrand } from '../../seo';
 import { formatPublishDate } from '../../blog/newsletter';
 import styles from '../../blog/page.module.css';
 import body from '../../blog/article.module.css';
@@ -16,13 +16,28 @@ import { playbooks } from '../content';
 export const dynamicParams = false;
 export function generateStaticParams() { return playbooks.map(({ slug }) => ({ slug })); }
 
-const describe = (answer: string) => (answer.length > 158 ? `${answer.slice(0, 155).replace(/\s+\S*$/, '')}…` : answer);
+const PLAYBOOK_META: Record<string, { title: string; description?: string }> = {
+  'ai-image-upscale-prompt-without-changing-face': {
+    title: 'AI Prompt to Enhance Photo Quality Without Changing the Face',
+    description: 'Copy-and-paste AI prompt to sharpen a photo and keep the face identical. Locks identity, expression, clothing and background first, then adds detail.',
+  },
+  'handoff-md-template-for-long-claude-sessions': {
+    title: 'handoff.md Template to Continue a Long Claude Session',
+  },
+  'business-brain-claude-code-obsidian': {
+    title: 'Business Brain: Claude Code and Obsidian as Memory',
+  },
+  'claude-prompt-shortcuts': {
+    title: '73 Claude Prompt Shortcuts, With Each Instruction',
+  },
+};
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const playbook = playbooks.find(item => item.slug === slug);
   if (!playbook) return {};
-  return pageMeta({ title: `${playbook.title} | Bizgenix AI`, description: describe(playbook.answer), path: `/playbooks/${playbook.slug}`, type: 'article', publishedTime: `${playbook.checked}T09:00:00+05:30` });
+  const meta = PLAYBOOK_META[playbook.slug];
+  return pageMeta({ title: meta?.title ?? withBrand(playbook.title), description: meta?.description ?? playbook.answer, path: `/playbooks/${playbook.slug}`, type: 'article', publishedTime: `${playbook.checked}T09:00:00+05:30` });
 }
 
 export default async function PlaybookPage({ params }: { params: Promise<{ slug: string }> }) {
