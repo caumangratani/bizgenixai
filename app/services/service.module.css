@@ -116,3 +116,10 @@
 .page.toolPage .heroPhoto figcaption{font-size:14px;color:#1F2A24}
 .page.toolPage h2 em{color:#1E6138;font-style:normal}
 .page.toolPage :is(a,summary,button):focus-visible{outline-color:#1E6138}
+
+/* Forest header option, layered on the tool-page restyle. Leaf is not used as text. */
+.page.forest :is(h1,h2,h3){color:#1E6138;font-family:var(--font-fraunces),Fraunces,Georgia,serif;font-weight:600}
+.page.forest .eyebrow{color:#306E48;font-size:16px}
+.page.forest .hero{border-bottom-color:#1E6138}
+.page.forest .primary{background:#1E6138;color:#FFFFFF}
+.page.forest .primary:hover{background:#154427;color:#FFFFFF}

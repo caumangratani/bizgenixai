@@ -19,6 +19,25 @@
 - TDS calculator for FY 2026-27 (section 393 with old section numbers, interest and a vendor sheet): https://bizgenix.ai/tools/tds-calculator
 - Ratio analysis calculator (Schedule III ratios, 25% change note, cash flow): https://bizgenix.ai/tools/ratio-analysis-calculator
 - Working capital calculator (turnover method, MPBF, drawing power): https://bizgenix.ai/tools/working-capital-calculator
+- Free salary slip generator (PF, ESI, professional tax, PDF, saved only on your device): https://bizgenix.ai/tools/salary-slip-generator
+- Free PF and ESI calculator (employee and employer shares, ₹25,000 wage ceiling, runs in the browser): https://bizgenix.ai/tools/pf-esi-calculator
+- Free bank reconciliation statement (match a statement to the books, Excel, runs in the browser): https://bizgenix.ai/tools/bank-reconciliation-statement
+- Free amount in words converter (Indian rupees, lakh and crore, paise, runs in the browser): https://bizgenix.ai/tools/amount-in-words-converter
+- Free GST late fee and interest calculator (section 47 and section 50, runs in the browser): https://bizgenix.ai/tools/gst-late-fee-interest-calculator
+- Free AI prompt generator for owners and CAs (copy a prompt, no model call, runs in the browser): https://bizgenix.ai/tools/ai-prompt-generator
+- Guide, salary slip format: https://bizgenix.ai/guides/salary-slip-format
+- Guide, PF calculation after the ₹25,000 wage ceiling: https://bizgenix.ai/guides/pf-calculation-after-25000-wage-ceiling
+- Guide, professional tax slabs by state: https://bizgenix.ai/guides/professional-tax-slab-by-state
+- Guide, CTC to in-hand salary: https://bizgenix.ai/guides/ctc-to-in-hand-salary
+- Guide, bank reconciliation statement format: https://bizgenix.ai/guides/bank-reconciliation-statement-format
+- Guide, bank reconciliation in TallyPrime: https://bizgenix.ai/guides/bank-reconciliation-in-tallyprime
+- Guide, why the bank balance and the book balance differ: https://bizgenix.ai/guides/why-bank-balance-and-book-balance-differ
+- Guide, month-end close checklist: https://bizgenix.ai/guides/month-end-close-checklist
+- Guide, AI prompts for chartered accountants: https://bizgenix.ai/guides/ai-prompts-for-chartered-accountants
+- Guide, AI for Excel: https://bizgenix.ai/guides/ai-for-excel
+- Guide, amount in words in Excel for Indian rupees: https://bizgenix.ai/guides/amount-in-words-in-excel-indian-rupees
+- Guide, GST late fee and interest: https://bizgenix.ai/guides/gst-late-fee-and-interest-explained
+- Guide, ESI contribution rates and due dates: https://bizgenix.ai/guides/esi-contribution-rates-and-due-dates
 - Guide, GST return due dates FY 2026-27: https://bizgenix.ai/guides/gst-return-due-dates
 - Guide, advance tax due dates: https://bizgenix.ai/guides/advance-tax-due-dates
 - Guide, TDS due dates FY 2026-27: https://bizgenix.ai/guides/tds-due-dates

@@ -57,6 +57,8 @@ export type ServiceContent = {
   press?: boolean;
   /** Optional copy for the enquiry block. Omitted props keep the original wording. */
   enquiry?: { id?: string; title?: string; pitch?: string; prefill?: string; buttonLabel?: string };
+  /** Forest and Fraunces for the free-tool pages. Other pages keep the site palette. */
+  tone?: 'forest';
 };
 
 export default function ServicePage({ content }: { content: ServiceContent }) {
@@ -103,7 +105,12 @@ export default function ServicePage({ content }: { content: ServiceContent }) {
     ],
   };
 
-  return <div className={`${styles.page} ${content.path.startsWith('/tools') ? styles.toolPage : ''}`} id="top">
+  const pageClass = [
+    styles.page,
+    content.path.startsWith('/tools') ? styles.toolPage : '',
+    content.tone === 'forest' ? styles.forest : '',
+  ].filter(Boolean).join(' ');
+  return <div className={pageClass} id="top">
     <a className={styles.skipLink} href="#main-content">Skip to content</a>
     <Navigation activePath={content.path} theme="light" />
     <main id="main-content">

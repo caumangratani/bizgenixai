@@ -1,5 +1,5 @@
-// A4 PDF letterhead. pdf-lib loads only when a download runs.
-// Latin text uses a standard font (Helvetica). Gujarati and Hindi names do not shape in pdf-lib:
+// A4 PDF letterhead. pdf-lib and Inter load only when a download runs.
+// Inter is embedded so the rupee sign draws. Gujarati and Hindi names do not shape in pdf-lib:
 // those documents should use the browser's Print / Save as PDF instead.
 // The "Made with Bizgenix AI" footer is off unless footerBrand is set.
 
@@ -42,10 +42,10 @@ function wrap(text: string, font: Font, size: number, max: number): string[] {
 
 export async function buildLetterPdf(spec: PdfSpec): Promise<Uint8Array> {
   const pdf = await import('pdf-lib');
-  const { PDFDocument, StandardFonts, rgb } = pdf;
+  const { PDFDocument, rgb } = pdf;
+  const { embedInter } = await import('./pdfFonts');
   const doc = await PDFDocument.create();
-  const font = await doc.embedFont(StandardFonts.Helvetica);
-  const bold = await doc.embedFont(StandardFonts.HelveticaBold);
+  const { font, bold } = await embedInter(doc);
   const forest = rgb(30 / 255, 97 / 255, 56 / 255);
   const gold = rgb(200 / 255, 134 / 255, 42 / 255);
   const ink = rgb(0.12, 0.16, 0.15);
