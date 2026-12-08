@@ -1,12 +1,12 @@
 /* Batch A tools. Forest and gold, inside the toolkit's .kit scope. Mobile first at 390px. */
-.kit .ba{color:#1F2A24;font-size:16px;line-height:1.5}
-.kit .ba-privacy{margin:0 0 8px;padding:10px 12px;border-radius:12px;background:#F4F7F5;color:#306E48;font-size:15px}
+.kit .ba{color:#1F2A24;font-size:16px;line-height:1.5;font-family:var(--font-inter),Inter,Arial,sans-serif;font-variant-numeric:tabular-nums}
+.kit .ba-privacy{margin:0 0 8px;padding:10px 12px;border-radius:12px;background:#F4F7F5;color:#306E48;font-size:16px}
 .kit .ba-byline{margin:0 0 14px;font-size:14px;color:#306E48}
 .kit .ba-byline a{color:#1E6138;text-decoration:underline;text-underline-offset:3px}
 .kit .ba-actions{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
 .kit .ba-btn,.kit .ba-ghost,.kit .ba-sample,.kit .ba-chip{
   display:inline-flex;align-items:center;justify-content:center;gap:8px;
-  min-height:44px;padding:10px 14px;border-radius:12px;font-size:15px;font-weight:600;
+  min-height:44px;padding:10px 14px;border-radius:12px;font-size:16px;font-weight:600;
   line-height:1.2;cursor:pointer;text-decoration:none;border:1px solid transparent
 }
 .kit .ba-btn{background:#1E6138;color:#fff}
@@ -16,7 +16,7 @@
 .kit .ba-chip{background:#fff;border-color:#769E85;color:#1F2A24}
 .kit .ba-chip[aria-pressed="true"]{background:#1E6138;border-color:#1E6138;color:#fff}
 .kit .ba-card{border:1px solid #E4E2D8;border-radius:16px;background:#fff;padding:14px;margin:0 0 14px}
-.kit .ba-card h2,.kit .ba-card h3{font-family:Georgia,"Iowan Old Style",Palatino,serif;font-weight:600;letter-spacing:-.02em;color:#1E6138}
+.kit .ba-card h2,.kit .ba-card h3{font-family:var(--font-fraunces),Fraunces,Georgia,"Iowan Old Style",Palatino,serif;font-weight:600;letter-spacing:-.02em;color:#1E6138}
 .kit .ba-card h2{font-size:1.35rem;margin:0 0 8px}
 .kit .ba-card h3{font-size:1.05rem;margin:0 0 6px}
 .kit .ba-grid{display:grid;gap:12px}
@@ -54,6 +54,16 @@
 .kit .ba-enquiry{padding:12px;border-radius:14px;background:#F4F7F5;margin:12px 0}
 .kit .ba-sources{font-size:14px}
 .kit .ba-sources a{color:#1E6138;text-decoration:underline;text-underline-offset:2px}
+.kit .ba a{color:#1E6138;text-underline-offset:3px}
+.kit .ba a.ba-ghost{color:#1F2A24;text-decoration:none}
+.kit .ba a.ba-btn{color:#fff;text-decoration:none}
+.kit .ba-split{display:grid;gap:14px}
+@media(min-width:900px){.kit .ba-split{grid-template-columns:minmax(0,1.05fr) minmax(280px,.95fr);align-items:start}.kit .ba-result{position:sticky;top:12px}}
+.kit .ba-goldline{border-bottom:3px solid #C8862A;display:inline}
+.kit .ba-sticky{display:none}
 @media(max-width:700px){
   .kit .ba-btn,.kit .ba-sample{width:100%}
+  .kit .ba-sticky{position:sticky;bottom:0;z-index:4;display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:12px;padding:10px 12px;background:#fff;border-top:1px solid #E4E2D8}
+  .kit .ba-sticky .ba-btn{width:auto;min-width:44px}
+  .kit .ba-sticky strong{font-variant-numeric:tabular-nums;color:#1E6138}
 }

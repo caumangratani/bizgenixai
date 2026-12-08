@@ -11,6 +11,7 @@ import { misGuides } from './mis';
 import { voiceGuides } from './voice';
 import { gstGuides } from './gst';
 import { tools2026Guides } from './tools-2026-12';
+import { toolsBatchCGuides } from './tools-batch-c';
 
 export type Guide = {
   slug: string;
@@ -736,3 +737,4 @@ guides.push(...misGuides);
 guides.push(...voiceGuides);
 guides.push(...gstGuides);
 guides.push(...tools2026Guides);
+guides.push(...toolsBatchCGuides);

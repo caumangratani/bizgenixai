@@ -91,3 +91,19 @@
 .workshop img{width:100%;height:220px;object-fit:cover;border-radius:10px;margin-bottom:18px}
 .workshopMeta{font:700 12px Arial,sans-serif!important;letter-spacing:.06em;text-transform:uppercase;color:#25663F;margin-bottom:10px!important}
 .workshop a{font-weight:600;text-decoration:underline}
+
+/* Free-tool pages. Forest for text and buttons. Leaf is not used as text. Gold stays in the tool result. */
+.forest{font-family:var(--font-inter),Inter,Arial,sans-serif;font-variant-numeric:tabular-nums}
+.forest h1,.forest h2,.forest h3{font-family:var(--font-fraunces),Fraunces,Georgia,serif;font-weight:600;color:#1E6138;letter-spacing:-.02em}
+.forest .eyebrow,.forest .cardIndex{color:#4C8161;font-size:13px}
+.forest .hero{border-bottom-color:#1E6138}
+.forest .lead,.forest .note,.forest .card p,.forest .steps p,.forest .sectionHead p,.forest .faqList p{font-size:16px;line-height:1.5}
+.forest .primary{background:#1E6138;color:#fff;font-size:16px}
+.forest .primary:hover{background:#306E48;color:#fff}
+.forest .secondary{border-color:#1E6138;color:#1E6138;font-size:16px}
+.forest .card,.forest .proofList li,.forest .stepNumber,.forest .related a{border-color:#769E85}
+.forest .faqList details,.forest .faqList details:last-child{border-color:#769E85}
+.forest .faqList summary{font-size:16px;min-height:44px}
+.forest .faqList summary::after,.forest .proofList a>span:last-child,.forest .related a>span{color:#1E6138}
+.forest .related a{font-size:15px;min-height:44px}
+.forest :is(a,summary):focus-visible{outline-color:#1E6138}

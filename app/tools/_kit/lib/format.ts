@@ -90,31 +90,37 @@ export const today = () => { const d = new Date(); d.setHours(0, 0, 0, 0); retur
 // ---- Amount in words ----
 const ONES = ['', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten', 'Eleven', 'Twelve', 'Thirteen', 'Fourteen', 'Fifteen', 'Sixteen', 'Seventeen', 'Eighteen', 'Nineteen'];
 const TENS = ['', '', 'Twenty', 'Thirty', 'Forty', 'Fifty', 'Sixty', 'Seventy', 'Eighty', 'Ninety'];
-function below100(n: number) { return n < 20 ? ONES[n] : TENS[Math.floor(n / 10)] + (n % 10 ? ' ' + ONES[n % 10] : ''); }
-function below1000(n: number) {
-  const h = Math.floor(n / 100), r = n % 100;
-  return [h ? ONES[h] + ' Hundred' : '', r ? below100(r) : ''].filter(Boolean).join(' ');
+function below100(n: number, cheque = false) {
+  if (n < 20) return ONES[n];
+  const ten = TENS[Math.floor(n / 10)];
+  const one = n % 10 ? ONES[n % 10] : '';
+  if (!one) return ten;
+  return cheque ? `${ten}-${one}` : `${ten} ${one}`;
 }
-function indianWords(n: number): string {
+function below1000(n: number, cheque = false) {
+  const h = Math.floor(n / 100), r = n % 100;
+  return [h ? ONES[h] + ' Hundred' : '', r ? below100(r, cheque) : ''].filter(Boolean).join(' ');
+}
+function indianWords(n: number, cheque = false): string {
   if (n === 0) return 'Zero';
   const parts: string[] = [];
   const crore = Math.floor(n / 1e7); n %= 1e7;
   const lakh = Math.floor(n / 1e5); n %= 1e5;
   const th = Math.floor(n / 1000); n %= 1000;
-  if (crore) parts.push(indianWords(crore) + ' Crore');
-  if (lakh) parts.push(below100(lakh) + ' Lakh');
-  if (th) parts.push(below100(th) + ' Thousand');
-  if (n) parts.push(below1000(n));
+  if (crore) parts.push(indianWords(crore, cheque) + ' Crore');
+  if (lakh) parts.push(below100(lakh, cheque) + ' Lakh');
+  if (th) parts.push(below100(th, cheque) + ' Thousand');
+  if (n) parts.push(below1000(n, cheque));
   return parts.join(' ');
 }
-function intlWords(n: number): string {
+function intlWords(n: number, cheque = false): string {
   if (n === 0) return 'Zero';
   const units = ['', ' Thousand', ' Million', ' Billion'];
   const parts: string[] = [];
   let i = 0;
   while (n > 0 && i < units.length) {
     const chunk = n % 1000;
-    if (chunk) parts.unshift(below1000(chunk) + units[i]);
+    if (chunk) parts.unshift(below1000(chunk, cheque) + units[i]);
     n = Math.floor(n / 1000); i++;
   }
   return parts.join(' ');
@@ -123,10 +129,22 @@ const CUR_WORDS: Record<CurrencyCode, [string, string]> = {
   INR: ['Rupees', 'Paise'], USD: ['US Dollars', 'Cents'], EUR: ['Euros', 'Cents'], GBP: ['Pounds', 'Pence'],
   AED: ['Dirhams', 'Fils'], SGD: ['Singapore Dollars', 'Cents'], AUD: ['Australian Dollars', 'Cents'],
 };
-export function amountInWords(amount: number, c: CurrencyCode): string {
-  const whole = Math.floor(Math.abs(amount) + 1e-9);
-  const frac = Math.round((Math.abs(amount) - whole) * 100);
-  const w = c === 'INR' ? indianWords(whole) : intlWords(whole);
+export type AmountWordsOptions = {
+  /** Indian lakh/crore, or thousand/million. Defaults to Indian for INR. */
+  system?: 'indian' | 'international';
+  /** Hyphenate compound numbers, the cheque style: Thirty-Two. */
+  cheque?: boolean;
+};
+
+export function amountInWords(amount: number, c: CurrencyCode, options?: AmountWordsOptions): string {
+  const cheque = options?.cheque ?? false;
+  const system = options?.system ?? (c === 'INR' ? 'indian' : 'international');
+  const abs = Math.abs(amount);
+  let whole = Math.floor(abs + 1e-9);
+  let frac = Math.round((abs - whole) * 100);
+  if (frac === 100) { whole += 1; frac = 0; }
+  const w = system === 'indian' ? indianWords(whole, cheque) : intlWords(whole, cheque);
   const [main, sub] = CUR_WORDS[c];
-  return `${main} ${w}${frac ? ` and ${below100(frac)} ${sub}` : ''} Only`;
+  const sign = amount < 0 ? 'Minus ' : '';
+  return `${sign}${main} ${w}${frac ? ` and ${below100(frac, cheque)} ${sub}` : ''} Only`;
 }
