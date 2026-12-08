@@ -1,3 +1,11 @@
+# 8 December 2026: titles and descriptions no longer cut mid-phrase
+
+- `fitTitle` drops a whole trailing ` | `, ` — ` or ` - ` segment before it cuts a word, and it will not end on a dangling word or a bare `Dr.`. A title may be 61–65 characters only when a shorter cut would drop Bizgenix AI or Dr. CA Umang Ratani.
+- `fitDescription` treats `Dr.`, `CA.`, `e.g.`, `i.e.`, `Pvt.` and `Ltd.` as abbreviations, not sentence ends. Otherwise it stops on a real sentence, or on a word boundary with the dangling words removed and a full stop.
+- Pages whose fitted text was still a broken phrase now have a hand-written title or description in `app/meta-overrides.ts`. Scale With AI edition descriptions name Dr. CA Umang Ratani in full. The virtual-cfo guide’s new title and description do not use the phrase “Virtual CFO”; Growth Intelligence is described as a virtual CVO.
+- The `/tools` hub shows the same byline as the tool pages: Built by Dr. CA Umang Ratani, Founder, Bizgenix AI.
+- `scripts/test-seo-render.mjs` reads every sitemap URL’s rendered title and description. The list is in `reports/titles-descriptions.tsv`.
+
 # 8 December 2026: titles, answer-first openers, guide links and tool bylines
 
 Briefs B1, B2 and B3 (7 Dec), plus click-through rewrites for the image-upscale playbook and the MIS report in Tally.

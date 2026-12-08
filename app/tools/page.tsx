@@ -53,6 +53,7 @@ export default function ToolsPage() {
           <p className={styles.eyebrow}>Free tools</p>
           <h1>Free tools for business owners.</h1>
           <p className={styles.lead}>Short scorecards and calculators from Bizgenix AI that show where time and money are stuck in your business. They are free, need no sign-up, and run in your browser. We do not store or send your answers.</p>
+          <p className={styles.byline}>Built by <a href="https://www.umangratani.com">Dr. CA Umang Ratani</a>, Founder, Bizgenix AI</p>
         </div>
       </header>
       <section className={styles.section} aria-label="Tools">
