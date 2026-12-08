@@ -3,6 +3,7 @@ import { amountInWords } from '../format';
 import type { Firm } from '../company';
 import { stateName } from '../gst';
 import { upiPayUrl, upiQrPng } from '../qr';
+import { embedInter } from '../pdfFonts';
 import { formatMoney, type Draft } from './draft';
 import type { DocTotals } from './types';
 
@@ -50,10 +51,11 @@ export async function rasterLogo(dataUrl: string): Promise<{ bytes: Uint8Array; 
 
 export async function buildInvoicePdf(draft: Draft, firm: Firm, totals: DocTotals): Promise<Uint8Array> {
   const pdf = await import('pdf-lib');
-  const { PDFDocument, StandardFonts, rgb } = pdf;
+  const { PDFDocument, rgb } = pdf;
   const doc = await PDFDocument.create();
-  const font = await doc.embedFont(StandardFonts.Helvetica);
-  const bold = await doc.embedFont(StandardFonts.HelveticaBold);
+  const embedded = await embedInter(doc);
+  const font = embedded.font;
+  const bold = embedded.bold;
   const accent = hex(draft.accent);
   const forest = rgb(accent.r, accent.g, accent.b);
   const ink = rgb(0.12, 0.16, 0.15);
@@ -62,7 +64,7 @@ export async function buildInvoicePdf(draft: Draft, firm: Firm, totals: DocTotal
   const paper = draft.paper === 'a5' ? ([419.53, 595.28] as [number, number]) : ([595.28, 841.89] as [number, number]);
   const [W, H] = paper;
   const M = draft.paper === 'a5' ? 28 : 36;
-  const body = draft.paper === 'a5' ? 9.5 : 10;
+  const body = 10.5;
 
   const logo = await rasterLogo(firm.logo);
   const signature = await rasterLogo(firm.signature);

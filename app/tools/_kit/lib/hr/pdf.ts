@@ -2,14 +2,16 @@ import type { Firm } from '../company';
 import type { LetterFields } from './letters';
 import { renderLetter } from './letters';
 import { rasterLogo } from '../invoice/pdf';
+import { embedInter } from '../pdfFonts';
 
 export async function buildLetterPdf(fields: LetterFields, firm: Firm): Promise<Uint8Array> {
   const pdf = await import('pdf-lib');
-  const { PDFDocument, StandardFonts, rgb } = pdf;
+  const { PDFDocument, rgb } = pdf;
   const { blocks, title } = renderLetter(fields);
   const doc = await PDFDocument.create();
-  const font = await doc.embedFont(StandardFonts.Helvetica);
-  const bold = await doc.embedFont(StandardFonts.HelveticaBold);
+  const embedded = await embedInter(doc);
+  const font = embedded.font;
+  const bold = embedded.bold;
   const forest = rgb(30 / 255, 97 / 255, 56 / 255);
   const gold = rgb(200 / 255, 134 / 255, 42 / 255);
   const ink = rgb(0.12, 0.16, 0.15);
