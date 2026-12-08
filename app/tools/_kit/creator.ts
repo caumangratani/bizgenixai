@@ -1,18 +1,5 @@
 import { SITE_URL } from '../../seo';
 
-/** Person creator for a tool page. honorificPrefix is "Dr. CA"; worksFor Bizgenix AI. */
-export function toolCreatorNode(path: string) {
-  return {
-    '@type': 'Person',
-    '@id': `${SITE_URL}${path}#creator`,
-    name: 'Umang Ratani',
-    honorificPrefix: 'Dr. CA',
-    url: 'https://www.umangratani.com/',
-    jobTitle: 'Founder, Bizgenix AI',
-    worksFor: { '@type': 'Organization', name: 'Bizgenix AI', '@id': `${SITE_URL}/#organization` },
-  };
-}
-
 export function toolAppNode(opts: {
   path: string;
   name: string;

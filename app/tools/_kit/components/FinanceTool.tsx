@@ -9,7 +9,7 @@ import { buildXlsx } from '../lib/gstreco/xlsx';
 import { PromptPack } from './PromptPack';
 import { ResultEnquiry } from './ResultEnquiry';
 import { RulesChecked } from './RulesChecked';
-import { PRIVACY, ToolByline } from './ToolByline';
+import { PRIVACY } from './ToolByline';
 
 const CHECKED = '2026-12-08';
 const moneyKeys: (keyof Figures)[] = [
@@ -177,7 +177,6 @@ export default function FinanceTool({ mode }: { mode: 'ratios' | 'working-capita
   return (
     <div className="ba">
       <p className="ba-privacy">{PRIVACY}</p>
-      <ToolByline />
       <div className="ba-actions">
         <button type="button" className="ba-sample" onClick={loadSample}>Load Shree Fasteners (sample)</button>
         <button type="button" className="ba-ghost" onClick={clearAll}>Clear saved details</button>

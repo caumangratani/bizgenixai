@@ -5,7 +5,7 @@ import { gaEvent } from '../../Analytics';
 import { PromptPack } from '../_kit/components/PromptPack';
 import { ResultEnquiry } from '../_kit/components/ResultEnquiry';
 import { RulesChecked } from '../_kit/components/RulesChecked';
-import { PRIVACY, ToolByline } from '../_kit/components/ToolByline';
+import { PRIVACY } from '../_kit/components/ToolByline';
 import { downloadBytes, downloadText } from '../_kit/lib/download';
 import { parseAmount, parseDate } from '../_kit/lib/format';
 import { formatLong } from '../_kit/lib/isoDate';
@@ -237,7 +237,6 @@ export default function TdsCalculator() {
   return (
     <div className="ba">
       <p className="ba-privacy">{PRIVACY}</p>
-      <ToolByline />
       <div className="ba-actions">
         <button type="button" className="ba-sample" onClick={loadSample}>Load a sample bill</button>
         <button type="button" className="ba-ghost" onClick={loadBulkSample}>Load a sample vendor sheet</button>

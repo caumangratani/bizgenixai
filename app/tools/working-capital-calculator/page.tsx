@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { pageMeta } from '../../seo';
 import ServicePage, { type ServiceContent } from '../../services/ServicePage';
-import { toolAppNode, toolCreatorNode } from '../_kit/creator';
+import { toolAppNode } from '../_kit/creator';
 import Tool from './Tool';
 
 const path = '/tools/working-capital-calculator';
@@ -64,7 +64,6 @@ const content: ServiceContent = {
     { label: 'Monthly MIS report format', href: '/guides/monthly-mis-report-format' },
   ],
   extraJsonLd: [
-    toolCreatorNode(path),
     toolAppNode({
       path, name: 'Working capital calculator', description,
       applicationCategory: 'FinanceApplication',

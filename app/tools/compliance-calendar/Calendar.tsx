@@ -5,7 +5,7 @@ import { gaEvent } from '../../Analytics';
 import { PromptPack } from '../_kit/components/PromptPack';
 import { ResultEnquiry } from '../_kit/components/ResultEnquiry';
 import { RulesChecked } from '../_kit/components/RulesChecked';
-import { PRIVACY, ToolByline } from '../_kit/components/ToolByline';
+import { PRIVACY } from '../_kit/components/ToolByline';
 import { buildCalendar, maharashtraNote, nextDays, thisWeekSummary } from '../_kit/lib/calendar/engine';
 import { occurrencesToIcs, occurrencesWorkbook } from '../_kit/lib/calendar/exportCalendar';
 import { CALENDAR_NOTICES } from '../_kit/lib/calendar/overrides';
@@ -150,7 +150,6 @@ export default function Calendar() {
   return (
     <div className="ba" data-clarity-mask="true">
       <p className="ba-privacy">{PRIVACY}</p>
-      <ToolByline />
       <div className="ba-actions">
         <button type="button" className="ba-sample" onClick={loadSample}>Load a sample company</button>
         <button type="button" className="ba-ghost" onClick={() => { void clearSaved(); }}>Clear saved details</button>
