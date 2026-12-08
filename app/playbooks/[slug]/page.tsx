@@ -15,7 +15,7 @@ import GuideByline, { PrintCover } from '../../GuideByline';
 import GatedDownload from '../../GatedDownload';
 import ClusterFrame from '../../guides/ClusterFrame';
 import WaveVisuals from '../../guides/WaveVisuals';
-import { guidePdfPath, wave2Slugs } from '../../guides/cluster';
+import { guidePdfPath, visualSlugs } from '../../guides/cluster';
 import { playbooks } from '../content';
 
 // Only the playbooks in playbooks.json exist; anything else is a real 404.
@@ -53,7 +53,7 @@ export default async function PlaybookPage({ params }: { params: Promise<{ slug:
   const url = `${SITE_URL}/playbooks/${playbook.slug}`;
   const others = [...playbooks.filter(item => item.slug !== playbook.slug && item.topic === playbook.topic), ...playbooks.filter(item => item.topic !== playbook.topic)].slice(0, 6);
   const cluster = playbook.fromReel === false;
-  const premium = wave2Slugs.has(playbook.slug);
+  const premium = visualSlugs.has(playbook.slug);
   const jsonLd = {
     '@context': 'https://schema.org',
     '@graph': [

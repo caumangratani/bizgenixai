@@ -15,7 +15,7 @@ import GuideByline, { PrintCover } from '../../GuideByline';
 import GatedDownload from '../../GatedDownload';
 import ClusterFrame from '../ClusterFrame';
 import WaveVisuals from '../WaveVisuals';
-import { guidePdfPath, wave2Slugs } from '../cluster';
+import { guidePdfPath, visualSlugs } from '../cluster';
 import { guides } from '../content';
 
 // Only the guides listed in content.ts exist; anything else is a real 404.
@@ -36,7 +36,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
   const url = `${SITE_URL}/guides/${guide.slug}`;
   const others = guides.filter(item => item.slug !== guide.slug);
   const cluster = guide.byline === 'founder-team';
-  const premium = wave2Slugs.has(guide.slug);
+  const premium = visualSlugs.has(guide.slug);
   const jsonLd = {
     '@context': 'https://schema.org',
     '@graph': [

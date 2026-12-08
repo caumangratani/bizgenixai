@@ -11,6 +11,7 @@ import HtmlWithCopy from '../../HtmlWithCopy';
 import GuideByline, { PrintCover } from '../../GuideByline';
 import GatedDownload from '../../GatedDownload';
 import ClusterFrame from '../../guides/ClusterFrame';
+import WaveVisuals from '../../guides/WaveVisuals';
 import { formatPublishDate } from '../../blog/newsletter';
 import { resources, resourceBySlug } from '../content';
 
@@ -66,6 +67,7 @@ export default async function ResourcePage({ params }: { params: Promise<{ slug:
           <GuideByline />
           {r.checked && <p className={styles.byline}>Checked <time dateTime={r.checked}>{formatPublishDate(r.checked)}</time></p>}
           <p className={styles.lead}>{r.summary}</p>
+          <WaveVisuals slug={r.slug} part="flow" />
         </div></ClusterFrame> : <>
           <p className={styles.eyebrow}>{r.kind} · {r.pages} {excel ? 'sheets' : 'pages'} · {excel ? 'Excel' : 'PDF'}, {r.sizeMb < 1 ? 'under 1' : `about ${Math.round(r.sizeMb)}`} MB</p>
           <h1>{r.h1}</h1>
