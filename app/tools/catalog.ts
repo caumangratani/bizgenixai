@@ -26,10 +26,17 @@ const groups: ToolGroup[] = [
   { id: 'ai-tools', title: 'AI tools that do the job', tools: [] },
   { id: 'money', title: 'Money and collections', tools: [
     { name: 'Where Is My Money Stuck?', time: 'Five numbers from Tally', text: 'See your debtor days, stock days, creditor days and cash cycle, the money locked in your business, and what collecting 15 days faster would free.', href: '/tools/where-is-my-money-stuck' },
+    { name: 'Ratio analysis calculator', time: 'One balance sheet', text: 'Every key ratio from one balance sheet and profit and loss, with the formula, the numbers used, and the Schedule III note where a ratio moves by more than 25%.', href: '/tools/ratio-analysis-calculator' },
+    { name: 'Working capital calculator', time: 'The bank’s three methods', text: 'Net working capital, the cash cycle, the turnover method for smaller limits, MPBF and drawing power. Margins stay editable.', href: '/tools/working-capital-calculator' },
   ] },
   { id: 'gst', title: 'GST tools', tools: [
     { name: 'GST Reconciliation Tool', time: 'Two files, two minutes', text: 'Match your GSTR-2B with your Tally purchase register. See what matches, what is missing on either side, wrong GSTINs, duplicates and the ITC at risk, then download an Excel report.', href: '/tools/gst-reconciliation' },
   ] },
+  { id: 'tax-compliance', title: 'Tax and compliance', tools: [
+    { name: 'Compliance calendar', time: 'Five questions', text: 'Only the GST, TDS, advance tax, PF, ESIC and professional tax dates that apply to you, with a phone calendar download and reminders.', href: '/tools/compliance-calendar' },
+    { name: 'TDS calculator', time: 'One bill or a vendor sheet', text: 'Section, rate, threshold, amount, deposit due date and interest under the Income-tax Act 2025, with the old section numbers beside them.', href: '/tools/tds-calculator' },
+  ] },
+  { id: 'payroll-hr', title: 'Payroll and HR', tools: [] },
   { id: 'decide', title: 'Decide before you spend', tools: [] },
   { id: 'library', title: 'AI jobs, templates and prompts', tools: [] },
 ];
