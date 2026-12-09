@@ -532,6 +532,7 @@ export const guides: Guide[] = [
 <p>The full pack, page by page, with a filled sample and a free Excel template, is in our <a href="/guides/monthly-mis-report-format">monthly MIS report format</a>. <a href="/resources/monthly-mis-report-format-excel">Download the Excel file</a> from that page.</p>
 <h2>Free tools that use the same Tally numbers</h2>
 <ul>
+<li><a href="/tools/monthly-mis-builder">Monthly MIS builder</a>, a one-page MIS from the month’s Tally numbers, as Excel or PDF.</li>
 <li><a href="/tools/ratio-analysis-calculator">Ratio analysis calculator with formulas</a></li>
 <li><a href="/tools/working-capital-calculator">Working capital calculator</a></li>
 <li><a href="/tools/compliance-calendar">Compliance calendar for GST, TDS and advance tax</a></li>

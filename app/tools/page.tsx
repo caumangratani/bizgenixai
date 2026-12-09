@@ -12,8 +12,8 @@ const display = Fraunces({ subsets: ['latin'], weight: '600', display: 'swap', v
 const sans = Inter({ subsets: ['latin'], weight: ['400', '500', '600'], display: 'swap', variable: '--hub-sans' });
 
 const path = '/tools';
-const title = 'Free GST, TDS and Business Tools for Indian Owners';
-const description = 'Free tools for Indian business owners and CAs: GST and TDS calculators, compliance calendar, ratio analysis and more. No sign-up, no login.';
+const title = 'Free AI and Business Tools for Indian Owners';
+const description = 'Free AI and business tools for Indian owners: AI readiness check, WhatsApp link generator, monthly MIS builder, finance analysis, GST and TDS calculators.';
 
 export const metadata: Metadata = pageMeta({ title, description, path });
 
@@ -39,8 +39,8 @@ export default function ToolsPage() {
       <header className={styles.hero}>
         <div className={styles.wrap}>
           <p className={styles.eyebrow}>Free tools</p>
-          <h1>Free tools for Indian business owners.</h1>
-          <p className={styles.lead}>GST and TDS calculators, a compliance calendar, finance analysis and AI checks. Each one runs in your browser.</p>
+          <h1>Free AI and business tools for Indian owners.</h1>
+          <p className={styles.lead}>AI checks, a WhatsApp link generator, a monthly MIS builder, finance analysis, and GST and TDS calculators. Each one runs in your browser. Nothing you type is uploaded.</p>
           <p className={styles.freeLine}>Free, no sign-up.</p>
           <p className={styles.byline}>Built by <a href="https://www.umangratani.com">Dr. CA Umang Ratani</a>, Founder, Bizgenix AI</p>
         </div>

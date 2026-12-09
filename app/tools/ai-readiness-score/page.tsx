@@ -6,8 +6,8 @@ import Scorecard from './Scorecard';
 // Free tool (Claude, release 11, 6 Dec 2026). Eight checks we apply before scoping an AI project. Runs in the browser;
 // nothing is sent. No client results are claimed.
 
-const title = 'AI Readiness Score: Is Your Business Ready for AI?';
-const description = 'A free 5-minute AI readiness assessment for Indian business owners. Score eight checks from 0 to 2: problem, process, data, owner, team, rules, measurement and budget.';
+const title = 'AI Readiness Assessment: Free 5-Minute Score';
+const description = 'A free 5-minute AI readiness assessment for Indian owners. Score eight items: problem, process, data, owner, team, rules, measurement and budget.';
 
 export const metadata: Metadata = pageMeta({ title, description, path: '/tools/ai-readiness-score' });
 
@@ -18,7 +18,7 @@ const content: ServiceContent = {
   serviceType: 'AI readiness assessment',
   contactHref: '/contact?intent=custom#contact-form',
   secondaryCta: { label: 'Try the 5-leak score', href: '/tools/five-leak-score' },
-  h1: 'AI readiness score: is your business ready for AI?',
+  h1: 'AI readiness assessment: is your business ready for AI?',
   lead: 'A business is ready for AI when it has one clear problem, a written process, data in one place and a person to own the project. This free AI readiness assessment, with no sign-up, checks those four and four more. Score each of the eight checks from 0 to 2. It takes about 5 minutes.',
   primaryCta: 'Talk to us about your score',
   tool: <Scorecard />,
