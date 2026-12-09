@@ -22,14 +22,16 @@ const jsonLd = {
   '@graph': [
     {
       '@type': 'SoftwareApplication',
+      '@id': `${SITE_URL}/products/growth-intelligence#software`,
       name: 'Growth Intelligence',
       alternateName: 'GI by Bizgenix AI',
       applicationCategory: 'BusinessApplication',
       operatingSystem: 'Web',
       description,
-      url: `${SITE_URL}/products/growth-intelligence`,
+      url: 'https://gi.bizgenix.ai/',
       sameAs: ['https://gi.bizgenix.ai/', 'https://www.g2.com/products/bizgenix-ai-growth-intelligence/reviews'],
       publisher: { '@id': `${SITE_URL}/#organization` },
+      creator: { '@id': `${SITE_URL}/#founder` },
     },
     {
       '@type': 'FAQPage',

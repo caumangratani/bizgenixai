@@ -122,6 +122,9 @@ export const resources: Resource[] = [
       { label: 'Photo and image prompt library', href: '/playbooks/chatgpt-photo-editing-prompts' },
       { label: 'Connect Tally to AI', href: '/guides/connect-tally-to-ai-mcp' },
       { label: 'Claude prompt shortcuts', href: '/playbooks/claude-prompt-shortcuts' },
+      { label: 'corporate AI training for your team', href: '/corporate-ai-training' },
+      { label: 'AI trainer in India', href: '/ai-trainer-india' },
+      { label: 'free AI readiness score', href: '/tools/ai-readiness-score' },
     ],
   },
   {
@@ -262,7 +265,7 @@ export const resources: Resource[] = [
       ['Can I use it in Google Sheets?', 'Yes. Upload the file to Google Drive and open it with Google Sheets. The formulas are simple sums, differences and percentages, so they work the same way.'],
       ['Can I change the pages?', 'Yes. Add or rename expense heads, customers and stock categories. Keep the nine pages in the same order every month so that the reader knows where to look.'],
     ],
-    related: [{ label: 'Monthly MIS report format, explained page by page', href: '/guides/monthly-mis-report-format' }, { label: 'MIS report in Tally', href: '/guides/mis-report-in-tally' }, { label: 'Which reports to prepare every month in Tally', href: '/guides/monthly-reports-in-tally' }, { label: 'Growth Intelligence for Tally', href: '/products/growth-intelligence' }],
+    related: [{ label: 'Monthly MIS report format, explained page by page', href: '/guides/monthly-mis-report-format' }, { label: 'MIS report in Tally', href: '/guides/mis-report-in-tally' }, { label: 'Which reports to prepare every month in Tally', href: '/guides/monthly-reports-in-tally' }, { label: 'Growth Intelligence for Tally', href: '/products/growth-intelligence' }, { label: 'types of MIS reports', href: '/guides/types-of-mis-reports' }],
   },
 ];
 

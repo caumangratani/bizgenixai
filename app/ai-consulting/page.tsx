@@ -52,6 +52,12 @@ const content: ServiceContent = {
     { q: 'Do you work with businesses outside Ahmedabad?', a: 'Yes. Our office is in Ahmedabad and we work with businesses across India, in person and remotely.' },
     { q: 'Can you train our team as part of the engagement?', a: 'Yes. Corporate AI workshops and the Scale With AI programme run alongside consulting when the team needs them.' },
   ],
+  guides: { links: [
+    { label: 'Hiring an AI development company in India', href: '/guides/hire-ai-development-company-india' },
+    { label: 'What drives the cost of an AI automation or agent', href: '/guides/cost-to-build-ai-automation-or-agent' },
+    { label: 'How to evaluate an AI automation pilot', href: '/guides/evaluate-ai-automation-pilot' },
+    { label: '5-leak score: where a business loses time and money', href: '/tools/five-leak-score' },
+  ] },
   related: [
     { label: 'Guide: AI product or custom solution?', href: '/blog/custom-ai-vs-ready-made-software' },
     { label: 'AI automation', href: '/ai-automation' },

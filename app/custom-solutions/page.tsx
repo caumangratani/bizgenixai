@@ -91,6 +91,20 @@ export default function CustomSolutionsPage() {
           </div>
         </div>
       </section>
+      <section className={styles.capabilities} aria-labelledby="guides-title">
+        <div className={styles.container}>
+          <h2 id="guides-title">Read before you decide</h2>
+          <ul style={{ listStyle: 'none', margin: '18px 0 0', padding: 0, display: 'grid', gap: 10, gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))' }}>
+            {[
+              ['How to choose an AI consultant in India', '/guides/how-to-choose-an-ai-consultant-india'],
+              ['Hiring an AI development company in India', '/guides/hire-ai-development-company-india'],
+              ['What drives the cost of an AI automation or agent', '/guides/cost-to-build-ai-automation-or-agent'],
+              ['How to evaluate an AI automation pilot', '/guides/evaluate-ai-automation-pilot'],
+              ['Tally, finance and AI guides (custom MIS and dashboards)', '/tally'],
+            ].map(([label, href]) => <li key={href}><Link href={href} style={{ display: 'flex', alignItems: 'center', minHeight: 44, padding: '10px 16px', border: '1px solid #1E6138', borderRadius: 12, color: '#1E6138', fontWeight: 600, fontSize: 16, lineHeight: 1.4 }}>{label}</Link></li>)}
+          </ul>
+        </div>
+      </section>
       <ProductDifference />
       <ContactSection homeHref="/" />
     </main>

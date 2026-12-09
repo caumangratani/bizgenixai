@@ -18,6 +18,7 @@ const content: ServiceContent = {
   areaServedCity: 'Ahmedabad',
   h1: 'An AI trainer in Ahmedabad who teaches business owners on their own work.',
   lead: 'Dr. CA Umang Ratani is a Chartered Accountant and the founder of Bizgenix AI in Ahmedabad. He has trained 2,100+ people on AI physically in the last two years, through the Scale With AI workshops in Ahmedabad, Surat, Mumbai and Vadodara and through in-house training for companies and associations. Sessions are hands-on, with laptops open, in Hindi, Gujarati or English.',
+  note: <a href="https://www.umangratani.com/" style={{ color: '#1E6138', display: 'inline-flex', alignItems: 'center', minHeight: 44 }}>Dr. CA Umang Ratani, AI trainer and speaker</a>,
   primaryCta: 'Ask about training for your team',
   photo: { src: '/people/umang-ratani-teaching-ahmedabad-2026.jpg', alt: 'Dr. CA Umang Ratani teaching at the Scale With AI workshop in Ahmedabad, 31 October 2026', caption: 'Scale With AI, Hyatt Ahmedabad, 31 October 2026.', width: 1600, height: 1066 },
   whatTitle: 'Three ways to learn with him.',
@@ -66,6 +67,11 @@ const content: ServiceContent = {
     { q: 'Do participants need a technical background?', a: 'No. The training is for owners, managers and staff who use a phone and a laptop. Nobody needs to know coding.' },
     { q: 'Can I watch a session before booking?', a: 'Yes. The video library on this site has recorded lessons from live sessions, each with a written summary and chapters.' },
   ],
+  guides: { links: [
+    { label: 'One-day AI workshop for business owners', href: '/guides/one-day-ai-workshop-for-business-owners' },
+    { label: 'Corporate AI training: a buyer checklist', href: '/guides/evaluate-corporate-ai-training' },
+    { label: 'How to choose an AI course in India', href: '/guides/how-to-choose-an-ai-course-india' },
+  ] },
   related: [
     { label: 'AI trainer in India: training for teams in any city', href: '/ai-trainer-india' },
     { label: 'Corporate AI training', href: '/corporate-ai-training' },

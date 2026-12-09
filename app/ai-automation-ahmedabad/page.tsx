@@ -62,6 +62,12 @@ const content: ServiceContent = {
     { q: 'Will AI send messages to customers without anyone checking?', a: 'Only where you decide it should. Anything that quotes a price, or reaches a customer, a bank or your accounts, gets a human approval unless you set a rule that allows it.' },
     { q: 'Not sure where to start?', a: 'Take the free AI readiness score or the 5-leak score. Both take a few minutes and point to the first workflow to fix.' },
   ],
+  guides: { links: [
+    { label: 'WhatsApp automation for business: what you can automate', href: '/guides/whatsapp-automation-for-business' },
+    { label: 'How to evaluate an AI automation pilot', href: '/guides/evaluate-ai-automation-pilot' },
+    { label: 'What drives the cost of an AI automation or agent', href: '/guides/cost-to-build-ai-automation-or-agent' },
+    { label: 'AI agent development', href: '/ai-agent-development' },
+  ] },
   related: [
     { label: 'AI automation (India)', href: '/ai-automation' },
     { label: 'AI consultant in Ahmedabad', href: '/ai-consultant-ahmedabad' },

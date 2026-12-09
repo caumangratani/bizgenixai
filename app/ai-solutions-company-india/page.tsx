@@ -62,7 +62,14 @@ const content: ServiceContent = {
     { q: 'Where is Bizgenix AI based?', a: 'The office is on Science City Road, Sola, Ahmedabad, Gujarat. The team works with businesses across India, in person and remotely.' },
     { q: 'Do you work in Hindi and Gujarati?', a: 'Yes. Training is delivered in English, Hindi or Gujarati, and the AI Voice Agent speaks all three with customers.' },
   ],
+  guides: { links: [
+    { label: 'How to choose an AI consultant in India', href: '/guides/how-to-choose-an-ai-consultant-india' },
+    { label: 'Hiring an AI development company in India', href: '/guides/hire-ai-development-company-india' },
+    { label: 'AI product or custom solution: how a business chooses', href: '/blog/custom-ai-vs-ready-made-software' },
+    { label: 'Custom AI for businesses outside India', href: '/global' },
+  ] },
   related: [
+    { label: 'Bizgenix AI company profile (PDF)', href: '/resources/bizgenix-ai-company-profile' },
     { label: 'AI products', href: '/products' },
     { label: 'Custom AI solutions', href: '/custom-solutions' },
     { label: 'AI consulting', href: '/ai-consulting' },

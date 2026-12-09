@@ -98,6 +98,15 @@ try {
       const bannedFinanceTitle = ['Virtual', 'CFO'].join(' ');
       if (path === '/guides/outsourced-finance-lead' && new RegExp(bannedFinanceTitle, 'i').test(`${title} ${description}`)) found.push('uses the banned finance-lead title');
       if (path === '/tools' && (!html.includes('Built by') || !html.includes('Founder, Bizgenix AI'))) found.push('tools hub is missing the byline');
+      if (path.startsWith('/guides/') && path.split('/').length === 3) {
+        const steps = html.match(/aria-labelledby="next-steps-title"[\s\S]*?<\/section>/);
+        const stepLinks = steps ? [...steps[0].matchAll(/<a\s/g)].length : 0;
+        if (stepLinks !== 3) found.push(`next steps ${stepLinks}`);
+        const more = html.match(/aria-labelledby="more-guides-title"[\s\S]*?<\/section>/);
+        const cards = more ? [...more[0].matchAll(/<h3><a\s/g)].length : 0;
+        if (cards > 8) found.push(`related cards ${cards}`);
+      }
+      if (path === '/' && !html.includes('gi.bizgenix.ai')) found.push('footer missing gi.bizgenix.ai');
       if (found.length) failures.push(`${path}: ${found.join('; ')} | ${title} | ${description}`);
       rows.push({ path, title, description });
     }

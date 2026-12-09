@@ -1,6 +1,6 @@
 // Articles from Bizgenix AI and linked editions of The CEO's Playbook.
 // Generated from the article library; edit the source text, not this file.
-export type Article = { slug: string; title: string; h1: string; description: string; date: string; modified?: string; tags: string[]; originalHeadline: string; cover: string | null; linkedinSlug: string | null; words: number; minutes: number; html: string };
+export type Article = { slug: string; title: string; h1: string; description: string; date: string; modified?: string; tags: string[]; originalHeadline: string; cover: string | null; linkedinSlug: string | null; words: number; minutes: number; html: string; originalOnPersonSite?: string };
 
 export const articles: Article[] = [
 {
@@ -22,6 +22,7 @@ export const articles: Article[] = [
 },
   {
     "slug": "ai-employee-vs-chatbot-indian-business",
+    "originalOnPersonSite": "ai-employee-vs-chatbot-indian-business",
     "title": "AI Employee vs Chatbot: A Practical Framework for Indian Businesses",
     "h1": "AI Employee vs Chatbot: A Practical Framework for Indian Businesses",
     "description": "Understand the difference between conversation, context-aware assistance and controlled AI workflows, with prerequisites for a supervised business pilot.",
@@ -41,6 +42,7 @@ export const articles: Article[] = [
   },
   {
     "slug": "ai-contract-audit-find-hidden-money",
+    "originalOnPersonSite": "ai-contract-audit-find-hidden-money",
     "title": "AI Contract Review: Find Questions Worth Investigating",
     "h1": "AI Contract Review: Find Questions Worth Investigating",
     "description": "Contract files hold renewal dates, prices and duties worth a look. AI can organise the review. An extracted figure is a question, not money recovered.",
@@ -60,6 +62,7 @@ export const articles: Article[] = [
   },
   {
     "slug": "what-ai-can-and-cannot-do-4r-framework",
+    "originalOnPersonSite": "what-ai-can-and-cannot-do-4r-framework",
     "title": "The 4-R Framework: Choosing Useful AI Tasks",
     "h1": "The 4-R Framework: Choosing Useful AI Tasks",
     "description": "Start an AI project from the work you want done. The same tool can draft well in one process and answer badly in another. A frame for choosing the task.",
@@ -79,6 +82,7 @@ export const articles: Article[] = [
   },
   {
     "slug": "hire-or-automate-5v-test",
+    "originalOnPersonSite": "hire-or-automate-5v-test",
     "title": "Hire or Automate? A 5-V Planning Checklist",
     "h1": "Hire or Automate? A 5-V Planning Checklist",
     "description": "When workload rises, name the tasks that grew before you hire or automate. One job title can mix routine work, exceptions, relationships and judgement.",
@@ -98,6 +102,7 @@ export const articles: Article[] = [
   },
   {
     "slug": "will-ai-replace-my-team",
+    "originalOnPersonSite": "will-ai-replace-my-team",
     "title": "Talking to Your Team About AI: Three Useful Conversations",
     "h1": "Talking to Your Team About AI: Three Useful Conversations",
     "description": "An AI rollout raises questions of role, workload, monitoring and future. Start from the decisions already made, and say plainly what is still undecided.",
@@ -117,6 +122,7 @@ export const articles: Article[] = [
   },
   {
     "slug": "ai-compounding-advantage-indian-business",
+    "originalOnPersonSite": "ai-compounding-advantage-indian-business",
     "title": "Building AI Capability Through Repeated Improvement",
     "h1": "Building AI Capability Through Repeated Improvement",
     "description": "A workflow improves as source data, instructions, checks and routines improve. That takes repeated work. It is not a head start you can bank on its own.",
@@ -136,6 +142,7 @@ export const articles: Article[] = [
   },
   {
     "slug": "90-day-ai-implementation-plan",
+    "originalOnPersonSite": "90-day-ai-implementation-plan",
     "title": "A 90-Day AI Implementation Plan: Proof, System and Handover",
     "h1": "A 90-Day AI Implementation Plan: Proof, System and Handover",
     "description": "A practical AI rollout framework for Indian MSMEs: define a baseline, prove one task, build a repeatable workflow and hand over with measured evidence.",
@@ -155,6 +162,7 @@ export const articles: Article[] = [
   },
   {
     "slug": "clean-business-data-before-ai-four-registers",
+    "originalOnPersonSite": "clean-business-data-before-ai-four-registers",
     "title": "Clean Business Data Before AI: The Four Registers",
     "h1": "Clean Business Data Before AI: The Four Registers",
     "description": "Before a workflow uses AI, decide which records to trust. A name, code or payment status may live in more than one place, and those copies can differ.",
@@ -174,6 +182,7 @@ export const articles: Article[] = [
   },
   {
     "slug": "one-rupee-test-ai-project",
+    "originalOnPersonSite": "one-rupee-test-ai-project",
     "title": "The One Rupee Test: Define Evidence of Completed AI Work",
     "h1": "The One Rupee Test: Define Evidence of Completed AI Work",
     "description": "Screens and passing checks are not a finished task. Ask what evidence would show one accepted piece of work in the record it was meant to update.",
@@ -193,6 +202,7 @@ export const articles: Article[] = [
   },
   {
     "slug": "sales-up-profit-down-decision-card",
+    "originalOnPersonSite": "sales-up-profit-down-decision-card",
     "title": "Sales Up, Profit Down? Use a Decision Card With Your AI",
     "h1": "Sales Are Up 20%, Profit Is Down: What Should Your AI Tell You?",
     "description": "A report can be right and the decision still wrong. The Decision Card turns any AI report into a decision, evidence, options, an owner and a review date.",

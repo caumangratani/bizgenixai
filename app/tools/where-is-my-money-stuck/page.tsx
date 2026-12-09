@@ -53,6 +53,7 @@ const content: ServiceContent = {
     { label: 'Weekly Tally review: 10 numbers', href: '/guides/tally-weekly-owner-review' },
     { label: 'Tally and finance library', href: '/tally' },
     { label: 'The 5-leak score (free scorecard)', href: '/tools/five-leak-score' },
+    { label: 'cash conversion cycle from Tally', href: '/guides/cash-conversion-cycle-from-tally' },
   ],
   extraJsonLd: [
     {

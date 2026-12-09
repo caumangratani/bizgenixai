@@ -23,6 +23,7 @@ const content: ServiceContent = {
   secondaryCta: { label: 'Event page: event.bizgenix.ai', href: 'https://event.bizgenix.ai/' },
   h1: 'Scale With AI: practical AI education for business owners, professionals and teams.',
   lead: 'Scale With AI is the education programme of Bizgenix AI, led by Dr. CA Umang Ratani. It started as a one-day AI workshop in Ahmedabad and has filled halls in Surat, Mumbai and Vadodara. Participants do not just hear about AI: they prompt, build agents and ship working tools during the session, using their own business.',
+  note: <a href="https://www.umangratani.com/ai-services.html" style={{ color: '#1E6138', display: 'inline-flex', alignItems: 'center', minHeight: 44 }}>book Umang for a talk or in-house workshop</a>,
   primaryCta: 'Ask about the next batch',
   photo: {
     src: '/training/scale-with-ai-ahmedabad-hall.jpg',

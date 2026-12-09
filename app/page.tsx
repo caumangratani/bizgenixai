@@ -54,6 +54,30 @@ export default function Home(){return <SplashIntro><main><ScrollAnimations/>
   </p>
 </section>
 <IndustriesSection/>
+<section className="section" id="where-we-work" aria-labelledby="where-we-work-title" style={{ paddingTop: 28, paddingBottom: 12 }}>
+  <p className="eyebrow">Where we work</p>
+  <h2 id="where-we-work-title">Where we work, and what to read.</h2>
+  <p style={{ maxWidth: 720, fontSize: 18, lineHeight: 1.5 }}>AI consulting, automation and training for Indian businesses, from Ahmedabad. Start with the page for your need.</p>
+  <ul style={{ display: 'flex', flexWrap: 'wrap', gap: '12px 20px', marginTop: 8, listStyle: 'none', padding: 0 }}>
+    <li><a href="/ai-consulting" style={{ display: 'inline-block', paddingBlock: 10, minHeight: 44 }}>AI consulting for Indian SMEs</a></li>
+    <li><a href="/ai-consultant-ahmedabad" style={{ display: 'inline-block', paddingBlock: 10, minHeight: 44 }}>AI consultant in Ahmedabad</a></li>
+    <li><a href="/ai-automation" style={{ display: 'inline-block', paddingBlock: 10, minHeight: 44 }}>AI automation agency in India</a></li>
+    <li><a href="/ai-automation-ahmedabad" style={{ display: 'inline-block', paddingBlock: 10, minHeight: 44 }}>AI automation in Ahmedabad</a></li>
+    <li><a href="/ai-agent-development" style={{ display: 'inline-block', paddingBlock: 10, minHeight: 44 }}>AI agent development</a></li>
+    <li><a href="/ai-solutions-company-india" style={{ display: 'inline-block', paddingBlock: 10, minHeight: 44 }}>AI solutions company in India</a></li>
+    <li><a href="/corporate-ai-training" style={{ display: 'inline-block', paddingBlock: 10, minHeight: 44 }}>Corporate AI training</a></li>
+    <li><a href="/ai-trainer-india" style={{ display: 'inline-block', paddingBlock: 10, minHeight: 44 }}>AI trainer in India</a></li>
+    <li><a href="/about/umang-ratani" style={{ display: 'inline-block', paddingBlock: 10, minHeight: 44 }}>Dr. CA Umang Ratani, founder and CEO</a></li>
+  </ul>
+  <p className="eyebrow" style={{ marginTop: 24 }}>Read first</p>
+  <ul style={{ display: 'flex', flexWrap: 'wrap', gap: '12px 20px', marginTop: 8, listStyle: 'none', padding: 0 }}>
+    <li><a href="/guides/monthly-mis-report-format" style={{ display: 'inline-block', paddingBlock: 10, minHeight: 44 }}>Monthly MIS report format, with a free Excel file</a></li>
+    <li><a href="/guides/chief-value-officer" style={{ display: 'inline-block', paddingBlock: 10, minHeight: 44 }}>What a Chief Value Officer does</a></li>
+    <li><a href="/resources/complete-claude-ai-guide" style={{ display: 'inline-block', paddingBlock: 10, minHeight: 44 }}>Free guide: ChatGPT, Claude and Gemini for owners</a></li>
+    <li><a href="/tally" style={{ display: 'inline-block', paddingBlock: 10, minHeight: 44 }}>Tally, finance and AI guides</a></li>
+    <li><a href="/guides" style={{ display: 'inline-block', paddingBlock: 10, minHeight: 44 }}>All business guides</a></li>
+  </ul>
+</section>
 <BusinessProblems/>
 <CaseStudiesPreview/>
 <SolutionsSection/>
