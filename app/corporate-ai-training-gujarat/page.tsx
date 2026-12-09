@@ -68,6 +68,11 @@ const content: ServiceContent = {
     { q: 'Does our team need a technical background?', a: 'No. The training is for owners, managers and staff in sales, accounts, HR and operations. If they can use WhatsApp and Excel, they can follow the day.' },
     { q: 'Is our company data safe during the exercises?', a: 'The session covers what staff may put into which AI tool. Exercises use safe sample data wherever client or employee information is involved.' },
   ],
+  guides: { links: [
+    { label: 'Corporate AI training: a buyer checklist', href: '/guides/evaluate-corporate-ai-training' },
+    { label: 'One-day AI workshop for business owners', href: '/guides/one-day-ai-workshop-for-business-owners' },
+    { label: 'Safe AI for teams: a data traffic light', href: '/guides/safe-ai-for-teams-dpdp' },
+  ] },
   related: [
     { label: 'AI training in Gujarati for small businesses', href: '/guides/ai-training-in-gujarati-for-small-businesses' },
     { label: 'Corporate AI training in India', href: '/corporate-ai-training' },

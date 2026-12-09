@@ -46,6 +46,11 @@ const content: ServiceContent = {
     { q: 'Do we have to replace everything at once?', a: 'No. Most businesses begin with one flow, such as dispatch or payment follow-up, and expand after it proves its value.' },
     { q: 'Can our staff use it without training?', a: 'Onboarding and user training are part of the engagement. Entry screens are designed for the people at the machine and the dispatch desk.' },
   ],
+  guides: { links: [
+    { label: 'AI for apparel businesses', href: '/guides/ai-for-apparel-businesses' },
+    { label: 'AI consulting in Ahmedabad', href: '/ai-consultant-ahmedabad' },
+    { label: 'AI automation agency in India', href: '/ai-automation' },
+  ] },
   related: [
     { label: 'Growth Intelligence for Tally', href: '/products/growth-intelligence' },
     { label: 'ScaleOS', href: '/products/scaleos' },

@@ -62,6 +62,15 @@ const content: ServiceContent = {
     { q: 'How do you price an automation project?', a: 'Scope decides the cost. The first conversation is to find the one task worth automating; we quote after that, and the prototype comes before the full build. International single-workflow builds start from USD 500.' },
     { q: 'Who maintains the automation after it goes live?', a: 'Either we do, under a support plan, or your team after a handover. Both are agreed before the build starts.' },
   ],
+  guides: { links: [
+    { label: 'WhatsApp automation for business', href: '/guides/whatsapp-automation-for-business' },
+    { label: 'WhatsApp CRM for Indian sales teams', href: '/guides/whatsapp-crm-for-indian-sales-teams' },
+    { label: 'How to evaluate an AI automation pilot', href: '/guides/evaluate-ai-automation-pilot' },
+    { label: 'AI agents for small business', href: '/guides/ai-agents-for-small-business' },
+    { label: 'CRM, WhatsApp and Voice AI: a buyer checklist', href: '/guides/compare-ai-sales-automation-costs' },
+    { label: 'BizChat WhatsApp automation', href: '/products/bizchat' },
+    { label: 'AI CRM', href: '/products/ai-crm' },
+  ] },
   related: [
     { label: 'AI automation in Ahmedabad', href: '/ai-automation-ahmedabad' },
     { label: 'Free tool: AI readiness score', href: '/tools/ai-readiness-score' },

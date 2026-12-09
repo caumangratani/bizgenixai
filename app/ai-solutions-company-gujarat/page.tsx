@@ -70,6 +70,11 @@ const content: ServiceContent = {
     { q: 'Is training available in Gujarati?', a: 'Yes. Corporate AI workshops are delivered in Gujarati, Hindi or English. A full-day workshop for a company team is ₹1,40,000 + GST.' },
     { q: 'Where is your office?', a: 'G-13, Silver Radiance-2, Science City Road, Sola, Ahmedabad, Gujarat 380060.' },
   ],
+  guides: { links: [
+    { label: 'Hiring an AI development company in India', href: '/guides/hire-ai-development-company-india' },
+    { label: 'How to choose an AI consultant in India', href: '/guides/how-to-choose-an-ai-consultant-india' },
+    { label: 'AI consulting company for SMEs in India', href: '/ai-consulting' },
+  ] },
   related: [
     { label: 'AI training in Gujarati for small businesses', href: '/guides/ai-training-in-gujarati-for-small-businesses' },
     { label: 'AI consultant in Ahmedabad', href: '/ai-consultant-ahmedabad' },

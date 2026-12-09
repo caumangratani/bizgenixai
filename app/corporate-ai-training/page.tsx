@@ -22,6 +22,7 @@ const content: ServiceContent = {
   secondaryCta: { label: 'See the Scale With AI events', href: '/scale-with-ai' },
   h1: 'Corporate AI training for Indian companies, on your team’s own work.',
   lead: 'Corporate AI training by Bizgenix AI is role-based, hands-on training for company teams, taught in English, Hindi or Gujarati, on site, online or hybrid. Umang Ratani has trained 2,100+ people on AI in person in the last two years, including 700+ apparel professionals at a CMAI masterclass in Mumbai on 3 June 2026. A full-day workshop is ₹1,40,000 + GST.',
+  note: <a href="https://www.umangratani.com/ai-services.html" style={{ color: '#1E6138', display: 'inline-flex', alignItems: 'center', minHeight: 44 }}>Dr. CA Umang Ratani: corporate AI training and talks</a>,
   primaryCta: 'Plan training for your team',
   photo: {
     src: '/training/corporate-room-orange-wall.jpg',
@@ -87,6 +88,10 @@ const content: ServiceContent = {
     { q: 'What does each participant leave with after the session?', a: 'Every participant leaves with tested prompts for their own role, a 30-day action plan with three quick wins, and each department leaves with a ranked list of workflows ready to automate.' },
     { q: 'What happens after the training?', a: 'Each team keeps its prompt library and a ranked list of automation opportunities. If you want those built, Bizgenix AI can scope and build them as a separate project.' },
   ],
+  guides: { links: [
+    { label: 'Safe AI for teams: a data traffic light', href: '/guides/safe-ai-for-teams-dpdp' },
+    { label: 'Free guide: ChatGPT, Claude and Gemini for owners', href: '/resources/complete-claude-ai-guide' },
+  ] },
   related: [
     { label: 'Corporate AI training in Gujarat', href: '/corporate-ai-training-gujarat' },
     { label: 'Scale With AI events and programme', href: '/scale-with-ai' },

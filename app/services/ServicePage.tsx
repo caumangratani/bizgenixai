@@ -42,6 +42,8 @@ export type ServiceContent = {
   steps: { title: string; text: string }[];
   faqs: { q: string; a: string }[];
   related: { label: string; href: string }[];
+  /** Guides and tools to read before a buying decision. */
+  guides?: { title?: string; links: { label: string; href: string }[] };
   serviceType: string;
   /** Enquiry link for the primary button. Defaults to the custom or product enquiry form. */
   contactHref?: string;
@@ -109,6 +111,11 @@ export default function ServicePage({ content }: { content: ServiceContent }) {
     <main id="main-content">
       <header className={styles.hero}>
         <div className={styles.container}>
+          <nav className={styles.breadcrumbs} aria-label="Breadcrumb">
+            <Link href="/">Home</Link>
+            {content.parent && <><span aria-hidden="true">/</span><Link href={content.parent.href}>{content.parent.name}</Link></>}
+            <span aria-hidden="true">/</span><span aria-current="page">{content.eyebrow}</span>
+          </nav>
           <p className={styles.eyebrow}>{content.eyebrow}</p>
           <h1>{content.h1}</h1>
           <p className={styles.lead}>{content.lead}</p>
@@ -210,6 +217,13 @@ export default function ServicePage({ content }: { content: ServiceContent }) {
           <div className={styles.faqList}>{content.faqs.map(({ q, a }) => <details key={q}><summary>{q}</summary><p>{a}</p></details>)}</div>
         </div>
       </section>
+
+      {content.guides && content.guides.links.length > 0 && <section className={styles.section} aria-labelledby="guides-title">
+        <div className={styles.container}>
+          <h2 id="guides-title">{content.guides.title ?? 'Read before you decide'}</h2>
+          <ul className={styles.guideLinks}>{content.guides.links.map(item => <li key={item.href}><Link href={item.href}>{item.label}</Link></li>)}</ul>
+        </div>
+      </section>}
 
       <section className={styles.section} aria-label="Related pages">
         <div className={`${styles.container} ${styles.related}`}>{content.related.map(item => <Link key={item.href} href={item.href}>{item.label} <span aria-hidden="true">↗</span></Link>)}</div>

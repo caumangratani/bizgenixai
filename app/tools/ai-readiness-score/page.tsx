@@ -53,6 +53,7 @@ const content: ServiceContent = {
     { label: 'AI consulting', href: '/ai-consulting' },
     { label: 'AI solutions company in India', href: '/ai-solutions-company-india' },
     { label: 'Corporate AI training', href: '/corporate-ai-training' },
+    { label: 'how to choose an AI consultant in India', href: '/guides/how-to-choose-an-ai-consultant-india' },
   ],
   extraJsonLd: [
     {

@@ -59,6 +59,9 @@ const content: ServiceContent = {
     { label: 'Scale With AI events', href: '/scale-with-ai' },
     { label: 'Bizgenix AI case studies', href: '/case-studies' },
     { label: 'umangratani.com', href: 'https://www.umangratani.com/' },
+    { label: 'his full story, press and talks on umangratani.com', href: 'https://www.umangratani.com/story.html' },
+    { label: 'book Dr. CA Umang Ratani for training or a talk', href: 'https://www.umangratani.com/ai-services.html' },
+    { label: 'Umang teaching on video', href: 'https://www.umangratani.com/video.html' },
   ],
   processTitle: 'How he works with a business.',
   steps: [
@@ -78,6 +81,10 @@ const content: ServiceContent = {
   ],
   related: [
     { label: 'AI trainer in India', href: '/ai-trainer-india' },
+    { label: 'AI trainer in Ahmedabad', href: '/ai-trainer-ahmedabad' },
+    { label: 'AI consultant in Ahmedabad', href: '/ai-consultant-ahmedabad' },
+    { label: 'How to choose an AI consultant in India', href: '/guides/how-to-choose-an-ai-consultant-india' },
+    { label: 'Monthly MIS report format', href: '/guides/monthly-mis-report-format' },
     { label: 'About Bizgenix AI', href: '/about' },
     { label: 'Watch Umang teach: video library', href: '/videos' },
     { label: 'The 5-leak score: his free owner scorecard', href: '/tools/five-leak-score' },

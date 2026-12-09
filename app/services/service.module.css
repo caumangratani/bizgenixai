@@ -116,3 +116,8 @@
 .page.toolPage .heroPhoto figcaption{font-size:14px;color:#1F2A24}
 .page.toolPage h2 em{color:#1E6138;font-style:normal}
 .page.toolPage :is(a,summary,button):focus-visible{outline-color:#1E6138}
+.guideLinks{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.guideLinks a{display:flex;align-items:center;min-height:44px;padding:10px 16px;border:1px solid #1E6138;border-radius:12px;color:#1E6138;font:600 16px/1.4 var(--font-inter),Inter,Arial,sans-serif}
+.guideLinks a:hover,.guideLinks a:focus-visible{background:#E8EFEB}
+.breadcrumbs{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 14px;font:600 14px/1.5 var(--font-inter),Inter,Arial,sans-serif;color:#306E48}
+.breadcrumbs a{color:#1E6138;text-decoration:underline;text-underline-offset:3px;min-height:44px;display:inline-flex;align-items:center}

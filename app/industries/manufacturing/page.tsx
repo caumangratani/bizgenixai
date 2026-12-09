@@ -66,6 +66,13 @@ const content: ServiceContent = {
     { q: 'How much does it cost?', a: 'Custom work is quoted after a written scope, because it depends on the process and integrations. Product prices are on our pricing page. Terms are 50% in advance and the balance on agreed milestones.' },
     { q: 'Will our team be able to use it?', a: 'Systems are built for the people who will use them, including shop-floor entry on a phone, WhatsApp updates and training in Gujarati, Hindi or English.' },
   ],
+  guides: { links: [
+    { label: 'MIS report for a manufacturing company: format and 12 KPIs', href: '/guides/mis-report-for-manufacturing-company' },
+    { label: 'Dead stock in Tally', href: '/guides/dead-stock-inventory-ageing-in-tally' },
+    { label: 'Cash conversion cycle from Tally', href: '/guides/cash-conversion-cycle-from-tally' },
+    { label: 'AI consulting in Ahmedabad', href: '/ai-consultant-ahmedabad' },
+    { label: 'AI automation agency in India', href: '/ai-automation' },
+  ] },
   related: [
     { label: 'AI for textile mills', href: '/industries/textile' },
     { label: 'Recover pending payments from dealers', href: '/guides/recover-pending-payments-from-dealers' },

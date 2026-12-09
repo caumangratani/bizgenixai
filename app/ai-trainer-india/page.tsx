@@ -18,6 +18,7 @@ const content: ServiceContent = {
   serviceType: 'AI training for business owners and company teams',
   h1: 'Corporate AI trainer in India for business owners and company teams.',
   lead: 'Dr. CA Umang Ratani is a corporate AI trainer in India and the founder and CEO of Bizgenix AI, the AI company that builds the systems he teaches. He has trained 2,100+ people on AI physically in the last two years, in company training rooms, at industry associations and through the Scale With AI workshops. Sessions are hands-on, built on the participants’ own work, and run in English, Hindi or Gujarati.',
+  note: <a href="https://www.umangratani.com/" style={{ color: '#1E6138', display: 'inline-flex', alignItems: 'center', minHeight: 44 }}>Dr. CA Umang Ratani, AI trainer and speaker</a>,
   primaryCta: 'Plan training for your team',
   contactHref: '/contact?intent=training#contact-form',
   secondaryCta: { label: 'Watch him teach', href: '/videos' },
@@ -72,6 +73,13 @@ const content: ServiceContent = {
     { q: 'Why is he called “Dr.”?', a: 'He was awarded an honorary PhD in 2022, which is why he uses the title Dr.' },
     { q: 'Can I watch him teach before booking?', a: 'Yes. The video library on this site has recorded lessons from live sessions, each with a written summary.' },
   ],
+  guides: { links: [
+    { label: 'AI training in India: how providers compare', href: '/guides/ai-training-providers-india' },
+    { label: 'Corporate AI training: a buyer checklist', href: '/guides/evaluate-corporate-ai-training' },
+    { label: 'One-day AI workshop for business owners', href: '/guides/one-day-ai-workshop-for-business-owners' },
+    { label: 'Safe AI for teams: a data traffic light', href: '/guides/safe-ai-for-teams-dpdp' },
+    { label: 'Free guide: ChatGPT, Claude and Gemini for owners', href: '/resources/complete-claude-ai-guide' },
+  ] },
   related: [
     { label: 'Corporate AI training', href: '/corporate-ai-training' },
     { label: 'Scale With AI workshops and course', href: '/scale-with-ai' },

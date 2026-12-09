@@ -53,6 +53,7 @@ export default function ArticleView({ article }: { article: Article }) {
           <h1>{article.h1}</h1>
           <p className={body.standfirst}>{article.originalHeadline}</p>
           <p className={styles.byline}>By Dr. CA Umang Ratani <span>•</span> <time dateTime={article.date}>{formatPublishDate(article.date)}</time> <span>•</span> {article.minutes} min read</p>
+          {article.originalOnPersonSite && <p style={{ fontSize: 16, lineHeight: 1.5 }}><a href={`https://www.umangratani.com/${article.originalOnPersonSite}.html`} style={{ color: '#1E6138', display: 'inline-flex', alignItems: 'center', minHeight: 44 }}>Read the longer original by Dr. CA Umang Ratani</a></p>}
           {article.cover && <div className={body.cover}><Image src={article.cover} alt={article.h1} fill priority sizes="(max-width: 960px) 92vw, 900px" /></div>}
           <div className={body.body} dangerouslySetInnerHTML={{ __html: article.html }} />
           <aside className={body.cta} aria-labelledby="article-cta-title">

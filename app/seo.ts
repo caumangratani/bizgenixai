@@ -312,7 +312,7 @@ export const organizationJsonLd = {
       url: `${SITE_URL}/about/umang-ratani`,
       image: `${SITE_URL}/people/dr-ca-umang-ratani.jpg`,
       subjectOf: PRESS_SUBJECT_OF,
-      sameAs: ['https://www.linkedin.com/in/umangratani/', 'https://www.umangratani.com/', 'https://www.instagram.com/umangratani.ai/', 'https://www.youtube.com/@umangratani', 'https://x.com/umangratani'],
+      sameAs: ['https://www.linkedin.com/in/umangratani/', 'https://www.umangratani.com/', 'https://www.umangratani.com/story.html', 'https://www.instagram.com/umangratani.ai/', 'https://www.youtube.com/@umangratani', 'https://x.com/umangratani'],
     },
     {
       '@type': 'WebSite',

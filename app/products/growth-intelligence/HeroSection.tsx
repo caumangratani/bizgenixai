@@ -79,6 +79,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenDemo, onOpenWhat
                 <span>Explore Sample Dashboard</span>
                 <ChevronRight className="w-4 h-4 text-[#2E7D4E]" />
               </a>
+              <a href="https://gi.bizgenix.ai/" className="inline-flex items-center min-h-11 px-2 text-base font-semibold text-emerald-900 underline">Open the Growth Intelligence app</a>
             </div>
 
             {/* Trust Badges */}

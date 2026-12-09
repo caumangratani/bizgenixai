@@ -62,6 +62,12 @@ const content: ServiceContent = {
     { q: 'Do you only work in Ahmedabad?', a: 'No. Our office is in Ahmedabad and we work with businesses across India, in person and remotely.' },
     { q: 'Do you run AI workshops for teams in Ahmedabad?', a: 'Yes. In-house corporate AI workshops are run for teams, and the Scale With AI programme is for business owners.' },
   ],
+  guides: { links: [
+    { label: 'How to choose an AI consultant in India', href: '/guides/how-to-choose-an-ai-consultant-india' },
+    { label: 'Hiring an AI development company in India', href: '/guides/hire-ai-development-company-india' },
+    { label: 'What drives the cost of an AI automation or agent', href: '/guides/cost-to-build-ai-automation-or-agent' },
+    { label: 'Free AI readiness score', href: '/tools/ai-readiness-score' },
+  ] },
   related: [
     { label: 'AI trainer in Ahmedabad', href: '/ai-trainer-ahmedabad' },
     { label: 'AI automation in Ahmedabad', href: '/ai-automation-ahmedabad' },

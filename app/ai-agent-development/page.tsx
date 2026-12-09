@@ -67,6 +67,13 @@ const content: ServiceContent = {
     { q: 'Which tools and models do you use?', a: 'We choose per job: the major AI models from OpenAI, Anthropic and Google, open models where data must stay private, and your existing CRM, WhatsApp Business, email, sheets, ERP or Tally data.' },
     { q: 'Do you build AI agents for clients outside India?', a: 'Yes. We work remotely with businesses in the US, UK, UAE, Singapore, Australia and Canada, planning calls around your time zone.' },
   ],
+  guides: { links: [
+    { label: 'How to evaluate an AI automation pilot', href: '/guides/evaluate-ai-automation-pilot' },
+    { label: 'What drives the cost of an AI automation or agent', href: '/guides/cost-to-build-ai-automation-or-agent' },
+    { label: 'Gujarati voice AI agent: uses and how to test one', href: '/guides/gujarati-voice-ai-agent' },
+    { label: 'WhatsApp automation for business', href: '/guides/whatsapp-automation-for-business' },
+    { label: 'Free AI readiness score', href: '/tools/ai-readiness-score' },
+  ] },
   related: [
     { label: 'Custom AI solutions', href: '/custom-solutions' },
     { label: 'AI automation', href: '/ai-automation' },

@@ -46,6 +46,11 @@ const content: ServiceContent = {
     { q: 'Can it handle site-visit follow-up for sales?', a: 'Yes. Bizgenix AI CRM has a real-estate stage flow from property enquiry to site visit and follow-up, and Voice AI can qualify leads and schedule visits.' },
     { q: 'Can we start with one workflow?', a: 'Yes. Most firms begin with the one that costs them most, often bill verification or collections.' },
   ],
+  guides: { links: [
+    { label: 'AI consulting for Indian SMEs', href: '/ai-consulting' },
+    { label: 'AI consulting in Ahmedabad', href: '/ai-consultant-ahmedabad' },
+    { label: 'What drives the cost of an AI automation or agent', href: '/guides/cost-to-build-ai-automation-or-agent' },
+  ] },
   related: [
     { label: 'Bizgenix AI CRM', href: '/products/ai-crm' },
     { label: 'Voice AI', href: '/products/voice-ai' },
