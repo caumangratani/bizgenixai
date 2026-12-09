@@ -58,7 +58,7 @@ export const editions: Edition[] = [
     name: 'Scale With AI, Mumbai',
     dateISO: '2026-05-02',
     dateText: '2 May 2026',
-    attendance: 'more than 300 participants',
+    attendance: '350+ participants',
     lead: `Scale With AI Mumbai took place on 2 May 2026 with 350+ business owners and decision-makers. Led by ${leader}, the day was built around one skill: briefing AI like a CEO briefs a new hire, through prompt engineering and context engineering, then putting it to work across sales, operations and finance.`,
     covered: [
       { title: 'Prompt engineering', text: 'A structured way to brief AI, the RTCCF method, so results are right the first time.' },

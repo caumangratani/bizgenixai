@@ -14,6 +14,7 @@ import { aiGuides } from './ai';
 import { industryGuides } from './industry';
 import { scaleGuides } from './scale';
 import { tools2026Guides } from './tools-2026-12';
+import { batch20261210Guides } from './batch-2026-12-10';
 
 export type Guide = {
   slug: string;
@@ -758,3 +759,4 @@ guides.push(...aiGuides);
 guides.push(...industryGuides);
 guides.push(...scaleGuides);
 guides.push(...tools2026Guides);
+guides.push(...batch20261210Guides);

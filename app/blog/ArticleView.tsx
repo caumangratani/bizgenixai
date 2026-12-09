@@ -4,6 +4,7 @@ import Navigation from '../custom-solutions/Navigation';
 import ContactSection from '../ContactSection';
 import { SITE_URL } from '../seo';
 import { articles, type Article } from './articles';
+import { EXTERNAL_CANONICAL } from './canonicals';
 import { contactUrl } from './content';
 import { formatPublishDate } from './newsletter';
 import styles from './page.module.css';
@@ -26,7 +27,7 @@ export default function ArticleView({ article }: { article: Article }) {
         ...(article.modified ? { dateModified: article.modified } : {}),
         author: { '@id': `${SITE_URL}/#founder` },
         publisher: { '@id': `${SITE_URL}/#organization` },
-        mainEntityOfPage: url,
+        mainEntityOfPage: EXTERNAL_CANONICAL[article.slug] ?? url,
         wordCount: article.words,
         inLanguage: 'en-IN',
         keywords: article.tags.join(', '),

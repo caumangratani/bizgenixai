@@ -8,6 +8,7 @@ import InsightArt from '../InsightArt';
 import styles from '../page.module.css';
 import { articles } from '../articles';
 import ArticleView from '../ArticleView';
+import { EXTERNAL_CANONICAL } from '../canonicals';
 import { fitDescription, fitTitle, pageMeta, withBrand } from '../../seo';
 
 // Only the slugs listed below exist; anything else is a real 404.
@@ -18,7 +19,12 @@ export function generateStaticParams() { return [...articles.map(({ slug }) => (
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const article = articles.find(item => item.slug === slug);
-  if (article) return pageMeta({ title: withBrand(article.title), description: article.description, path: `/blog/${article.slug}`, type: 'article', publishedTime: `${article.date}T09:00:00+05:30`, ...(article.cover ? { image: { url: article.cover, alt: article.h1 } } : {}) });
+  if (article) {
+    const meta = pageMeta({ title: withBrand(article.title), description: article.description, path: `/blog/${article.slug}`, type: 'article', publishedTime: `${article.date}T09:00:00+05:30`, ...(article.cover ? { image: { url: article.cover, alt: article.h1 } } : {}) });
+    const external = EXTERNAL_CANONICAL[article.slug];
+    if (!external) return meta;
+    return { ...meta, alternates: { ...meta.alternates, canonical: external }, openGraph: { ...meta.openGraph, url: external } };
+  }
   const insight = insights.find(item => item.slug === slug);
   if (!insight) return {};
   const title = withBrand(insight.title);

@@ -3,8 +3,8 @@ import Link from '../../InternalLink';
 import { pageMeta } from '../../seo';
 import ServicePage, { type ServiceContent } from '../../services/ServicePage';
 
-const title = 'Voice AI Agent in Gujarati, Hindi and English | Bizgenix AI';
-const description = 'Bizgenix AI Voice Agent answers and makes customer calls in Hindi, Gujarati and English, qualifies leads, books visits and updates your CRM. Schedule a live demo.';
+const title = 'AI Voice Agent and AI Calling Agent for Indian Businesses';
+const description = 'Bizgenix AI Voice Agent is an AI calling agent that answers and makes calls in English, Hindi, Hinglish and Gujarati, books visits and updates your CRM.';
 
 export const metadata: Metadata = pageMeta({ title, description, path: '/products/voice-ai' });
 
@@ -17,16 +17,16 @@ const content: ServiceContent = {
     name: 'Products',
     href: '/products',
   },
-  h1: 'Voice AI agent in Gujarati, Hindi and English for Indian businesses.',
-  lead: 'Bizgenix Voice AI is an AI calling agent for Indian businesses that handles inbound and outbound calls in English, Hindi and Gujarati. It is one of five Bizgenix AI products, built by an Ahmedabad team that has delivered 110+ AI solutions. The annual subscription is ₹1,20,000 + GST, with talk time and number rental billed separately.',
-  note: <Link href="/guides/gujarati-voice-ai-agent">How a Gujarati voice AI agent handles calls</Link>,
+  h1: 'AI voice agent and AI calling agent for Indian businesses, in Hindi, Gujarati and English.',
+  lead: 'Bizgenix Voice AI is an AI voice agent for Indian businesses: an AI calling agent that answers inbound calls and makes outbound calls in English, Hindi, Hinglish and Gujarati, qualifies leads, books visits and writes every outcome to your CRM. The voice platform also lists Marathi, Tamil, Telugu, Kannada and Malayalam among 40+ languages. It is one of five Bizgenix AI products, from an Ahmedabad team that has built 110+ AI solutions. The annual subscription is ₹1,20,000 + GST, with talk time and number rental billed separately.',
+  note: <>Guides: <Link href="/guides/ai-voice-agent-indian-languages">AI voice agent in Hindi, Gujarati and Indian languages</Link> · <Link href="/guides/gujarati-voice-ai-agent">Gujarati voice AI agent and a 50-call test</Link></>,
   primaryCta: 'Schedule a live demo',
   secondaryCta: { label: 'Download the brochure', href: '/resources/ai-voice-agent-brochure' },
   whatTitle: 'What Voice AI does.',
   whatIntro: 'An AI voice bot for the calls that get delayed or skipped when the team is busy: first response, qualification, reminders and follow-up.',
   items: [
     { title: 'Inbound and outbound AI calling', text: 'Answers incoming enquiries and places outbound calls to new leads, existing customers and pending follow-ups.' },
-    { title: 'Hindi, Gujarati and English', text: 'The current offering covers Hindi, Gujarati and English. Ask about other languages and validate pronunciation, understanding and hand-off using your own sample conversations.' },
+    { title: 'English, Hindi, Hinglish and Gujarati', text: 'Live today in English, Hindi, mixed Hindi-English and Gujarati. The voice platform also lists Marathi, Tamil, Telugu, Kannada and Malayalam among 40+ languages; we test any of them on your own sample calls before go-live.' },
     { title: 'Lead qualification', text: 'Asks the questions your sales team would ask and captures the answers as structured data, not a recording nobody hears.' },
     { title: 'Booking', text: 'Books appointments, demos and site visits during the call.' },
     { title: 'Reminders and follow-up calls', text: 'Follow-up calls and payment reminders go out on schedule, with the outcome of each call logged.' },
@@ -55,13 +55,18 @@ const content: ServiceContent = {
     { q: 'How do we evaluate a voice AI pilot?', a: 'Use representative calls and check captured details, language understanding, correct next actions and escalation to a person. Include unclear answers and out-of-scope questions. Review failed calls and CRM updates as well as completed calls; call volume alone is not a qualified-lead result.' },
     { q: 'Can the AI make promises outside our script?', a: 'Agree the approved answers, escalation rules and limits before launch. The agent should identify itself as an AI assistant and hand over when a question requires human judgement. Test these boundaries in the pilot rather than assuming a demonstration covers every situation.' },
     { q: 'What is a voice AI agent?', a: 'A voice AI agent is software that holds a spoken conversation with a caller: it understands what the person says, replies in natural speech, captures information and triggers an action such as a booking or a CRM update.' },
-    { q: 'Can Voice AI work in Indian languages?', a: 'The current offering covers Hindi, Gujarati and English. Other languages are reviewed on request. Test representative phrases, names and hand-offs in a demo before confirming a language-specific deployment.' },
+    { q: 'Which languages does the AI voice agent speak?', a: 'English, Hindi, Hinglish (mixed Hindi and English) and Gujarati today. The voice platform also lists Marathi, Tamil, Telugu, Kannada and Malayalam among 40+ languages and regional accents. Before go-live in any language we test your own sample calls, with your customers’ names, places and products.' },
+    { q: 'Can it handle Hinglish, when callers mix Hindi and English?', a: 'Yes. Most callers in India mix languages in one sentence, and the agent is set up to understand and reply in mixed Hindi and English. Include mixed-language calls in your pilot.' },
+    { q: 'Is an AI calling agent the same as an AI voice agent?', a: 'Yes, the two names describe the same thing: software that holds a spoken phone conversation, captures what the caller says and triggers the next step. "Calling agent" is often used for outbound calls; ours does both inbound and outbound.' },
+    { q: 'Is it the same as a voice bot or IVR?', a: 'No. An IVR asks callers to press keys, and a simple voice bot follows a fixed menu. An AI voice agent understands free speech, asks follow-up questions and writes structured answers to your CRM.' },
     { q: 'Does it replace our calling team?', a: 'It takes the repetitive calls: first response, qualification, reminders and confirmations. Your team handles the conversations that need judgement, and calls can be escalated to a person by rule.' },
     { q: 'Does it connect to our CRM?', a: 'Yes. Call summaries, outcomes and lead status can be written to your CRM, ERP, calendar or other business system. Integration depends on the software, available APIs and workflow requirements.' },
     { q: 'How long does implementation take?', a: 'It depends on the scripts, integrations and amount of customisation. A scoped implementation plan is prepared after discovery.' },
     { q: 'Can we hear it before deciding?', a: 'Yes. Schedule a live demo and we will show a conversation for a use case close to yours.' },
   ],
   related: [
+    { label: 'Guide: AI voice agent in Hindi, Gujarati and Indian languages', href: '/guides/ai-voice-agent-indian-languages' },
+    { label: 'Free WhatsApp link generator', href: '/tools/whatsapp-link-generator' },
     { label: 'Open Voice AI', href: 'https://voice.bizgenix.ai/' },
     { label: 'Guide: Gujarati voice AI agent, cost and a 50-call test', href: '/guides/gujarati-voice-ai-agent' },
     { label: 'Compare CRM, WhatsApp and voice automation costs', href: '/guides/compare-ai-sales-automation-costs' },

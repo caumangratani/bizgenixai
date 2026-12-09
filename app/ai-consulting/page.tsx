@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Link from '../InternalLink';
 import { pageMeta } from '../seo';
 import ServicePage, { type ServiceContent } from '../services/ServicePage';
 
@@ -12,7 +13,8 @@ const content: ServiceContent = {
   eyebrow: 'AI Consulting',
   serviceType: 'AI consulting services',
   h1: 'AI consulting company for Indian SMEs and owner-led businesses.',
-  lead: 'Bizgenix AI is an Indian AI consulting company that helps Indian SMEs pick the right AI use case, then builds and runs it. The team has built 110+ AI solutions and automations for 60+ organisations across 20+ industries. Founder Dr. CA Umang Ratani and the Bizgenix AI team help you define a useful workflow, check the data it needs, and choose a product, a custom build or a focused pilot.',
+  lead: 'Bizgenix AI is an AI consulting company for Indian SMEs: we find the one job where AI will pay back first, check the data it needs, and then build it, so the advice ends in a working system. The team has built 110+ AI solutions and automations for 60+ organisations across 20+ industries, led by founder Dr. CA Umang Ratani.',
+  note: <>Before you call: take the <Link href="/tools/ai-readiness-score">free AI readiness assessment</Link> and read <Link href="/guides/how-to-choose-an-ai-consultant-india">how to choose an AI consultant in India</Link>.</>,
   primaryCta: 'Book a first conversation',
   whatTitle: 'What the engagement covers.',
   whatIntro: 'AI strategy and AI implementation for owner-led Indian businesses, led by Dr. CA Umang Ratani and delivered by the Bizgenix AI team.',
@@ -41,7 +43,9 @@ const content: ServiceContent = {
     { title: 'Prototype, then build', text: 'You see it working on your own data before the full build. The plan is revised from what the prototype shows.' },
   ],
   faqs: [
-    { q: 'Who leads AI consulting at Bizgenix AI?', a: 'Dr CA Umang Ratani is the founder of Bizgenix AI. Founder-led business assessment connects with the team delivering custom solutions, products and practical AI training.' },
+    { q: 'Who leads AI consulting at Bizgenix AI?', a: 'Dr. CA Umang Ratani is the founder of Bizgenix AI. Founder-led business assessment connects with the team delivering custom solutions, products and practical AI training.' },
+    { q: 'What happens in the first 30 days?', a: 'A first conversation, then an assessment of your workflows and data, a written plan with one first task, its owner and its acceptance test, and a prototype on your own data. The plan is revised from what the prototype shows.' },
+    { q: 'Should we hire an AI consultant, an AI agency or an in-house person?', a: 'Hire a consultant to decide what to do, an agency to build it, and an in-house person once AI work is continuous. Bizgenix AI covers the first two and trains the person who will own it.' },
     { q: 'How much does AI consulting cost?', a: 'Fees depend on the assessment, workflow, integrations, delivery scope and ongoing support. Share your current process and desired outcome for a scoped proposal; there is no single price for every project.' },
     { q: 'Should we buy an AI product or build a custom solution?', a: 'Evaluate a product when its workflow fits your requirements. Consider custom development when essential integrations, processes or controls need adaptation. Compare implementation, maintenance and human review as well as licence fees.' },
     { q: 'What should we prepare for the first conversation?', a: 'Bring one workflow, your current tools, the people who use it, the problem to resolve and your target timeline. Use anonymised examples initially and agree a secure process before sharing confidential records.' },
@@ -59,6 +63,9 @@ const content: ServiceContent = {
     { label: '5-leak score: where a business loses time and money', href: '/tools/five-leak-score' },
   ] },
   related: [
+    { label: 'Free AI readiness assessment', href: '/tools/ai-readiness-score' },
+    { label: 'How to choose an AI consultant in India', href: '/guides/how-to-choose-an-ai-consultant-india' },
+    { label: 'AI company by city', href: '/ai-company' },
     { label: 'Guide: AI product or custom solution?', href: '/blog/custom-ai-vs-ready-made-software' },
     { label: 'AI automation', href: '/ai-automation' },
     { label: 'Custom AI solutions', href: '/custom-solutions' },

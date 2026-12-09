@@ -48,7 +48,7 @@
 - [Growth Intelligence](https://bizgenix.ai/products/growth-intelligence): an AI Chief Value Officer for businesses on Tally. Reads Tally read-only, recomputes fourteen measures across cash, margin, stock, growth and risk, prepares three decisions a week and follows through on your approval. App: https://gi.bizgenix.ai/
 - [Growth Intelligence app](https://gi.bizgenix.ai/)
 - [Bizgenix AI CRM](https://bizgenix.ai/products/ai-crm): captures leads from IndiaMART, Justdial, Facebook and Instagram ads and email, scores and assigns them, and keeps follow-ups, WhatsApp conversations, invoices and agreements in one workspace. App: https://crm.bizgenix.ai/
-- [Voice AI](https://bizgenix.ai/products/voice-ai): inbound and outbound AI calling in English, Hindi and Hinglish for lead qualification, bookings, reminders and follow-up, with outcomes written to the CRM.
+- [Voice AI](https://bizgenix.ai/products/voice-ai): inbound and outbound AI calling in English, Hindi, Hinglish and Gujarati (Marathi, Tamil, Telugu, Kannada and Malayalam on request) for lead qualification, bookings, reminders and follow-up, with outcomes written to the CRM.
 - [BizChat](https://bizgenix.ai/products/bizchat): WhatsApp automation for lead replies, follow-ups, reminders, support and broadcasts, connected to CRM and spreadsheets.
 - [ScaleOS](https://bizgenix.ai/products/scaleos): tasks, processes, approvals and management reports in one system, with WhatsApp notifications.
 - [All products](https://bizgenix.ai/products)
@@ -57,7 +57,7 @@
 
 Guides for business owners and finance teams whose books are in Tally. Hub: https://bizgenix.ai/tally
 
-- AI training providers in India compared (ten providers, alphabetical, each provider's own claims checked 6 Dec 2026): https://bizgenix.ai/guides/ai-training-providers-india
+- How to choose an AI training provider in India (four kinds of provider, five questions, what to ask before booking): https://bizgenix.ai/guides/ai-training-providers-india
 - Tally dashboard software compared (six kinds of tool, prices checked 25 Nov 2026): https://bizgenix.ai/guides/tally-dashboard-software-compared
 - Recover pending payments from dealers faster (weekly collection routine from Tally): https://bizgenix.ai/guides/recover-pending-payments-from-dealers
 - Tally to ChatGPT/Claude: four routes including Tally's own TallyPrime MCP (listed Sep 2026) and Growth Intelligence's read-only MCP: https://bizgenix.ai/guides/connect-tally-to-ai-mcp
@@ -101,11 +101,11 @@ Guides for business owners and finance teams whose books are in Tally. Hub: http
 ## Articles
 
 - [The 4-R Framework: Choosing Useful AI Tasks](https://bizgenix.ai/blog/what-ai-can-and-cannot-do-4r-framework)
-- [A 90-Day AI Implementation Plan: Proof, System and Handover](https://bizgenix.ai/blog/90-day-ai-implementation-plan)
-- [Hire or Automate? A 5-V Planning Checklist](https://bizgenix.ai/blog/hire-or-automate-5v-test)
-- [Talking to Your Team About AI: Three Useful Conversations](https://bizgenix.ai/blog/will-ai-replace-my-team)
+- [A 90-Day AI Implementation Plan: Proof, System and Handover](https://www.umangratani.com/90-day-ai-implementation-plan.html)
+- [Hire or Automate? A 5-V Planning Checklist](https://www.umangratani.com/hire-or-automate-5v-test.html)
+- [Talking to Your Team About AI: Three Useful Conversations](https://www.umangratani.com/will-ai-replace-my-team.html)
 - [Clean Business Data Before AI: The Four Registers](https://bizgenix.ai/blog/clean-business-data-before-ai-four-registers)
-- [The One Rupee Test: Define Evidence of Completed AI Work](https://bizgenix.ai/blog/one-rupee-test-ai-project)
+- [The One Rupee Test: Define Evidence of Completed AI Work](https://www.umangratani.com/one-rupee-test-ai-project.html)
 - [AI Employee vs Chatbot: A Practical Framework for Indian Businesses](https://bizgenix.ai/blog/ai-employee-vs-chatbot-indian-business)
 - [All articles](https://bizgenix.ai/blog)
 
@@ -117,6 +117,9 @@ Answer-first guides by the Bizgenix AI team. Each opens with a short answer.
 - [Outsourced finance lead: the role, and Growth Intelligence as a virtual CVO](https://bizgenix.ai/guides/outsourced-finance-lead)
 - [WhatsApp automation for business: what you can automate and what it takes](https://bizgenix.ai/guides/whatsapp-automation-for-business)
 - [Gujarati voice AI agent: what it can do, what it costs and how to test one](https://bizgenix.ai/guides/gujarati-voice-ai-agent)
+- [AI voice agent in Hindi, Gujarati and Indian languages](https://bizgenix.ai/guides/ai-voice-agent-indian-languages)
+- [MIS dashboard for a small business: what to track](https://bizgenix.ai/guides/mis-dashboard-for-small-business)
+- [How to create a WhatsApp link (wa.me) with a pre-filled message](https://bizgenix.ai/guides/create-whatsapp-link)
 - [All guides](https://bizgenix.ai/guides)
 
 ## Clients outside India
@@ -265,7 +268,7 @@ Every guide on bizgenix.ai.
 - [How to choose an AI course in India: a checklist for business owners and professionals](https://bizgenix.ai/guides/how-to-choose-an-ai-course-india)
 - [AI training in Gujarati for small businesses: how to choose it and what your team should learn](https://bizgenix.ai/guides/ai-training-in-gujarati-for-small-businesses)
 - [Claude Projects vs Claude Cowork: which one should you use, and for what?](https://bizgenix.ai/guides/claude-projects-vs-cowork)
-- [AI training in India for business owners and company teams: 10 providers compared (2026)](https://bizgenix.ai/guides/ai-training-providers-india)
+- [How to choose an AI training provider in India (2026)](https://bizgenix.ai/guides/ai-training-providers-india)
 - [Monthly MIS report format: nine pages an owner will read, with a free Excel template](https://bizgenix.ai/guides/monthly-mis-report-format)
 - [Which reports to prepare every month in Tally: a month-end list of twelve](https://bizgenix.ai/guides/monthly-reports-in-tally)
 - [MIS report for a manufacturing company: the format, twelve KPIs and where each number comes from](https://bizgenix.ai/guides/mis-report-for-manufacturing-company)
@@ -273,6 +276,9 @@ Every guide on bizgenix.ai.
 - [How to find dead stock in Tally before you place the next purchase order](https://bizgenix.ai/guides/dead-stock-inventory-ageing-in-tally)
 - [How to work out your cash conversion cycle from Tally, and shorten it](https://bizgenix.ai/guides/cash-conversion-cycle-from-tally)
 - [Gujarati voice AI agent: what it can do, what it costs and how to test one](https://bizgenix.ai/guides/gujarati-voice-ai-agent)
+- [AI voice agent in Hindi, Gujarati and Indian languages](https://bizgenix.ai/guides/ai-voice-agent-indian-languages)
+- [MIS dashboard for a small business: what to track, in Excel or software](https://bizgenix.ai/guides/mis-dashboard-for-small-business)
+- [How to create a WhatsApp link with a pre-filled message, and a QR code](https://bizgenix.ai/guides/create-whatsapp-link)
 - [GSTR-2B vs purchase register reconciliation: the monthly steps](https://bizgenix.ai/guides/gstr-2b-vs-purchase-register-reconciliation)
 - [GST reconciliation format in Excel, with the formulas](https://bizgenix.ai/guides/gst-reconciliation-format-excel)
 - [Invoice Management System (IMS) in GST, explained for business owners](https://bizgenix.ai/guides/invoice-management-system-ims-gst)

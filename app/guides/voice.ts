@@ -43,7 +43,7 @@ export const voiceGuides: Guide[] = [
 <p>If the agent gets the captured details right on most calls and hands off the rest cleanly, extend it to the next call type.</p>
 
 <h2>How the Bizgenix AI Voice Agent works</h2>
-<p>The Bizgenix AI Voice Agent answers and makes calls in Gujarati, Hindi and English, qualifies leads, books visits and writes the outcome to your CRM or calendar. The annual subscription is ₹1,20,000 + GST; talk time and number rental are billed separately. You can hear a conversation for a use case like yours in a live demo.</p>
+<p>The Bizgenix AI Voice Agent answers and makes calls in Gujarati, Hindi and English, qualifies leads, books visits and writes the outcome to your CRM or calendar. The annual subscription is ₹1,20,000 + GST; talk time and number rental are billed separately. You can hear a conversation for a use case like yours in a live demo. For Hindi, Hinglish and other Indian languages, see <a href="/guides/ai-voice-agent-indian-languages">AI voice agent in Indian languages</a>.</p>
 `,
     faqs: [
       ['Is there a voice AI agent that speaks Gujarati?', 'Yes. Voice AI agents are now available in Gujarati as well as Hindi and English. The Bizgenix AI Voice Agent covers all three. Test pronunciation, names and mixed Gujarati-Hindi speech on your own calls before you deploy it.'],

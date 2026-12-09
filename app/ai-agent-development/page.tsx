@@ -24,7 +24,7 @@ const content: ServiceContent = {
   items: [
     { title: 'Enquiry and sales agents', text: 'Read every new enquiry, check whether the customer bought before, draft the right reply, book the call and flag high-value leads to the owner.' },
     { title: 'WhatsApp agents', text: 'Answer common questions, send reminders and payment links, collect documents and hand the conversation to a person when needed.' },
-    { title: 'Voice agents', text: 'Answer inbound calls and call back leads in Hindi, Gujarati or English, then write what was agreed into your CRM.' },
+    { title: 'Voice agents', text: 'Answer inbound calls and call back leads in Hindi, Hinglish, Gujarati or English, then write what was agreed into your CRM.' },
     { title: 'Document-checking agents', text: 'Extract data from bills, invoices and dispatch photos and check them against your rules before anyone approves them.' },
     { title: 'Knowledge copilots', text: 'Answer staff questions from your own documents, with the source cited, so expertise does not live in one person’s head.' },
     { title: 'Review and reporting agents', text: 'Score sales calls against your script, summarise priority emails and prepare the weekly numbers before the meeting.' },
