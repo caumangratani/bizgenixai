@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import { endsBadly, fitDescription, fitTitle } from '../app/seo.ts';
 
@@ -60,6 +61,11 @@ test('a description with no sentence inside the limit ends on a word and a full 
   assert.equal(endsBadly(fitted), false);
   assert.match(fitted, /[.!?]$/);
   assert.equal(midWord(source, fitted.replace(/\.$/, '')), false);
+});
+
+test('the old finance-lead slug redirects to outsourced-finance-lead', () => {
+  const source = readFileSync(new URL('../next.config.ts', import.meta.url), 'utf8');
+  assert.match(source, /source: '\/guides\/virtual-cfo', destination: '\/guides\/outsourced-finance-lead', permanent: true/);
 });
 
 test('dangling endings are recognised', () => {

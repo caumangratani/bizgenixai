@@ -113,7 +113,7 @@ Guides for business owners and finance teams whose books are in Tally. Hub: http
 Answer-first guides by the Bizgenix AI team. Each opens with a short answer.
 
 - [MIS report in Tally: format, reports to use and what to read](https://bizgenix.ai/guides/mis-report-in-tally)
-- [Outsourced finance lead: the role, and Growth Intelligence as a virtual CVO](https://bizgenix.ai/guides/virtual-cfo)
+- [Outsourced finance lead: the role, and Growth Intelligence as a virtual CVO](https://bizgenix.ai/guides/outsourced-finance-lead)
 - [WhatsApp automation for business: what you can automate and what it takes](https://bizgenix.ai/guides/whatsapp-automation-for-business)
 - [Gujarati voice AI agent: what it can do, what it costs and how to test one](https://bizgenix.ai/guides/gujarati-voice-ai-agent)
 - [All guides](https://bizgenix.ai/guides)
@@ -247,7 +247,7 @@ Every guide on bizgenix.ai.
 - [How do you know an AI automation pilot is ready for everyday work?](https://bizgenix.ai/guides/evaluate-ai-automation-pilot)
 - [What should a Tally receivables dashboard show?](https://bizgenix.ai/guides/tally-receivables-dashboard-checklist)
 - [MIS report in Tally: the format, the reports to use and what an owner should read](https://bizgenix.ai/guides/mis-report-in-tally)
-- [Outsourced finance lead: what the role does, and where software takes part of it](https://bizgenix.ai/guides/virtual-cfo)
+- [Outsourced finance lead: what the role does, and where software takes part of it](https://bizgenix.ai/guides/outsourced-finance-lead)
 - [WhatsApp automation for business: what you can automate and what it takes](https://bizgenix.ai/guides/whatsapp-automation-for-business)
 - [How to connect Tally to AI: the Tally API, connectors and MCP, explained for owners](https://bizgenix.ai/guides/connect-tally-to-ai-mcp)
 - [CVO meaning in business: what is a Chief Value Officer?](https://bizgenix.ai/guides/chief-value-officer)

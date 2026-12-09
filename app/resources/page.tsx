@@ -35,6 +35,7 @@ export default function ResourcesPage() {
         <p className={styles.eyebrow}>Free resources</p>
         <h1>Free AI guides, prompt libraries and brochures.</h1>
         <p className={styles.lead}>The material we use in Scale With AI classrooms and client work, as free PDFs and templates. Pick one, tell us where to reach you, and the download starts straight away.</p>
+        <p className={styles.lead}><Link href="/corporate-ai-training" style={{ color: '#1E6138', display: 'inline-block', paddingBlock: 10, minHeight: 44 }}>Corporate AI training for your team</Link></p>
       </div></header>
       {groups.map(group => <section className={styles.section} key={group.kind} aria-label={group.heading}><div className={styles.container}>
         <h2 className={styles.groupTitle}>{group.heading}</h2>

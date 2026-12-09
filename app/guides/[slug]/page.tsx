@@ -17,6 +17,7 @@ import ClusterFrame from '../ClusterFrame';
 import WaveVisuals from '../WaveVisuals';
 import { guidePdfPath, visualSlugs } from '../cluster';
 import { guides } from '../content';
+import { FULL_MESH, relatedFor, routesFor, topicFor } from '../link-routes';
 
 // Only the guides listed in content.ts exist; anything else is a real 404.
 export const dynamicParams = false;
@@ -37,6 +38,13 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
   const others = guides.filter(item => item.slug !== guide.slug);
   const cluster = guide.byline === 'founder-team';
   const premium = visualSlugs.has(guide.slug);
+  const topic = topicFor(guide.slug);
+  const nextSteps = routesFor(guide.slug);
+  const related = FULL_MESH
+    ? others
+    : relatedFor(guide.slug).map(slug => guides.find(item => item.slug === slug)).filter((item): item is typeof guides[number] => Boolean(item));
+  const tallyTopics = new Set(['mis', 'cash', 'giconn', 'cvo']);
+  const showTallyCrumb = Boolean(topic && tallyTopics.has(topic.id));
   const jsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -53,6 +61,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         mainEntityOfPage: url,
         inLanguage: 'en-IN',
         keywords: guide.tags.join(', '),
+        ...(showTallyCrumb ? { mentions: [{ '@type': 'SoftwareApplication', '@id': `${SITE_URL}/products/growth-intelligence#software`, name: 'Growth Intelligence', url: 'https://gi.bizgenix.ai/' }] } : {}),
       },
       {
         '@type': 'FAQPage',
@@ -63,7 +72,8 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
           { '@type': 'ListItem', position: 2, name: 'Guides', item: `${SITE_URL}/guides` },
-          { '@type': 'ListItem', position: 3, name: guide.title, item: url },
+          ...(showTallyCrumb ? [{ '@type': 'ListItem', position: 3, name: 'Tally and finance', item: `${SITE_URL}/tally` }] : []),
+          { '@type': 'ListItem', position: showTallyCrumb ? 4 : 3, name: guide.title, item: url },
         ],
       },
     ],
@@ -105,12 +115,19 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
     <Navigation activePath="/blog" theme="light" />
     <main id="main-content">
       <div className={`${styles.container} ${styles.previewLayout}`}>
-        <nav className={styles.breadcrumbs} aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span><Link href="/guides">Guides</Link><span aria-hidden="true">/</span><span aria-current="page">{guide.tags[0]}</span></nav>
+        <nav className={styles.breadcrumbs} aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span><Link href="/guides">Guides</Link>{showTallyCrumb && <><span aria-hidden="true">/</span><Link href="/tally">Tally and finance</Link></>}<span aria-hidden="true">/</span><span aria-current="page">{guide.title}</span></nav>
         {cluster ? <ClusterFrame>{article}</ClusterFrame> : article}
       </div>
+      {nextSteps.length > 0 && <section className={`${styles.container} ${styles.nextSteps}${cluster ? ' gx-noprint' : ''}`} aria-labelledby="next-steps-title">
+        <p className={styles.eyebrow}>NEXT STEPS</p>
+        <h2 id="next-steps-title">Use this in <em>your business.</em></h2>
+        <ul>{nextSteps.map(item => <li key={item.href}>{item.href.startsWith('http')
+          ? <a href={item.href}>{item.label} <span aria-hidden="true">↗</span></a>
+          : <Link href={item.href}>{item.label} <span aria-hidden="true">↗</span></Link>}</li>)}</ul>
+      </section>}
       <section className={`${styles.container} ${styles.section}${cluster ? ' gx-noprint' : ''}`} aria-labelledby="more-guides-title">
-        <div className={styles.sectionHeading}><div><p className={styles.eyebrow}>KEEP READING</p><h2 id="more-guides-title">More <em>guides.</em></h2></div><Link className={styles.textLink} href="/guides">View all guides ↗</Link></div>
-        <div className={styles.articleGrid}>{others.map(item => <article className={styles.articleCard} key={item.slug}>
+        <div className={styles.sectionHeading}><div><p className={styles.eyebrow}>KEEP READING</p><h2 id="more-guides-title">More on <em>{topic?.label ?? 'guides'}.</em></h2></div><span style={{ display: 'flex', flexWrap: 'wrap', gap: 16, alignItems: 'center' }}><Link className={styles.textLink} href="/guides" style={{ minHeight: 44 }}>View all guides ↗</Link>{topic && <Link className={styles.textLink} href={topic.hub.href} style={{ minHeight: 44 }}>{topic.hub.label} ↗</Link>}</span></div>
+        <div className={styles.articleGrid}>{related.map(item => <article className={styles.articleCard} key={item.slug}>
           <div className={styles.cardContent}>
             <div className={styles.cardMeta}><span>{item.tags[0]}</span><span>{item.minutes} min read</span></div>
             <h3><Link href={`/guides/${item.slug}`}>{item.title}</Link></h3>

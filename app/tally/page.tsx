@@ -17,7 +17,7 @@ const groups: { heading: string; intro: string; slugs: string[] }[] = [
   { heading: 'Cash and working capital', intro: 'See shortfalls weeks ahead, find money stuck in stock and get paid sooner.', slugs: ['cash-flow-forecast-from-tally', 'cash-conversion-cycle-from-tally', 'dead-stock-inventory-ageing-in-tally', 'recover-pending-payments-from-dealers', 'tally-receivables-dashboard-checklist'] },
   { heading: 'Connecting Tally', intro: 'Connectors, dashboards and how Tally data reaches other software.', slugs: ['tally-dashboard-software-compared', 'tally-connector-business-dashboard', 'connect-tally-to-ai-mcp'] },
   { heading: 'AI, connectors and MCP', intro: 'How Tally data reaches AI safely, and what AI should and should not do in accounting.', slugs: ['tally-mcp-ai-assistant', 'ai-in-accounting-for-tally-businesses'] },
-  { heading: 'Finance leadership', intro: 'From an outsourced finance lead to a Chief Value Officer: who reads the books and decides. Growth Intelligence is a virtual CVO.', slugs: ['chief-value-officer', 'chief-value-officer-ai-finance', 'virtual-cfo'] },
+  { heading: 'Finance leadership', intro: 'From an outsourced finance lead to a Chief Value Officer: who reads the books and decides. Growth Intelligence is a virtual CVO.', slugs: ['chief-value-officer', 'chief-value-officer-ai-finance', 'outsourced-finance-lead'] },
 ];
 
 export default function TallyHubPage() {
@@ -66,7 +66,7 @@ export default function TallyHubPage() {
           <p style={{ fontSize: 16, lineHeight: 1.8 }}>Growth Intelligence reads your Tally through a read-only connector, checks the data before it advises, recomputes fourteen measures across cash, margin, stock, growth and risk, and brings you three prepared decisions a week. Follow-ups wait for your approval, and a result counts only when a later Tally sync shows it.</p>
           <div className={styles.actions}><Link className={styles.primary} href="/contact?intent=product&product=growth-intelligence#contact-form">Book a 30-minute walkthrough <span aria-hidden="true">→</span></Link><Link className={styles.secondary} href="/products/growth-intelligence">See Growth Intelligence</Link></div>
         </div>
-        <div className={styles.contextLinks} style={{ marginTop: 40 }}><Link href="/guides">All guides ↗</Link><Link href="/custom-solutions">Custom AI solutions ↗</Link><Link href="/courses">Corporate AI training ↗</Link></div>
+        <div className={styles.contextLinks} style={{ marginTop: 40 }}><Link href="/guides">All guides ↗</Link><Link href="/custom-solutions">Custom AI solutions ↗</Link><Link href="/courses">Corporate AI training ↗</Link><a href="https://gi.bizgenix.ai/" style={{ fontSize: 16, lineHeight: 1.4, minHeight: 44, display: 'inline-flex', alignItems: 'center', color: '#1E6138' }}>Open the Growth Intelligence app</a></div>
       </section>
     </main>
     <ContactSection homeHref="/" footerOnly />

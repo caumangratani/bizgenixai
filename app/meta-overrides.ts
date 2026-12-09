@@ -136,7 +136,7 @@ export const HAND_META: Record<string, { title?: string; description?: string }>
   '/guides/tally-connector-business-dashboard': {
     description: 'How a Tally connector feeds a dashboard. Check company scope, how fresh the sync is, whether totals match the books, and that access stays read-only.',
   },
-  '/guides/virtual-cfo': {
+  '/guides/outsourced-finance-lead': {
     title: 'Outsourced Finance Lead: Role, Fit, Software | Bizgenix AI',
     description: 'What an outsourced finance lead does, how that differs from an accountant, who needs one, and where Growth Intelligence works as a virtual CVO.',
   },

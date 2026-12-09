@@ -58,6 +58,8 @@ const nextConfig: NextConfig = {
       { source: '/industries', destination: '/#industries', permanent: false },
       // Shareable proof hub (6 Dec 2026): Umang's first working name was "proof of work".
       { source: '/proof-of-work', destination: '/proof', permanent: true },
+      // The finance-lead guide kept a banned term in the slug only. 10 Dec 2026.
+      { source: '/guides/virtual-cfo', destination: '/guides/outsourced-finance-lead', permanent: true },
     ];
   },
   async headers() {

@@ -75,7 +75,7 @@ export default function GuidesPage() {
             <Link className={styles.textLink} href={`/guides/${guide.slug}`}>Read guide ↗</Link>
           </div>
         </article>)}</div>
-        <div className={styles.contextLinks} style={{ marginTop: 40 }}><Link href="/tools">Free tools ↗</Link><Link href="/blog">Articles by Dr. CA Umang Ratani ↗</Link><Link href="/products">AI products ↗</Link><Link href="/case-studies">Case studies ↗</Link></div>
+        <div className={styles.contextLinks} style={{ marginTop: 40 }}><Link href="/tools">Free tools ↗</Link><Link href="/blog">Articles by Dr. CA Umang Ratani ↗</Link><Link href="/products">AI products ↗</Link><Link href="/case-studies">Case studies ↗</Link><Link href="/ai-consulting" style={{ fontSize: 16, lineHeight: 1.4, minHeight: 44, display: 'inline-flex', alignItems: 'center', color: '#1E6138' }}>AI consulting for Indian SMEs</Link><Link href="/ai-automation" style={{ fontSize: 16, lineHeight: 1.4, minHeight: 44, display: 'inline-flex', alignItems: 'center', color: '#1E6138' }}>AI automation agency in India</Link><Link href="/corporate-ai-training" style={{ fontSize: 16, lineHeight: 1.4, minHeight: 44, display: 'inline-flex', alignItems: 'center', color: '#1E6138' }}>Corporate AI training in India</Link><Link href="/ai-consultant-ahmedabad" style={{ fontSize: 16, lineHeight: 1.4, minHeight: 44, display: 'inline-flex', alignItems: 'center', color: '#1E6138' }}>AI consultant in Ahmedabad</Link></div>
       </section>
     </main>
     <ContactSection homeHref="/" footerOnly />
