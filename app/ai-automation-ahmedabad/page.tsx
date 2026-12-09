@@ -5,8 +5,8 @@ import ServicePage, { type ServiceContent } from '../services/ServicePage';
 // AI automation, Ahmedabad (Claude, release 11, 6 Dec 2026). Distinct from /ai-consultant-ahmedabad (consulting) and
 // /ai-automation (India). Facts from FACTS.md and /ai-automation.
 
-const title = 'AI Automation Company in Ahmedabad | Bizgenix AI';
-const description = 'Bizgenix AI automates follow-ups, reminders, document checks and reports for Ahmedabad businesses on Tally, Excel, email and WhatsApp. Prototype in 7–10 working days.';
+const title = 'AI Automation in Ahmedabad: Prototype in 7–10 Days';
+const description = 'Bizgenix AI automates follow-ups, reminders, document checks and reports for Ahmedabad firms on Tally, Excel and WhatsApp. Prototype in 7–10 working days.';
 
 export const metadata: Metadata = pageMeta({ title, description, path: '/ai-automation-ahmedabad' });
 
@@ -55,6 +55,7 @@ const content: ServiceContent = {
   ],
   faqs: [
     { q: 'Which company does AI automation in Ahmedabad?', a: 'Bizgenix AI, on Science City Road in Sola, Ahmedabad, builds AI automations for owner-led businesses on top of Tally, Excel, email and WhatsApp.' },
+    { q: 'Can we visit your office in Ahmedabad?', a: 'Yes. Our office is at G-13, Silver Radiance-2, Science City Road, Sola, Ahmedabad 380060. Book a time first so the right person is there to look at your workflow.' },
     { q: 'What can be automated in a small business?', a: 'The work that repeats and follows a rule: payment reminders, lead and quotation follow-up, first replies on WhatsApp, checking bills against rates, and weekly reports from Tally or Excel.' },
     { q: 'Do we have to change our software?', a: 'Usually not. Most automations sit on top of the tools you already use, such as Tally, Excel, Gmail and WhatsApp.' },
     { q: 'How long does it take?', a: 'A working prototype on your real data takes 7–10 working days after the scope is agreed. The full build depends on scope and integrations.' },

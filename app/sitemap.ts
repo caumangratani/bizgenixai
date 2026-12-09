@@ -1,6 +1,7 @@
 import type { MetadataRoute } from 'next';
 import { caseStudies } from './case-studies/content';
 import { articles } from './blog/articles';
+import { EXTERNAL_CANONICAL } from './blog/canonicals';
 import { guides } from './guides/content';
 import { resources } from './resources/content';
 import { videos, thumb } from './videos/content';
@@ -82,7 +83,7 @@ const notFuture = (d: Date) => (d.getTime() > Date.now() ? new Date() : d);
 export default function sitemap(): MetadataRoute.Sitemap {
   const pages = routes.map(({ path, priority }) => ({ url: `${BASE}${path}`, lastModified: SITE_UPDATED, priority }));
   const studies = caseStudies.map(study => ({ url: `${BASE}/case-studies/${study.slug}`, lastModified: CASE_STUDIES_UPDATED, priority: 0.6 }));
-  const posts = articles.map(article => ({ url: `${BASE}/blog/${article.slug}`, lastModified: new Date(article.modified || article.date), priority: 0.7 }));
+  const posts = articles.filter(article => !(article.slug in EXTERNAL_CANONICAL)).map(article => ({ url: `${BASE}/blog/${article.slug}`, lastModified: new Date(article.modified || article.date), priority: 0.7 }));
   const guidePages = guides.map(guide => ({ url: `${BASE}/guides/${guide.slug}`, lastModified: new Date(guide.updated), priority: 0.8 }));
   const videoPages = videos.map(video => ({
     url: `${BASE}/videos/${video.slug}`,

@@ -106,11 +106,11 @@ export default function ScaleWithAI({ overviewHref = 'https://scalewithai.in/' }
                   <li><strong>Ahmedabad</strong><span>sold out, 100+ owners</span></li>
                   <li><strong>Surat</strong><span>sold out, 200+ owners</span></li>
                   <li><strong>Mumbai</strong><span>350+ participants, full house</span></li>
-                  <li><strong>Vadodara</strong><span>300+ participants, full house</span></li>
+                  <li><strong>Vadodara</strong><span>nearly 150 participants, full house</span></li>
                 </ul>
                 <div className={styles.stats}>
-                  <p><CountUp value={2000} /><span>owners trained across the movement</span></p>
-                  <p><CountUp value={1000} /><span>member community</span></p>
+                  <p><CountUp value={2100} /><span>people trained on AI in person in the last two years</span></p>
+                  <p><CountUp value={350} /><span>business owners at Scale With AI Mumbai, May 2026</span></p>
                 </div>
               </div>
               <div className={styles.visual}>

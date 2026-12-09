@@ -5,7 +5,7 @@
  */
 export const HAND_META: Record<string, { title?: string; description?: string }> = {
   '/ai-automation': {
-    description: 'AI automation agency in Ahmedabad. Bizgenix AI has built 110+ AI solutions across 60+ organisations, with a working prototype in 7–10 working days.',
+    description: 'AI automation agency in India. Bizgenix AI has built 110+ AI solutions for 60+ organisations, with a working prototype on your data in 7–10 working days.',
   },
   '/products/growth-intelligence': {
     description: 'Growth Intelligence is an AI Chief Value Officer for Tally businesses: 14 measures, cash runway and receivables follow-up, plus a read-only assistant link.',

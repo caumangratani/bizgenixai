@@ -123,6 +123,7 @@ export const tallyFinanceGuides: Guide[] = [
 <tr><td><strong>Cadence</strong></td><td>Weekly decisions as the books refresh, rather than waiting for month-end or annual audit close.</td></tr>
 <tr><td><strong>Fit for MSMEs</strong></td><td>Companies with ₹10–200 crore turnover typically have an accountant and a CA for compliance, leaving the weekly CVO decision seat empty.</td></tr>
 </tbody></table></div>
+<p><strong>Virtual CVO.</strong> Bizgenix AI <a href="/products/growth-intelligence">Growth Intelligence</a> is a Virtual CVO for Tally businesses: software that reads your books every week, ranks where cash and margin are stuck and drafts the actions. Your CA and your team stay in charge. To see the monthly numbers a CVO reads, try the free <a href="/tools/monthly-mis-builder">Monthly MIS builder</a>.</p>
 
 <h2>CVO full form: which one do you mean?</h2>
 <p>CVO has more than one full form, so check which one your question is about.</p>
@@ -180,6 +181,7 @@ export const tallyFinanceGuides: Guide[] = [
       ['Is a CVO the same as a CFO?', 'It grows out of the CFO role. A 2023 ACCA and BDO report describes CFOs moving towards a value-focused remit. In practice, the CVO puts more weight on weekly decisions and follow-through than on reporting.'],
       ['Is a CVO the same as an outsourced finance lead?', 'No. An outsourced finance lead is a person engaged part-time. A CVO is the job, however it is staffed: a person, a team, or software working with the owner. Growth Intelligence is a virtual CVO, which means the software side of that job. It does not replace the person or your CA.'],
       ['Can software act as a Chief Value Officer?', 'Software can do the reading, ranking and preparing every week, and keep a record of what happened. Judgement, negotiation and accountability stay with people.'],
+      ['What is a Virtual CVO?', 'A Virtual CVO is the Chief Value Officer job done partly by software: the weekly reading, ranking and preparing of actions on cash, margin, stock and customers. Bizgenix AI Growth Intelligence is a Virtual CVO for Tally businesses. Decisions stay with the owner.'],
       ['Does a CVO replace my CA?', 'No. Your CA keeps the books, audit and compliance correct. A CVO uses those books to decide what to do next.'],
     ],
     next: giNext('Put a Chief Value Officer on your Tally', 'Growth Intelligence reads your books every sync, prepares three decisions a week with the money attached, and counts only proved results.'),

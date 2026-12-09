@@ -3,8 +3,8 @@ import Link from '../InternalLink';
 import { pageMeta } from '../seo';
 import ServicePage, { type ServiceContent } from '../services/ServicePage';
 
-const title = 'AI Consulting in Ahmedabad for Mid-Size Businesses';
-const description = 'AI consulting and development in Ahmedabad: use-case assessment, custom AI systems and team training, with scope and acceptance criteria agreed first.';
+const title = 'AI Company in Ahmedabad for Custom AI and Consulting';
+const description = 'Bizgenix AI is an AI company in Ahmedabad: custom AI systems, AI products, consulting and team training, with a working prototype in 7–10 working days.';
 
 export const metadata: Metadata = pageMeta({ title, description, path: '/ai-consultant-ahmedabad' });
 
@@ -13,9 +13,9 @@ const content: ServiceContent = {
   eyebrow: 'AI Consultant in Ahmedabad',
   serviceType: 'AI consulting and AI implementation',
   areaServedCity: 'Ahmedabad',
-  h1: 'AI consulting and custom AI solutions in Ahmedabad.',
-  lead: 'Bizgenix AI helps business owners in Ahmedabad assess AI use cases, choose suitable products or custom solutions, and train their teams. Led by founder Umang Ratani, our team works from Science City Road, Sola, with scope, data access and acceptance criteria agreed before implementation.',
-  note: <>Who we work with: owner-led Indian businesses and MSMEs that have outgrown WhatsApp, Excel and monthly reports, across manufacturing, textiles and apparel, real estate and construction, retail, chemicals and engineering, jewellery and professional services. See <Link href="/proof/solutions">18 implementations</Link>.</>,
+  h1: 'AI company in Ahmedabad for custom AI systems, AI products and consulting.',
+  lead: 'Bizgenix AI is an AI company in Ahmedabad, on Science City Road, Sola, that builds custom AI systems and AI products for owner-led businesses and advises them on where AI pays back first. Led by founder Umang Ratani, our team works from Science City Road, Sola, with scope, data access and acceptance criteria agreed before implementation.',
+  note: <>Who we work with: owner-led Indian businesses and MSMEs that have outgrown WhatsApp, Excel and monthly reports, across manufacturing, textiles and apparel, real estate and construction, retail, chemicals and engineering, jewellery and professional services. See <Link href="/proof/solutions">18 implementations</Link>. Gujarat proof: one operating system for <Link href="/case-studies/bhaskar-silk-mills">Bhaskar Silk Mills, Surat</Link> that replaced 80+ spreadsheets, and <Link href="/scale-with-ai/ahmedabad-october-2026">Scale With AI Ahmedabad</Link> for 300+ business owners in October 2026.</>,
   primaryCta: 'Book a first conversation',
   whatTitle: 'What we do for Ahmedabad businesses.',
   whatIntro: 'Consulting, building and training from one team, led by Dr. CA Umang Ratani.',
@@ -52,6 +52,7 @@ const content: ServiceContent = {
     { title: 'Prototype, then build', text: 'You see it working on your own data before the full build.' },
   ],
   faqs: [
+    { q: 'Is Bizgenix AI an AI company in Ahmedabad?', a: 'Yes. Bizgenix AI is headquartered at G-13, Silver Radiance-2, Science City Road, Sola, Ahmedabad 380060. We build AI products and custom AI systems, and run consulting and training, for businesses in Ahmedabad and across India.' },
     { q: 'How do I choose an AI solutions company in Ahmedabad?', a: 'Ask for a relevant workflow demonstration, data and integration requirements, human review controls, acceptance criteria and an ongoing support plan. Compare the complete scope, not only a tool licence or a promised result.' },
     { q: 'What should I bring to an AI consulting meeting?', a: 'Bring your business objective, one current workflow, the tools involved, approximate team size and your target timeline. Begin with anonymised examples; agree access before sharing confidential records.' },
     { q: 'How much will an AI solution cost?', a: 'Cost depends on scope, data preparation, integrations, usage and support. A scoped proposal follows the requirements discussion. We do not quote a universal price or guaranteed return for every workflow.' },
@@ -70,6 +71,8 @@ const content: ServiceContent = {
   ] },
   related: [
     { label: 'AI trainer in Ahmedabad', href: '/ai-trainer-ahmedabad' },
+    { label: 'AI company in Surat', href: '/ai-company/surat' },
+    { label: 'AI company by city', href: '/ai-company' },
     { label: 'AI automation in Ahmedabad', href: '/ai-automation-ahmedabad' },
     { label: 'AI solutions company in Gujarat', href: '/ai-solutions-company-gujarat' },
     { label: 'Compare products and custom development', href: '/blog/custom-ai-vs-ready-made-software' },

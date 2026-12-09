@@ -17,7 +17,7 @@ export const topics: Topic[] = [
   {
     id: 'mis', label: 'MIS reports and month-end',
     hub: { href: '/tally', label: 'Tally, finance and AI guides' },
-    order: ['monthly-mis-report-format', 'mis-report-in-tally', 'types-of-mis-reports', 'mis-report-for-manufacturing-company', 'monthly-reports-in-tally', 'tally-weekly-owner-review'],
+    order: ['monthly-mis-report-format', 'mis-report-in-tally', 'types-of-mis-reports', 'mis-report-for-manufacturing-company', 'monthly-reports-in-tally', 'tally-weekly-owner-review', 'mis-dashboard-for-small-business'],
     bridge: ['cash-flow-forecast-from-tally', 'chief-value-officer'],
     routes: [{ href: GI, label: 'Growth Intelligence, an AI Chief Value Officer for Tally' }, { href: '/custom-solutions', label: 'custom dashboards and report automation' }, { href: '/resources/monthly-mis-report-format-excel', label: 'free monthly MIS format in Excel' }],
   },
@@ -52,7 +52,7 @@ export const topics: Topic[] = [
   {
     id: 'consult', label: 'Choosing and buying AI',
     hub: { href: '/ai-consulting', label: 'AI consulting for Indian SMEs' },
-    order: ['how-to-choose-an-ai-consultant-india', 'hire-ai-development-company-india', 'cost-to-build-ai-automation-or-agent', 'evaluate-ai-automation-pilot', 'ai-agents-for-small-business', 'whatsapp-automation-for-business', 'whatsapp-crm-for-indian-sales-teams', 'compare-ai-sales-automation-costs', 'gujarati-voice-ai-agent'],
+    order: ['how-to-choose-an-ai-consultant-india', 'hire-ai-development-company-india', 'cost-to-build-ai-automation-or-agent', 'evaluate-ai-automation-pilot', 'ai-agents-for-small-business', 'whatsapp-automation-for-business', 'whatsapp-crm-for-indian-sales-teams', 'compare-ai-sales-automation-costs', 'gujarati-voice-ai-agent', 'ai-voice-agent-indian-languages', 'create-whatsapp-link'],
     bridge: ['corporate-ai-training-plan', 'ai-for-excel'],
     routes: [{ href: '/ai-consulting', label: 'AI consulting company for SMEs in India' }, { href: '/ai-automation', label: 'AI automation agency in India' }, { href: '/ai-consultant-ahmedabad', label: 'AI consulting in Ahmedabad' }],
   },
@@ -99,6 +99,11 @@ export const routeOverrides: Record<string, Route[]> = {
   'whatsapp-crm-for-indian-sales-teams': [{ href: '/products/ai-crm', label: 'AI CRM for Indian sales teams' }, { href: '/products/bizchat', label: 'BizChat WhatsApp automation' }, { href: '/ai-automation', label: 'AI automation agency in India' }],
   'compare-ai-sales-automation-costs': [{ href: '/products/ai-crm', label: 'AI CRM' }, { href: '/products/voice-ai', label: 'Voice AI agent in Gujarati, Hindi and English' }, { href: '/ai-automation', label: 'AI automation agency in India' }],
   'gujarati-voice-ai-agent': [{ href: '/products/voice-ai', label: 'Voice AI agent in Gujarati, Hindi and English' }, { href: '/ai-solutions-company-gujarat', label: 'AI solutions company in Gujarat' }, { href: '/ai-agent-development', label: 'AI agent development company in India' }],
+  // Rendered next-step rows must stay at three links. The Indian-languages guide is the next
+  // item in this topic, and the Gujarati guide body links to it.
+  'ai-voice-agent-indian-languages': [{ href: '/products/voice-ai', label: 'AI voice agent' }, { href: '/guides/gujarati-voice-ai-agent', label: 'Gujarati voice AI agent' }, { href: '/ai-agent-development', label: 'AI agent development company in India' }],
+  'mis-dashboard-for-small-business': [{ href: GI, label: 'Growth Intelligence, an AI Chief Value Officer for Tally' }, { href: '/tools/monthly-mis-builder', label: 'free Monthly MIS builder' }, { href: '/guides/monthly-mis-report-format', label: 'monthly MIS report format' }],
+  'create-whatsapp-link': [{ href: '/tools/whatsapp-link-generator', label: 'free WhatsApp link generator' }, { href: '/products/bizchat', label: 'BizChat WhatsApp automation' }, { href: '/guides/whatsapp-automation-for-business', label: 'WhatsApp automation for business' }],
   'one-day-ai-workshop-for-business-owners': [{ href: '/scale-with-ai', label: 'Scale With AI workshops' }, { href: '/ai-trainer-ahmedabad', label: 'AI trainer in Ahmedabad' }, { href: '/corporate-ai-training', label: 'corporate AI training in India' }],
   'ai-training-in-gujarati-for-small-businesses': [{ href: '/corporate-ai-training-gujarat', label: 'corporate AI training in Gujarat' }, { href: '/ai-trainer-ahmedabad', label: 'AI trainer in Ahmedabad' }, { href: '/corporate-ai-training', label: 'corporate AI training in India' }],
   'safe-ai-for-teams-dpdp': [{ href: '/corporate-ai-training', label: 'corporate AI training in India' }, { href: '/ai-trainer-india', label: 'AI trainer in India: Dr. CA Umang Ratani' }, { href: '/tools/ai-readiness-score', label: 'free AI readiness score' }],

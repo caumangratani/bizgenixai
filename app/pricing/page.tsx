@@ -34,7 +34,7 @@ const content: ServiceContent = {
     { title: 'Bizgenix AI CRM: CRM only', text: '₹1,700 a user a month, ₹1,450 on a six-month plan, ₹1,300 on a yearly plan. Lead capture, pipeline, follow-ups and team assignment.' },
     { title: 'Bizgenix AI CRM: complete system', text: '₹2,500 a user a month, ₹2,150 on a six-month plan, ₹1,900 on a yearly plan. The full sales operating system.' },
     { title: 'Biz Chat (WhatsApp)', text: '₹50,000 a year. Meta charges WhatsApp conversation fees separately, including service replies beyond 1,000 a month.' },
-    { title: 'AI Voice Agent', text: '₹1,20,000 a year for the agent. Call minutes and number rental are at actuals. Hindi, Gujarati and English; other languages on request.' },
+    { title: 'AI Voice Agent', text: '₹1,20,000 a year for the agent. Call minutes and number rental are at actuals. English, Hindi, Hinglish and Gujarati; Marathi, Tamil, Telugu, Kannada and Malayalam tested on request.' },
     { title: 'Corporate AI training', text: '₹1,40,000 for a customised full-day on-site workshop for 20 to 150 people (not per seat). Travel and stay outside Ahmedabad at actuals.' },
     { title: 'Scale With AI recorded programme', text: '₹15,000 a person for all 12 recorded modules with 12 months of access, at course.bizgenix.ai.' },
   ],

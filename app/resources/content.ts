@@ -199,7 +199,7 @@ export const resources: Resource[] = [
     pages: 11,
     sizeMb: 1.8,
     toc: ["The phone still brings the serious buyers, and it is where they are lost", "A phone call handled from hello to CRM entry: call, listen, understand, reply, act", "Unlimited agents, one for each job", "Inbound: every call answered, even after hours", "Outbound: upload a list and the agent calls every number", "One price for the agent; call usage at cost"],
-    faqs: [["Which languages does the AI Voice Agent speak?", "Hindi, Gujarati and English; other languages on request."], ["How much does it cost?", "₹1,20,000 a year for the agent, with call minutes and number rental at actuals, before 18% GST."]],
+    faqs: [["Which languages does the AI Voice Agent speak?", "English, Hindi, Hinglish and Gujarati today. The voice platform also lists Marathi, Tamil, Telugu, Kannada and Malayalam, tested on your own calls before go-live."], ["How much does it cost?", "₹1,20,000 a year for the agent, with call minutes and number rental at actuals, before 18% GST."]],
     related: [{ label: 'Voice AI', href: '/products/voice-ai' }, { label: 'AI voice agents for Indian businesses', href: '/blog/ai-voice-agents-indian-businesses' }],
   },
   {
