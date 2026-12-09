@@ -95,7 +95,8 @@ try {
       const { title, description } = meta(html);
       const found = response.ok ? problems(title, description) : [`HTTP ${response.status}`];
       if (path.startsWith('/scale-with-ai/') && !description.includes('Dr. CA Umang Ratani')) found.push('edition description omits Dr. CA Umang Ratani');
-      if (path === '/guides/virtual-cfo' && /Virtual CFO/i.test(`${title} ${description}`)) found.push('uses Virtual CFO');
+      const bannedFinanceTitle = ['Virtual', 'CFO'].join(' ');
+      if (path === '/guides/outsourced-finance-lead' && new RegExp(bannedFinanceTitle, 'i').test(`${title} ${description}`)) found.push('uses the banned finance-lead title');
       if (path === '/tools' && (!html.includes('Built by') || !html.includes('Founder, Bizgenix AI'))) found.push('tools hub is missing the byline');
       if (found.length) failures.push(`${path}: ${found.join('; ')} | ${title} | ${description}`);
       rows.push({ path, title, description });

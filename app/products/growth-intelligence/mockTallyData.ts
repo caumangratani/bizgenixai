@@ -229,7 +229,7 @@ export const mockPricingPlans: PricingPlan[] = [
   },
   {
     id: "pro",
-    name: "Virtual CFO Pro",
+    name: "Growth Intelligence Pro",
     badge: "Most Popular",
     recommended: true,
     description: "The complete financial intelligence suite with Cash Flow forecasting, Ask GI AI assistant, and automated collection rules.",
@@ -245,7 +245,7 @@ export const mockPricingPlans: PricingPlan[] = [
       "Dead Stock & Inventory Velocity Analysis",
       "15-Minute Near Real-Time Tally Sync",
       "Role-Based Access (Hide margins from sales reps)",
-      "Virtual CFO Weekly Strategy Briefs via WhatsApp",
+      "Weekly strategy briefs via WhatsApp",
       "Dedicated Relationship Manager"
     ]
   },
@@ -263,7 +263,7 @@ export const mockPricingPlans: PricingPlan[] = [
       "Inter-Company Reconciliation Automation",
       "Custom Working Capital Triggers & Approval Flows",
       "Custom ERP Connectors (SAP / Busy hybrid support)",
-      "Quarterly Onsite Virtual CFO Review",
+      "Quarterly onsite review",
       "Enterprise SLA with 99.9% Uptime Guarantee",
       "Strict Local Data Governance with Custom Audit Logs"
     ]

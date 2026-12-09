@@ -18,7 +18,7 @@ export default function BlogPage() {
       <header className={styles.hero}>
         <p className={styles.eyebrow}>THE BIZGENIX AI BLOG</p>
         <h1>Insights From<br />Our Experts<span>.</span></h1>
-        <p>Business and AI insights from Dr. CA Umang Ratani’s <a href={newsletterUrl} target="_blank" rel="noopener noreferrer">The CEO’s Playbook</a>. Looking for a how-to? See our <a href="/guides">answer-first guides</a>.</p>
+        <p>Business and AI insights from Dr. CA Umang Ratani’s <a href={newsletterUrl} target="_blank" rel="noopener noreferrer">The CEO’s Playbook</a>. Looking for a how-to? See our <a href="/guides">answer-first guides</a>. <a href="/guides" style={{ color: '#1E6138', fontSize: 16, lineHeight: 1.4, display: 'inline-block', paddingBlock: 10, minHeight: 44 }}>Business guides</a> <a href="/tally" style={{ color: '#1E6138', fontSize: 16, lineHeight: 1.4, display: 'inline-block', paddingBlock: 10, minHeight: 44 }}>Tally, finance and AI guides</a></p>
       </header>
       <BlogCatalog />
     </main>
