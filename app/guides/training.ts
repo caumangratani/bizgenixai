@@ -333,64 +333,63 @@ export const trainingGuides: Guide[] = [
     next: trainingNext('Want your team using Claude properly?', 'Our corporate AI training covers Projects, Cowork and safe use on your own workflows.'),
   },
   {
-    // Exception to the "no competitor names" rule: Umang allowed this one disclosed, unranked page on 6 Dec 2026 (9:06 PM IST).
-    // Every rival figure is that provider's own claim from its own page, opened 6 Dec 2026. Re-open each page before changing `updated`.
+    // Rewritten 10 Dec 2026 (SEO desk): no other providers named or linked, per the standing "no rival names in public
+    // copy" rule. Replaces the 6 Dec comparison of ten named providers. Slug kept so links and rankings carry over.
     slug: 'ai-training-providers-india',
-    title: 'AI Training in India: 10 Providers Compared (2026)',
-    h1: 'AI training in India for business owners and company teams: 10 providers compared (2026)',
-    description: 'Ten AI training providers in India compared on who they suit, who teaches, delivery and their own published numbers. Listed alphabetically, with a disclosure.',
-    answer: 'There is no single right AI trainer in India. Owner-run businesses that want AI applied to their own sales, finance and MIS suit a named in-person trainer; companies with many teams or cities suit a training company; large workforces suit an online platform. This page compares ten providers alphabetically, using each provider\'s own published claims.',
+    title: 'How to Choose an AI Training Provider in India (2026)',
+    h1: 'How to choose an AI training provider in India for your business or team',
+    description: 'How to choose an AI training provider in India: the four kinds of provider, five questions to compare them and what to ask before you book.',
+    answer: 'Choose an AI training provider by who needs training and what should be different afterwards. Owner-run businesses that want AI applied to their own sales, finance and reporting suit a named trainer who teaches in person on their work; companies with many teams or cities suit a training company; large workforces suit an online platform. Ask who will teach, whether exercises use your own work, and what each person leaves with.',
     date: '2026-12-06',
-    updated: '2026-12-06',
+    updated: '2026-12-10',
     tags: ['Corporate AI Training', 'Buyer guide', 'AI Workshops'],
-    minutes: 7,
+    minutes: 6,
     byFounder: true,
     html: `
-<p><strong>Disclosure.</strong> Bizgenix AI publishes this page, and Dr. CA Umang Ratani is one of the ten options. No provider paid to appear or was asked for approval. Numbers for other providers are their own claims from their own websites. We have not audited them, and you shouldn't treat any of them, ours included, as independently verified. Providers are listed alphabetically, not ranked.</p>
+<p><strong>Disclosure.</strong> Bizgenix AI publishes this guide and runs corporate AI training. We describe kinds of providers, not named companies, so you can apply the same questions to anyone, us included.</p>
 <h2>Quick answer</h2>
-<p>There is no single right AI trainer in India. The right one depends on who needs training and what you want left behind afterwards.</p>
+<p>There is no single right AI trainer in India. The right one depends on who needs training and what you want left behind afterwards: a habit, a working automation, or a certificate.</p>
 <ul>
-<li><strong>For owners of family-run and mid-sized businesses</strong> who want AI applied to sales, finance, operations and MIS, in person: Dr. CA Umang Ratani (Bizgenix AI), a chartered accountant and business consultant who has trained 2,100+ people on AI physically in the last two years.</li>
-<li><strong>For a named independent trainer running hands-on team workshops:</strong> Rushabh Mehta (Special Forces of AI, Mumbai), Hitesh Motwani (Mumbai) or Parikshit Khanna (Delhi NCR).</li>
-<li><strong>For instructor-led programmes across many cities or many teams at once:</strong> Ai-LearnX (Noida), Edstellar or Technovids (Bengaluru).</li>
-<li><strong>For large workforces on online, certificate-led learning paths:</strong> Simplilearn for Business, Great Learning for Business or upGrad Enterprise.</li>
+<li><strong>Owners and teams of family-run and mid-sized businesses</strong> who want AI applied to sales, finance, operations and MIS: a named trainer who teaches in person on your own work.</li>
+<li><strong>A department that needs a hands-on workshop:</strong> an independent trainer who teaches every session personally.</li>
+<li><strong>Many teams or many cities at once:</strong> a training company with a pool of trainers and a fixed curriculum.</li>
+<li><strong>Hundreds or thousands of employees:</strong> an online learning platform with certificates and completion tracking.</li>
 </ul>
-<h2>How we compared them</h2>
-<p>We asked the same five questions of every provider.</p>
+<h2>The four kinds of AI training provider</h2>
+<div class="tableWrap"><table><thead><tr><th>Kind</th><th>Best for</th><th>Who teaches</th><th>Delivery</th><th>Watch for</th></tr></thead><tbody>
+<tr><td>Practitioner trainer who also builds AI systems</td><td>Owner-run businesses that want AI inside daily work</td><td>A named person</td><td>In person at your office, sometimes open workshops</td><td>Limited dates; one person’s calendar</td></tr>
+<tr><td>Independent trainer</td><td>One team or department, hands-on</td><td>A named person</td><td>On site or live online</td><td>Generic exercises unless you ask for your own</td></tr>
+<tr><td>Training company</td><td>Many teams or cities on one curriculum</td><td>A trainer from its pool</td><td>On site, virtual or hybrid</td><td>Who exactly teaches your batch</td></tr>
+<tr><td>Online learning platform</td><td>Large workforces, certificates</td><td>Recorded content plus live mentors</td><td>Self-paced or blended</td><td>Completion without change in daily work</td></tr>
+</tbody></table></div>
+<h2>Five questions to compare any provider</h2>
 <ol>
 <li><strong>Who is it built for?</strong> Owners and leaders, business teams, technical teams, or large workforces.</li>
 <li><strong>Who teaches?</strong> A named person, or a trainer from a pool.</li>
 <li><strong>How far does it go?</strong> AI awareness, everyday tools, automation, or custom AI systems.</li>
 <li><strong>How is it delivered?</strong> In person at your office or an event, live online, or self-paced.</li>
-<li><strong>What does it say publicly?</strong> Published prices, named clients, and the provider's own numbers.</li>
+<li><strong>What can it show?</strong> Published prices, named clients, photos or press from real sessions.</li>
 </ol>
-<h2>The comparison</h2>
-<p>The last column is what each provider says about itself on its own website, checked on 6 December 2026.</p>
-<div class="tableWrap"><table><thead><tr><th>Provider</th><th>Type</th><th>Built for</th><th>Who teaches</th><th>Delivery</th><th>Own claims</th></tr></thead><tbody><tr><td><a href="https://ai-learnx.com/pages/blog_best_ai_training_companies_india.php" rel="nofollow noopener" target="_blank">Ai-LearnX Innovations</a></td><td>Training company, Noida</td><td>Business teams and developers</td><td>Founder-led team</td><td>On-site or online across India</td><td>100,000+ professionals trained; 200+ companies</td></tr><tr><td><a href="/corporate-ai-training">Dr. CA Umang Ratani, Bizgenix AI</a></td><td>Trainer and AI solutions company, Ahmedabad</td><td>Owners, leadership and whole teams in owner-run businesses</td><td>Dr. CA Umang Ratani in person</td><td>In person at your office, open Scale With AI workshops, recorded course</td><td>2,100+ people trained on AI physically in the last two years; 20,000+ people trained across his career; full-day on-site training ₹1,40,000 + GST for the group (20 to 150 people)</td></tr><tr><td><a href="https://www.edstellar.com/corporate-training/ai" rel="nofollow noopener" target="_blank">Edstellar</a></td><td>Corporate training company</td><td>Whole workforce to senior leaders</td><td>Trainer from its network</td><td>On-site, virtual or hybrid</td><td>165 AI programmes; 5,000+ certified trainers; 200+ organisations trained</td></tr><tr><td><a href="https://www.mygreatlearning.com/enterprise" rel="nofollow noopener" target="_blank">Great Learning for Business</a></td><td>Enterprise learning platform</td><td>Companies, beginner to advanced</td><td>Mentors in cohorts of 30</td><td>Online, blended or classroom</td><td>1M+ learners; 250+ enterprise partners</td></tr><tr><td><a href="https://hiteshmotwani.com/ai-training/" rel="nofollow noopener" target="_blank">Hitesh Motwani</a></td><td>Independent trainer, Mumbai</td><td>Corporate teams, executives, L&amp;D and marketing</td><td>Hitesh Motwani</td><td>On-site, virtual or hybrid</td><td>17+ years; 200,000+ professionals trained; 600+ corporations</td></tr><tr><td><a href="https://www.parikshitkhanna.com/" rel="nofollow noopener" target="_blank">Parikshit Khanna</a></td><td>Independent trainer, Delhi NCR</td><td>Corporate teams across functions</td><td>Parikshit Khanna</td><td>On-site across India or live online</td><td>3,50,000+ professionals reached</td></tr><tr><td><a href="https://specialforcesofai.com/" rel="nofollow noopener" target="_blank">Rushabh Mehta, Special Forces of AI</a></td><td>Independent trainer, Mumbai</td><td>Teams and leaders</td><td>Rushabh Mehta</td><td>Live workshops in India and abroad</td><td>50,000+ people trained; 500+ workshops; 100+ companies</td></tr><tr><td><a href="https://www.simplilearn.com/corporate-training" rel="nofollow noopener" target="_blank">Simplilearn for Business</a></td><td>Online corporate training</td><td>Large, distributed workforces</td><td>Live experts plus self-paced content</td><td>Mostly remote, blended</td><td>700 live sessions a month; 80% completion rate</td></tr><tr><td><a href="https://www.technovids.com/" rel="nofollow noopener" target="_blank">Technovids</a></td><td>AI and cloud training company, Bengaluru</td><td>Non-technical staff to engineers</td><td>Trainer from its team</td><td>On-site in 14 cities, in-house or online</td><td>Two-day 16-hour business programmes; founded 2019</td></tr><tr><td><a href="https://www.upgrad-enterprise.com/" rel="nofollow noopener" target="_blank">upGrad Enterprise</a></td><td>Workforce skilling platform</td><td>New professionals to senior leaders</td><td>Platform plus live sessions</td><td>Self-paced, live and workshops</td><td>10M+ learners; 3,000+ corporate partners</td></tr></tbody></table></div>
-<h2>Who each option suits</h2>
-<h3>Owner-run businesses that want AI inside daily work</h3>
-<p>Dr. CA Umang Ratani's sessions start from the owner's own numbers and processes: sales follow-up, collections, MIS and reporting, and Tally-based finance. Company-wide trainings have included Precihole, Kalamandir Jewellers, SJ Sangath and Lilac Insights. He also led an AI masterclass for 700+ apparel professionals with CMAI in Mumbai. Because Bizgenix AI also builds <a href="/custom-solutions">custom AI systems</a>, a training can lead straight into a working tool. If you want a trainer with a large national headcount or a certificate, look at the next groups instead.</p>
-<h3>Named independent trainers</h3>
-<p>Rushabh Mehta, Hitesh Motwani and Parikshit Khanna each teach their own sessions and cover ChatGPT, Claude, Copilot and Gemini, with automation for advanced teams. Choose by city, by the tools your company already uses, and by whether you want one session or a programme.</p>
-<h3>Training companies with many trainers</h3>
-<p>Ai-LearnX, Edstellar and Technovids can run the same programme for many teams or cities. Ask who exactly will teach your batch before you sign.</p>
-<h3>Online platforms</h3>
-<p>Simplilearn, Great Learning and upGrad suit companies that need hundreds or thousands of employees through structured paths, with certificates and completion tracking. They are less suited to a single owner-led team that wants its own processes rebuilt.</p>
-<h2>Questions to ask any AI trainer before you book</h2>
+<h2>Questions to ask before you book</h2>
 <ol>
 <li>Will the person named on the proposal teach every session?</li>
 <li>Will exercises use our own data, documents and processes?</li>
+<li>Which AI tools will be used, and does that match the tools our company has approved?</li>
 <li>What will each participant leave with: prompts, a working automation, a certificate?</li>
 <li>Can you show a named client in our industry or of our size?</li>
 <li>Is the price per day, per batch or per participant, and is GST included?</li>
 <li>What happens after the session: follow-up, office hours, or implementation help?</li>
 </ol>
-<h2>Sources</h2>
-<p>Each provider's details come from its own page, linked in the table and opened on 6 December 2026. Bizgenix AI figures come from its published facts and <a href="/corporate-ai-training">event records</a>. If you run one of these providers and something here is out of date, write to info@bizgenix.ai and we'll correct it.</p>
+<h2>What good training leaves behind</h2>
+<p>Thirty days later, people should be using AI on at least one task they do every week, with a short AI-use policy they understand. If nothing changed in the work, the session was a talk, not training. Our guide to <a href="/guides/evaluate-corporate-ai-training">evaluating corporate AI training</a> shows how to check this.</p>
+<h2>Where Bizgenix AI fits</h2>
+<p>Dr. CA Umang Ratani teaches every Bizgenix AI corporate session in person, on the company’s own sales, finance, MIS and operations work. He has trained 2,100+ people on AI physically in the last two years, including a masterclass for 700+ apparel professionals with CMAI in Mumbai and a full day for 150 people at Kalamandir Jewellers in Surat. Company trainings have also included Precihole, SJ Sangath and Lilac Insights. Because Bizgenix AI also builds <a href="/custom-solutions">custom AI systems</a>, a training can lead straight into a working tool. If you need certificates for thousands of employees, an online platform will suit you better.</p>
 `,
     faqs: [
+      ['How do I choose an AI training provider?', 'Start with who needs training and what should change afterwards. Then ask who will teach, whether exercises use your own work, which tools are covered, what each person leaves with and what support follows the session.'],
       ['How much does corporate AI training cost in India?', 'Prices vary widely and most providers do not publish them. Bizgenix AI publishes its customised full-day on-site training at ₹1,40,000 plus GST for a group of 20 to 150 people. Ask other providers whether their quote is per day, per batch or per participant.'],
       ['Is in-person AI training better than online?', 'In person works better when the goal is changing how a team works, because the trainer can build on your real processes in the room. Online works better for reaching many people across locations at a steady pace.'],
+      ['Should we choose a certificate course or an in-house workshop?', 'Choose a certificate course when individuals need a credential. Choose an in-house workshop when the goal is a team using AI on its own work next week.'],
       ['Which AI tools should a company team learn first?', 'Start with the assistant your company already pays for (ChatGPT, Microsoft Copilot, Gemini or Claude), then move to automation once people use it daily.'],
       ['Who is Dr. CA Umang Ratani?', 'Dr. CA Umang Ratani is the founder and CEO of Bizgenix AI, an Ahmedabad-based AI solutions and training company working with businesses across India. A chartered accountant with 13+ years advising businesses, he has trained 2,100+ people on AI physically in the last two years.'],
     ],
