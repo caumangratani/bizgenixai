@@ -43,3 +43,7 @@ export async function upiQrPng(payload: string): Promise<Uint8Array> {
   const buf = await qr.toBuffer(payload, { type: 'png', margin: 1, width: 280, errorCorrectionLevel: 'M' });
   return buf instanceof Uint8Array ? buf : new Uint8Array(buf);
 }
+
+/** Same QR helpers for any payload, including a wa.me link. */
+export const qrSvg = upiQrSvg;
+export const qrPng = upiQrPng;

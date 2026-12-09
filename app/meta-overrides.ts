@@ -79,11 +79,11 @@ export const HAND_META: Record<string, { title?: string; description?: string }>
     description: 'Bizgenix AI is an AI solutions company in Ahmedabad, serving Gujarat with products, custom systems and training in Gujarati, Hindi and English.',
   },
   '/tools/ai-readiness-score': {
-    description: 'A free 5-minute AI readiness check for Indian owners. Score eight items from 0 to 2: problem, process, data, owner, team, rules, measurement and budget.',
+    description: 'A free 5-minute AI readiness assessment for Indian owners. Score eight items: problem, process, data, owner, team, rules, measurement and budget.',
   },
   '/tools': {
-    title: 'Free GST, TDS and Business Tools for Indian Owners',
-    description: 'Free tools for Indian business owners and CAs: GST and TDS calculators, compliance calendar, ratio analysis and more. No sign-up, no login.',
+    title: 'Free AI and Business Tools for Indian Owners',
+    description: 'Free AI and business tools for Indian owners: AI readiness check, WhatsApp link generator, monthly MIS builder, finance analysis, GST and TDS calculators.',
   },
   '/tools/gst-calculator': {
     title: 'Free GST Calculator India: Add or Remove GST, CGST, SGST',

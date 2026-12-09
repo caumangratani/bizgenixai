@@ -58,6 +58,18 @@
 @media(max-width:700px){
   .kit .ba-btn,.kit .ba-sample{width:100%}
 }
+.kit .ba-grid.cols-2{align-items:start}
+.kit .ba-kpis{display:grid;gap:10px}
+@media(min-width:800px){.kit .ba-kpis{grid-template-columns:1fr 1fr}}
+.kit .ba-kpi{background:#fff;border:1px solid #D6E3DB;border-radius:12px;padding:12px}
+.kit .ba-kpi b{display:block;font-variant-numeric:tabular-nums;font-size:1.35rem;line-height:1.2;color:#1E6138}
+.kit .ba-flag-good{color:#1E6138;font-weight:700}
+.kit .ba-flag-watch{color:#8A6210;font-weight:700}
+.kit .ba-flag-act{color:#8C2F2F;font-weight:700}
+.kit .ba-error{color:#8C2F2F;font-weight:600;font-size:16px}
+.kit .ba-textlink{display:inline;background:none;border:0;padding:0;color:#1E6138;font:inherit;font-weight:600;text-decoration:underline;text-underline-offset:3px;cursor:pointer;min-height:44px}
+.kit .ba-qr svg{width:200px;height:200px;display:block}
+.kit .ba pre{white-space:pre-wrap;word-break:break-all;background:#F4F7F5;border-radius:10px;padding:12px;font-size:14px;line-height:1.45}
 
 /* Results read first: the answer card gets a Forest edge so it is the heaviest thing on the screen. */
 .kit .ba-card[aria-live]{border-color:#1E6138;border-left-width:6px;background:#F4F7F5}

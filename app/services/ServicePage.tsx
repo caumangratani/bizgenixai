@@ -5,6 +5,7 @@ import Navigation from '../custom-solutions/Navigation';
 import ContactSection from '../ContactSection';
 import PageEnquiry from '../PageEnquiry';
 import { SITE_URL, withToolAttribution } from '../seo';
+import EmbedBadge from '../tools/_kit/EmbedBadge';
 import { CMAI_PRESS, JAGRAN_HEADLINE, PRESS_EVENTS, PRESS_QUOTE } from '../press';
 import styles from './service.module.css';
 
@@ -130,6 +131,7 @@ export default function ServicePage({ content }: { content: ServiceContent }) {
 
       {content.tool && <section className={`${styles.section} ${styles.container}`} aria-label="Tool">
         {content.tool}
+        {content.tool && content.path.startsWith('/tools/') && <EmbedBadge path={content.path} name={content.serviceType} />}
         {content.path.startsWith('/tools') && <PageEnquiry pageName={content.serviceType} path={content.path} {...content.enquiry} />}
       </section>}
 
