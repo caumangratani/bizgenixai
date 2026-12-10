@@ -9,7 +9,7 @@ import { playbooks } from './playbooks/content';
 import { editions } from './scale-with-ai/editions';
 import { KIT_PAGES } from './tools/_kit/pages';
 import { JOBS } from './tools/_kit/lib/jobs';
-import { CITY_PAGES } from './ai-company/cities';
+import { INDEXED_CITY_PAGES } from './ai-company/cities';
 
 const BASE = 'https://bizgenix.ai';
 // Last substantive update of the page group. Change it when those pages change.
@@ -59,7 +59,7 @@ const routes: { path: string; priority: number }[] = [
   { path: '/corporate-ai-training-gujarat', priority: 0.6 },
   { path: '/ai-automation-ahmedabad', priority: 0.6 },
   { path: '/ai-company', priority: 0.7 },
-  ...CITY_PAGES.map(c => ({ path: `/ai-company/${c.slug}`, priority: 0.8 })),
+  ...INDEXED_CITY_PAGES.map(c => ({ path: `/ai-company/${c.slug}`, priority: 0.8 })),
   { path: '/press', priority: 0.5 },
   { path: '/tools/ai-readiness-score', priority: 0.9 },
   { path: '/tools/gst-reconciliation', priority: 0.9 },

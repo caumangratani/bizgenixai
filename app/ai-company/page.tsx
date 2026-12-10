@@ -2,10 +2,10 @@
 import type { Metadata } from 'next';
 import { pageMeta, SITE_URL } from '../seo';
 import ServicePage, { type ServiceContent } from '../services/ServicePage';
-import { CITY_PAGES } from './cities';
+import { INDEXED_CITY_PAGES as CITY_PAGES } from './cities';
 
 const title = 'AI Company for Businesses Across India | Bizgenix AI';
-const description = 'Bizgenix AI builds custom AI systems, AI agents and AI products for businesses in Mumbai, Pune, Bangalore, Delhi NCR, Chennai, Hyderabad and Surat.';
+const description = 'Bizgenix AI builds custom AI systems, AI agents and AI products for businesses in Surat, Mumbai, Pune and Delhi NCR, delivered from our Ahmedabad office.';
 const path = '/ai-company';
 
 export const metadata: Metadata = pageMeta({ title, description, path });
@@ -39,7 +39,7 @@ const content: ServiceContent = {
   ],
   faqs: [
     { q: 'Where is Bizgenix AI based?', a: 'In Ahmedabad, at G-13, Silver Radiance-2, Science City Road, Sola, Ahmedabad 380060. It is our only office.' },
-    { q: 'Do you work with businesses outside Gujarat?', a: 'Yes. We deliver remotely across India and travel for workshops, training and go-live. Recent sessions include Mumbai, Pune and Gurugram.' },
+    { q: 'Do you work with businesses outside Gujarat?', a: 'Yes. We deliver remotely across India, including Bengaluru, Chennai and Hyderabad, and travel for workshops, training and go-live. Recent sessions include Mumbai, Pune and Gurugram.' },
     { q: 'How much does an AI project cost?', a: 'Custom work is quoted after a written scope. Ready products and training have published prices on our pricing page.' },
   ],
   related: [

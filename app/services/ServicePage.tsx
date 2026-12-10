@@ -21,7 +21,7 @@ export type ServiceContent = {
   whatIntro: string;
   items: { title: string; text: string }[];
   /** Second card grid, e.g. example workflows by industry. */
-  extra?: { title: string; intro: string; items: { title: string; text: string }[] };
+  extra?: { title: string; intro: string; items: { title: string; text: string }[]; /** Cited public facts about the place or industry, each with its source link. */ facts?: { text: string; source: string; href: string }[] };
   /** Named workshops delivered: organisation, place, format, audience, a real photo and a link to the post or reel. Real ones only. */
   workshops?: { title: string; intro: string; items: { org: string; place?: string; date?: string; format: string; audience?: string; photo?: { src: string; alt: string; width: number; height: number }; link?: { label: string; href: string } }[] };
   proofTitle?: string;
@@ -161,6 +161,9 @@ export default function ServicePage({ content }: { content: ServiceContent }) {
             <h3>{item.title}</h3>
             <p>{item.text}</p>
           </article>)}</div>
+          {content.extra.facts && content.extra.facts.length > 0 && <ul className={styles.note} style={{ marginTop: 24, paddingLeft: 18 }}>
+            {content.extra.facts.map(fact => <li key={fact.href + fact.text} style={{ marginBottom: 8 }}>{fact.text} Source: <a href={fact.href} target="_blank" rel="noopener" style={{ color: '#1E6138' }}>{fact.source}</a>.</li>)}
+          </ul>}
         </div>
       </section>}
 

@@ -13,7 +13,8 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ city: string }> }): Promise<Metadata> {
   const city = cityBySlug((await params).city);
   if (!city) return {};
-  return pageMeta({ title: city.title, description: city.description, path: `/ai-company/${city.slug}` });
+  // Cities with no local work yet stay reachable but are noindex (doorway-page check, 10 Dec 2026).
+  return pageMeta({ title: city.title, description: city.description, path: `/ai-company/${city.slug}`, index: city.indexed });
 }
 
 // Same six services on every city page; the city-specific copy is in industries, delivery, proof and FAQs.
@@ -41,7 +42,7 @@ export default async function CityPageRoute({ params }: { params: Promise<{ city
     whatTitle: `What we build for ${city.searchName} businesses.`,
     whatIntro: 'AI products and custom AI systems first, with consulting and training to make them stick.',
     items: services(city),
-    extra: { title: `Where AI pays first in ${city.name}.`, intro: city.industriesIntro, items: city.industries },
+    extra: { title: `Where AI pays first in ${city.name}.`, intro: city.industriesIntro, items: city.industries, facts: city.facts },
     proofTitle: 'Proof.',
     proofIntro: city.proofIntro,
     proof: city.proof,
