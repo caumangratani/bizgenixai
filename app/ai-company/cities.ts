@@ -26,6 +26,10 @@ export type CityPage = {
   faqs: { q: string; a: string }[];
   related: { label: string; href: string }[];
   volumes: string;         // internal note, not rendered
+  /** false = doorway risk: no local work we can show yet. Page stays reachable but is noindex, out of the sitemap and the hub. */
+  indexed: boolean;
+  /** Cited public facts about the city's industries, rendered under the industries grid with the source link. */
+  facts?: { text: string; source: string; href: string }[];
 };
 
 const office = 'G-13, Silver Radiance-2, Science City Road, Sola, Ahmedabad 380060';
@@ -82,6 +86,7 @@ export const CITY_PAGES: CityPage[] = [
       { label: 'All cities we work in', href: '/ai-company' },
     ],
     volumes: 'ai company in bangalore 1,000; ai development company in bangalore 210; ai training in bangalore 720 (Google Ads India, Treg 10 Dec 2026)',
+    indexed: false,
   },
   {
     slug: 'pune',
@@ -132,6 +137,10 @@ export const CITY_PAGES: CityPage[] = [
       { label: 'All cities we work in', href: '/ai-company' },
     ],
     volumes: 'ai company in pune 590; ai training in pune 140',
+    indexed: true,
+    facts: [
+      { text: 'The Ministry of MSME’s profile of Pune district lists an auto-ancillary cluster in Pimpri-Chinchwad and Bhosari, an engineering and auto cluster at Baramati and an electronics cluster on Satara Road, and names automobile spare parts, machine tools, diesel engines and electronics among the district’s major exports.', source: 'MSME-DI Mumbai, Brief Industrial Profile of Pune District', href: 'https://dcmsme.gov.in/dips/IPS%20Pune%20New.pdf' },
+    ],
   },
   {
     slug: 'chennai',
@@ -182,6 +191,7 @@ export const CITY_PAGES: CityPage[] = [
       { label: 'All cities we work in', href: '/ai-company' },
     ],
     volumes: 'ai company in chennai 480; ai development company in chennai 170; ai training in chennai 320',
+    indexed: false,
   },
   {
     slug: 'delhi-ncr',
@@ -232,6 +242,10 @@ export const CITY_PAGES: CityPage[] = [
       { label: 'All cities we work in', href: '/ai-company' },
     ],
     volumes: 'ai company in delhi 140 + noida 110 + gurgaon 90 = 340; ai training in delhi 70, noida 70, gurgaon 20',
+    indexed: true,
+    facts: [
+      { text: 'Haryana’s MSME directorate lists apparel manufacturing, auto components, light engineering and decorative lighting clusters in Gurugram.', source: 'Directorate of MSME, Haryana: Clusters', href: 'https://msme.haryana.gov.in/clusters/' },
+    ],
   },
   {
     slug: 'mumbai',
@@ -282,6 +296,11 @@ export const CITY_PAGES: CityPage[] = [
       { label: 'All cities we work in', href: '/ai-company' },
     ],
     volumes: 'ai company in mumbai 320; ai training in mumbai 50',
+    indexed: true,
+    facts: [
+      { text: 'Mumbai Suburban district has 220,267 registered MSMEs, 91% of them micro, making food products, textiles, metals, plastics, chemicals and leather goods alongside services.', source: 'Government of Maharashtra (MAITRI), District Export Action Plan: Mumbai Suburban', href: 'https://maitri.maharashtra.gov.in/wp-content/themes/maitri/PDF/Mumbai%20Sub%20DEAP.pdf' },
+      { text: 'Mumbai Suburban accounted for 63.8% of Maharashtra’s gems and jewellery exports in FY 2023-24.', source: 'Government of Maharashtra (MAITRI), District Export Action Plan: Mumbai Suburban', href: 'https://maitri.maharashtra.gov.in/wp-content/themes/maitri/PDF/Mumbai%20Sub%20DEAP.pdf' },
+    ],
   },
   {
     slug: 'surat',
@@ -332,6 +351,11 @@ export const CITY_PAGES: CityPage[] = [
       { label: 'All cities we work in', href: '/ai-company' },
     ],
     volumes: 'ai company in surat 90 (ai course in surat 590 is student intent, not targeted); strongest local proof',
+    indexed: true,
+    facts: [
+      { text: 'The Surat Economic Region has about 30,000 weaving units and more than 500 textile mills, and about 95% of its textile units are MSMEs.', source: 'NITI Aayog, Economic Master Plan for the Surat Economic Region (2024)', href: 'https://www.niti.gov.in/sites/default/files/2024-12/Economic_Master_Plan_to_Develop_Surat_Economic_Region_as_a_Growth_Hub_by_2047_Dece.pdf' },
+      { text: 'The region hosts about 6,000 diamond cutting and polishing units, about 70% of them MSMEs, and processes around 90% of the world’s natural diamonds.', source: 'NITI Aayog, Economic Master Plan for the Surat Economic Region (2024)', href: 'https://www.niti.gov.in/sites/default/files/2024-12/Economic_Master_Plan_to_Develop_Surat_Economic_Region_as_a_Growth_Hub_by_2047_Dece.pdf' },
+    ],
   },
   {
     slug: 'hyderabad',
@@ -381,7 +405,11 @@ export const CITY_PAGES: CityPage[] = [
       { label: 'All cities we work in', href: '/ai-company' },
     ],
     volumes: 'ai training in hyderabad 720; ai company in hyderabad 70',
+    indexed: false,
   },
 ];
+
+/** City pages that are indexed, listed in the sitemap and linked from the hub. */
+export const INDEXED_CITY_PAGES = CITY_PAGES.filter(city => city.indexed);
 
 export const cityBySlug = (slug: string) => CITY_PAGES.find(city => city.slug === slug);

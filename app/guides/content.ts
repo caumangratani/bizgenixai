@@ -477,12 +477,12 @@ export const guides: Guide[] = [
 },
   {
     slug: 'mis-report-in-tally',
-    title: 'MIS Report in Tally Prime: Steps, Reports and Sample',
+    title: 'MIS Report in Tally Prime: How to Generate It, Step by Step',
     h1: 'MIS report in Tally: the format, the reports to use and what an owner should read',
-    description: 'What an MIS report in Tally is, its full form, and how to prepare one in TallyPrime: eight reports, menu paths and a sample owner page.',
+    description: 'How to generate an MIS report in TallyPrime, step by step: the eight reports, menu paths checked against Tally help, and a sample owner page.',
     answer: 'An MIS report in Tally in 2026 is the one monthly page that shows whether you made money, where the cash went, who still owes you and what stock has stopped moving, while you can still act. TallyPrime has no MIS menu, so you place eight reports side by side against last month and last year.',
     date: '2026-11-15',
-    updated: '2026-12-09',
+    updated: '2026-12-10',
     tags: ['Tally', 'MIS Reporting', 'Business Intelligence'],
     minutes: 6,
     html: `
@@ -506,6 +506,7 @@ export const guides: Guide[] = [
 <tr><td>Are the basics healthy?</td><td>Ratio Analysis</td><td>Gateway of Tally → Ratio Analysis</td></tr>
 <tr><td>Which branch or department earns?</td><td>Cost Centre reports</td><td>Display More Reports → Statements of Accounts → Cost Centres</td></tr>
 </tbody></table></div>
+<p><strong>Which reports are prepared monthly in Tally?</strong> The MIS uses the eight above. The full month-end list of twelve, with the three checks that come first and the order to run them, is in <a href="/guides/monthly-reports-in-tally">monthly reports in Tally</a>. For a sales MIS or a purchase MIS on its own, see <a href="/guides/types-of-mis-reports">types of MIS reports</a>; for a factory, the <a href="/guides/mis-report-for-manufacturing-company">MIS report for a manufacturing company</a>.</p>
 <p>Four keys do most of the work inside these reports. <strong>Alt+C</strong> adds a column so you can place another period next to the current one. <strong>Alt+N</strong> adds columns automatically, for example month by month. <strong>F6</strong> inside the outstanding reports switches to the age-wise view. <strong>Alt+E</strong> exports the report to Excel or PDF.</p>
 
 <h2>MIS report in TallyPrime: the same reports under new menu names</h2>
@@ -556,7 +557,7 @@ export const guides: Guide[] = [
 <h2>What to read first</h2>
 <p>If you read only three things each month, read these: the receivables over 90 days, the cash closing balance against next month’s payables, and gross profit % against last month. Most unpleasant surprises show up in one of the three.</p>
 
-<h2>Step-by-step: how to prepare a monthly MIS in Tally</h2>
+<h2>How to generate an MIS report in TallyPrime, step by step</h2>
 <ol>
 <li><strong>Confirm book completeness first:</strong> verify bank reconciliation, purchase bills, sales invoices and stock entries up to month-end.</li>
 <li><strong>Set the period and comparison columns:</strong> open Profit &amp; Loss A/c and use <code>Alt+C</code> or <code>Alt+N</code> to place this month beside last month and the same month last year.</li>
@@ -567,6 +568,7 @@ export const guides: Guide[] = [
 <li><strong>Flag slow stock:</strong> check Stock Summary and Ageing Analysis for items with no movement in 90 days.</li>
 <li><strong>Summarise on one page:</strong> put the headline table first, attach three named owner actions with dates, and review it in a fixed monthly meeting.</li>
 </ol>
+<p>Menu paths and keys checked against Tally Solutions’ own help pages on 10 December 2026: <a href="https://help.tallysolutions.com/working-with-reports/" target="_blank" rel="noopener">How to Use Reports in TallyPrime</a> (Alt+C new column, Alt+N auto column), <a href="https://help.tallysolutions.com/manage-receivables-outstanding-tally/" target="_blank" rel="noopener">Track Outstanding Receivables and Payables</a> (Display More Reports → Statements of Accounts → Outstandings, F6 for ageing) and <a href="https://help.tallysolutions.com/ratio-analysis-tally/" target="_blank" rel="noopener">How to View Ratio Analysis in TallyPrime</a> (Gateway of Tally → Ratio Analysis). To skip the formatting, put the month’s figures into the free <a href="/tools/monthly-mis-builder">Monthly MIS builder</a> and download a one-page MIS as Excel or PDF.</p>
 
 <h2>Illustrative monthly MIS summary (fictional example, ₹ lakh)</h2>
 <p>The figures below are fictional, shown only to illustrate how a one-page owner summary reads:</p>
@@ -599,6 +601,7 @@ export const guides: Guide[] = [
 </ul>
 `,
     faqs: [
+      ['How do I generate an MIS report in Tally Prime?', 'TallyPrime has no single MIS button. Open Profit & Loss A/c and add last month and last year with Alt+C, note the ratios in Ratio Analysis, take the age-wise receivables and payables from Display More Reports → Statements of Accounts → Outstandings (F6 for ageing), check Stock Summary, export each with Alt+E, and put the figures on one page.'],
       ['What is the full form of MIS in Tally?', 'MIS stands for Management Information System. In Tally it means the set of reports an owner or manager reads to run the business: profit, cash, receivables, payables, stock and ratios. It is not a single menu or report in TallyPrime.'],
       ['Does Tally have a built-in MIS report?', 'No single report in TallyPrime is called MIS. Profit & Loss, Balance Sheet, Cash Flow, Funds Flow, Ratio Analysis, Outstandings, Stock Summary and Cost Centre reports together make up an MIS report. You compare periods with Alt+C or Alt+N and export with Alt+E.'],
       ['How do I get a receivables ageing report in Tally?', 'Open Display More Reports → Statements of Accounts → Outstandings → Receivables, then press F6 for the age-wise view and set the ageing periods, for example 0–30, 31–60, 61–90 and over 90 days. Bill-wise details must be enabled on the customer ledgers.'],
