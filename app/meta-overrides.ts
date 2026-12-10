@@ -186,8 +186,8 @@ export const HAND_META: Record<string, { title?: string; description?: string }>
     description: 'Claude Projects versus Cowork for business users: where each works, what each can touch, examples for owners and teams, and how to use both.',
   },
   '/guides/mis-report-in-tally': {
-    title: 'MIS Report in Tally Prime: Steps, Reports and Sample',
-    description: 'What an MIS report in Tally is, its full form, and how to prepare one in TallyPrime: eight reports, menu paths and a sample owner page.',
+    title: 'MIS Report in Tally Prime: How to Generate It, Step by Step',
+    description: 'How to generate an MIS report in TallyPrime, step by step: the eight reports, menu paths checked against Tally help, and a sample owner page.',
   },
   '/guides/monthly-mis-report-format': {
     title: 'Monthly MIS Report Format: 9 Pages and a Free Excel File',
@@ -197,8 +197,8 @@ export const HAND_META: Record<string, { title?: string; description?: string }>
     description: 'Twelve reports to prepare each month in TallyPrime, in order: three checks, then profit, cash, receivables, payables, stock and tax, with each menu path.',
   },
   '/guides/chief-value-officer': {
-    title: 'CVO Meaning in Business: Full Form and Role Explained',
-    description: 'CVO full form and meaning: Chief Value Officer, the role that finds where cash and margin are stuck each week, plus the other full forms of CVO.',
+    title: 'What Is a CVO? CVO Meaning and Full Form in Business',
+    description: 'What is a CVO in a company? CVO means Chief Value Officer, the role that finds where cash and margin are stuck each week. Other full forms explained.',
   },
   '/playbooks/ai-image-upscale-prompt-without-changing-face': {
     title: 'AI Prompt to Enhance Image Quality Without Changing Face',

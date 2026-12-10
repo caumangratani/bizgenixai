@@ -290,13 +290,14 @@ export const organizationJsonLd = {
         addressCountry: 'IN',
       },
       geo: { '@type': 'GeoCoordinates', latitude: 23.0767474, longitude: 72.5080332 },
-      hasMap: 'https://www.google.com/maps/place/Bizgenix+AI+Solutions+Pvt+Ltd/@23.0767474,72.5080332,17z',
+      // Google Business Profile (CID 6603256618122939709). Hours match the profile as read on 10 Dec 2026: Mon-Fri 10:30-18:00 IST.
+      hasMap: 'https://www.google.com/maps?cid=6603256618122939709',
+      openingHoursSpecification: [{ '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '10:30', closes: '18:00' }],
       areaServed: ['India', 'United States', 'United Kingdom', 'United Arab Emirates', 'Singapore', 'Australia', 'Canada'].map(name => ({ '@type': 'Country', name })),
-      legalName: 'Bizgenix AI Solutions Private Limited',
       foundingDate: '2025',
       foundingLocation: { '@type': 'Place', name: 'Ahmedabad, Gujarat, India' },
       founder: { '@id': `${SITE_URL}/#founder` },
-      sameAs: ['https://www.linkedin.com/company/bizgenix-ai-solutions/', 'https://www.instagram.com/bizgenix.ai/', 'https://www.crunchbase.com/organization/bizgenix-ai', 'https://clutch.co/profile/bizgenix-ai', 'https://www.sortlist.com/agency/bizgenix-ai'],
+      sameAs: ['https://www.google.com/maps?cid=6603256618122939709', 'https://www.linkedin.com/company/bizgenix-ai-solutions/', 'https://www.instagram.com/bizgenix.ai/', 'https://www.crunchbase.com/organization/bizgenix-ai', 'https://clutch.co/profile/bizgenix-ai', 'https://www.sortlist.com/agency/bizgenix-ai'],
       knowsAbout: ['AI automation', 'Custom AI solutions', 'AI consulting', 'AI agents', 'WhatsApp automation', 'Voice AI', 'AI CRM', 'Corporate AI training', 'Business analytics on Tally data', 'AI for textile manufacturing', 'AI for real estate and construction'],
     },
     {
