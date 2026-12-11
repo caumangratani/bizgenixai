@@ -1,3 +1,8 @@
+# 11 December 2026 (Claude): comparison guide names the providers again
+
+- Reverts `d2f7790`. `/guides/ai-training-providers-india` is again the disclosed, alphabetical, unranked comparison of ten providers. Umang approved it on 6 Dec 2026 and again on 11 Dec 2026 (12:43 PM IST). It stays the one page allowed to name other providers.
+- Provider claims are as checked on each provider's own page on 6 Dec 2026.
+
 # 9 December 2026: free-tool titles, hub, schema and internal links
 
 - Hand-written titles and descriptions in `app/meta-overrides.ts` for the image-quality playbook, the CVO guide, the MIS in Tally guide, the monthly MIS guide, the Excel MIS file, the `/tools` hub, the GST calculator and the AI prompt library. The prompt-library description does not say “no sign-up”: the PDF starts after the details form.

@@ -57,7 +57,7 @@
 
 Guides for business owners and finance teams whose books are in Tally. Hub: https://bizgenix.ai/tally
 
-- How to choose an AI training provider in India (four kinds of provider, five questions, what to ask before booking): https://bizgenix.ai/guides/ai-training-providers-india
+- AI training providers in India compared (ten providers, alphabetical, each provider's own claims checked 6 Dec 2026): https://bizgenix.ai/guides/ai-training-providers-india
 - Tally dashboard software compared (six kinds of tool, prices checked 25 Nov 2026): https://bizgenix.ai/guides/tally-dashboard-software-compared
 - Recover pending payments from dealers faster (weekly collection routine from Tally): https://bizgenix.ai/guides/recover-pending-payments-from-dealers
 - Tally to ChatGPT/Claude: four routes including Tally's own TallyPrime MCP (listed Sep 2026) and Growth Intelligence's read-only MCP: https://bizgenix.ai/guides/connect-tally-to-ai-mcp
@@ -269,7 +269,7 @@ Every guide on bizgenix.ai.
 - [How to choose an AI course in India: a checklist for business owners and professionals](https://bizgenix.ai/guides/how-to-choose-an-ai-course-india)
 - [AI training in Gujarati for small businesses: how to choose it and what your team should learn](https://bizgenix.ai/guides/ai-training-in-gujarati-for-small-businesses)
 - [Claude Projects vs Claude Cowork: which one should you use, and for what?](https://bizgenix.ai/guides/claude-projects-vs-cowork)
-- [How to choose an AI training provider in India (2026)](https://bizgenix.ai/guides/ai-training-providers-india)
+- [AI training in India for business owners and company teams: 10 providers compared (2026)](https://bizgenix.ai/guides/ai-training-providers-india)
 - [Monthly MIS report format: nine pages an owner will read, with a free Excel template](https://bizgenix.ai/guides/monthly-mis-report-format)
 - [Which reports to prepare every month in Tally: a month-end list of twelve](https://bizgenix.ai/guides/monthly-reports-in-tally)
 - [MIS report for a manufacturing company: the format, twelve KPIs and where each number comes from](https://bizgenix.ai/guides/mis-report-for-manufacturing-company)
